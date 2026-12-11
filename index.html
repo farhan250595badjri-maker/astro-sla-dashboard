@@ -7,6 +7,17 @@
 <meta name="description" content="Dashboard operasional 19 hub Astro: SLA, pooling, produktivitas picker, durasi, partial fulfillment, AOV dan peta sebaran order. Data dari Data Studio DA-OPS - Rev. SLA Details, diperbarui otomatis pagi dan siang.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="style.css">
+<style>
+.auto{display:flex;gap:6px;align-items:center;margin-left:auto}
+.tog{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--fg)}
+.tog input{position:absolute;opacity:0;width:1px;height:1px}
+.tog .sl{width:30px;height:16px;border-radius:9px;background:var(--line);position:relative;transition:background .15s}
+.tog .sl::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--fg);transition:left .15s}
+.tog input:checked+.sl{background:var(--acc2)}
+.tog input:checked+.sl::after{left:16px}
+.tog input:focus-visible+.sl{outline:2px solid var(--acc);outline-offset:2px}
+@media (max-width:700px){.auto{margin-left:0}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -29,6 +40,12 @@
     <button type="button" data-q="1">Kemarin</button><button type="button" data-q="7">7 hari</button><button type="button" data-q="all">Semua</button>
   </div>
   <button type="button" id="btn-target" class="ghost">⚙ Target</button>
+  <div class="auto" id="auto">
+    <label class="tog" title="Muat ulang otomatis saat ada data baru"><input type="checkbox" id="auto-on"><span class="sl"></span>Auto refresh</label>
+    <select id="auto-int" aria-label="Interval refresh"><option value="15">tiap 15 mnt</option><option value="30">tiap 30 mnt</option><option value="60" selected>tiap 1 jam</option><option value="120">tiap 2 jam</option></select>
+    <button type="button" id="btn-refresh" title="Muat ulang data sekarang">↻ Refresh</button>
+    <span id="auto-next" class="muted"></span>
+  </div>
 </div>
 
 <div class="target-pop" id="target-pop" hidden>
@@ -135,5 +152,6 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="app.js"></script>
+<script src="refresh.js"></script>
 </body>
 </html>
