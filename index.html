@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astro Hub Fulfillment Monitoring</title>
+<meta name="description" content="Dashboard operasional 19 hub Astro: SLA, pooling, produktivitas picker, durasi, partial fulfillment, AOV dan peta sebaran order. Data dari Data Studio DA-OPS - Rev. SLA Details, diperbarui otomatis pagi dan siang.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span><div><h1>Astro Hub Fulfillment Monitoring</h1><div class="sub" id="sub">memuat data…</div></div></div>
+  <div class="status" id="status"></div>
+</header>
+
+<div class="filters" id="filters">
+  <div class="ms" id="ms-hub">
+    <button type="button" class="ms-btn" id="ms-hub-btn">Semua hub</button>
+    <div class="ms-pop" id="ms-hub-pop" hidden>
+      <input type="search" id="ms-hub-q" placeholder="Cari hub…" aria-label="Cari hub">
+      <div class="ms-act"><button type="button" id="ms-all">Pilih semua</button><button type="button" id="ms-none">Hapus semua</button><button type="button" id="ms-close">Selesai</button></div>
+      <div class="ms-list" id="ms-hub-list"></div>
+    </div>
+  </div>
+  <label>Dari <input type="date" id="f-start"></label>
+  <label>Sampai <input type="date" id="f-end"></label>
+  <div class="quick" id="quick">
+    <button type="button" data-q="1">Kemarin</button><button type="button" data-q="7">7 hari</button><button type="button" data-q="all">Semua</button>
+  </div>
+  <button type="button" id="btn-target" class="ghost">⚙ Target</button>
+</div>
+
+<div class="target-pop" id="target-pop" hidden>
+  <h3>Target (dipakai di Summary dan Performance Hub)</h3>
+  <p class="muted">Disimpan di browser ini saja. Nilai awal adalah perkiraan.</p>
+  <div class="tgrid">
+    <label>Missed SLA maks (%) <input type="number" step="0.1" data-t="miss"></label>
+    <label>Pooling min (%) <input type="number" step="0.5" data-t="pool"></label>
+    <label>Bayar → selesai maks (mnt) <input type="number" step="0.5" data-t="p2f"></label>
+    <label>Order/picker/hari min <input type="number" step="1" data-t="opd"></label>
+    <label>Akurasi order min (%) <input type="number" step="0.01" data-t="acc"></label>
+    <label>Batal maks (%) <input type="number" step="0.1" data-t="canc"></label>
+  </div>
+  <div class="ms-act"><button type="button" id="t-reset">Kembalikan awal</button><button type="button" id="t-close">Selesai</button></div>
+</div>
+
+<nav class="tabs" id="tabs">
+  <span class="grp">Summary</span>
+  <button data-tab="summary" class="on">Summary</button>
+  <button data-tab="wow">Comparison WoW</button>
+  <button data-tab="perf">Performance Hub</button>
+  <span class="grp">Analisis</span>
+  <button data-tab="sla">SLA &amp; Pooling</button>
+  <button data-tab="picker">Produktivitas Picker</button>
+  <button data-tab="dur">Durasi</button>
+  <button data-tab="aov">AOV</button>
+  <span class="grp">Kualitas</span>
+  <button data-tab="partial">Partial &amp; Akurasi</button>
+  <span class="grp">Peta</span>
+  <button data-tab="map">Peta</button>
+</nav>
+
+<main id="main">
+<section id="t-summary" class="tab on">
+  <div class="kpis" id="sum-kpis"></div>
+  <div class="grid2">
+    <div class="card"><h2>Order selesai &amp; pooling per hari</h2><div class="chart" id="sum-daily"></div></div>
+    <div class="card"><h2>Missed SLA &amp; bayar → selesai per hari</h2><div class="chart" id="sum-sla"></div></div>
+  </div>
+  <div class="card"><h2>Hub yang perlu perhatian</h2><p class="muted">Hub yang meleset dari target paling banyak, berdasarkan periode terpilih.</p><div class="tbl" id="sum-alert"></div></div>
+</section>
+
+<section id="t-wow" class="tab">
+  <div class="card"><h2>Perbandingan periode</h2><p class="muted" id="wow-note"></p><div class="tbl" id="wow-tbl"></div></div>
+  <div class="card"><h2>Tren mingguan (semua hub terpilih)</h2><div class="tbl" id="wow-week"></div></div>
+</section>
+
+<section id="t-perf" class="tab">
+  <div class="card"><h2>Performance hub</h2><p class="muted">Hijau = memenuhi target, merah = meleset. Skor = jumlah target yang terpenuhi. Klik judul kolom untuk mengurutkan.</p><div class="tbl" id="perf-tbl"></div></div>
+</section>
+
+<section id="t-sla" class="tab">
+  <div class="card"><h2>Pooling order per hari</h2><div class="chart" id="sla-daily"></div></div>
+  <div class="card"><h2>Sebaran order per jam (jam bayar)</h2><div class="tbl" id="sla-hour"></div></div>
+  <div class="card"><h2>Sebaran order per hari per hub</h2>
+    <div class="ctl">Metrik <select id="hubday-m"><option value="comp">Order selesai</option><option value="pool">Pooling %</option><option value="miss">Missed SLA %</option><option value="p2f">Bayar → selesai (mnt)</option></select></div>
+    <div class="tbl" id="sla-hubday"></div></div>
+  <div class="card"><h2>Analisa pooling per hub</h2><div class="tbl" id="sla-hub"></div></div>
+  <div class="card"><h2>Analisa pooling per kecamatan</h2><p class="muted">Kecamatan dari alamat pelanggan, minimal 50 order selesai di periode terpilih.</p><div class="tbl" id="sla-kec"></div></div>
+</section>
+
+<section id="t-picker" class="tab">
+  <div class="kpis" id="pk-kpis"></div>
+  <div class="card"><h2>Produktivitas per hub</h2><div class="tbl" id="pk-hub"></div></div>
+  <div class="card"><h2>Sebaran order per picker per hari</h2>
+    <div class="ctl"><input type="search" id="pk-q" placeholder="Cari picker…"> Urutkan <select id="pk-sort"><option value="orders">Order terbanyak</option><option value="az">Nama A–Z</option><option value="za">Nama Z–A</option></select></div>
+    <div class="tbl" id="pk-tbl"></div></div>
+</section>
+
+<section id="t-dur" class="tab">
+  <div class="card"><h2>Ringkasan durasi per tahap (menit)</h2><p class="muted">Include = semua order selesai; exclude = tanpa Astro Kitchen. Median dan TP90 diperkirakan dari sebaran menit.</p><div class="tbl" id="dur-kpi"></div></div>
+  <div class="card"><h2>Tren per hari</h2><div class="ctl">Tahap <select id="dur-m"></select></div><div class="chart" id="dur-daily"></div></div>
+  <div class="card"><h2>Durasi per hub (rata-rata, menit)</h2><div class="tbl" id="dur-hub"></div></div>
+</section>
+
+<section id="t-aov" class="tab">
+  <div class="kpis" id="aov-kpis"></div>
+  <div class="card"><h2>AOV per hari</h2><div class="chart" id="aov-daily"></div></div>
+  <div class="card"><h2>AOV per hub</h2><div class="tbl" id="aov-hub"></div></div>
+</section>
+
+<section id="t-partial" class="tab">
+  <div class="kpis" id="pf-kpis"></div>
+  <div class="card"><h2>Order partial per hari</h2><div class="chart" id="pf-daily"></div></div>
+  <div class="card"><h2>Partial fulfillment &amp; akurasi per hub</h2><div class="tbl" id="pf-hub"></div></div>
+  <div class="card"><h2>Picker yang melakukan partial fulfillment</h2><div class="tbl" id="pf-pk"></div></div>
+  <div class="card"><h2>Detail produk partial</h2><div class="tbl" id="pf-line"></div></div>
+</section>
+
+<section id="t-map" class="tab">
+  <div class="card">
+    <div class="ctl">Warna <select id="map-m"><option value="n">Jumlah order</option><option value="pool">Pooling %</option><option value="miss">Missed SLA %</option></select>
+      Peta <select id="map-base"><option value="sat">Satelit</option><option value="street">Jalan</option></select>
+      <span class="muted">Satu kotak ≈ 550 m. Klik kotak untuk detail.</span></div>
+    <div id="map"></div>
+    <div class="legend" id="map-legend"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><span id="foot"></span> · Definisi: order selesai = status Completed; pooled = Pool Status POOL; bayar → selesai = payment_to_fulfill; partial = produk dengan Fulfill Quantity &lt; Quantity (halaman Partially Fulfilled); akurasi order = 1 − order partial ÷ order selesai; akurasi qty = qty terpenuhi ÷ (qty terpenuhi + qty kurang); AOV = GMV ÷ order selesai.</footer>
+<div class="tip" id="tip" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
