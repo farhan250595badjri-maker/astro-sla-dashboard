@@ -1,0 +1,5198 @@
+#DATE 2026-12-08
+#ROWS 121532
+#HUBS
+BBK - Bubulak
+BKJ - Bekasi Jaya
+CAM - Caman
+CGS - New Cimanggis
+DST - Duren Sawit
+GWB - Grand Wisata Bekasi
+JTG - Jatiranggon
+JTI - Jatibening New
+KJT - Kramat Jati
+KLN - Klender
+LIM - Limo
+MGR - Manggarai
+MRG - Margonda
+MSB - Medan Satria Bekasi
+PGD - Pulo Gadung
+PHW - Pahlawan
+SKR - Sukaraja
+SWG - Sawangan
+TSY - Transyogi
+#DH h,all,paid,canc,comp,pool,npools,p2f,np2f,p2fP,np2fP,p2fN,np2fN,miss,ext,sku,qty,gmv,pick,npick,wpick,nwpick,dist,ndist
+17,1558,1525,103,1422,1222,558,42843.9,1422,37872.7,1222,4971.2,200,29,9,7786,9779,207696240,4164.9,1408,9679.8,1413,3310469,674
+14,2077,2048,109,1939,1845,759,50329.4,1939,48894.7,1845,1434.7,94,64,14,9234,12343,278914246,7297.4,1919,9277,1920,2344055,752
+4,1660,1638,74,1564,1276,630,43268,1564,36303.2,1276,6964.8,288,61,26,7868,10305,241655808,8001.7,1538,12915.8,1538,1959747,799
+13,1898,1864,120,1744,1533,771,67828,1744,62253.4,1533,5574.6,211,28,9,9180,12037,269553362,7272.2,1725,15782.4,1729,4388533,858
+6,1448,1415,78,1336,1274,555,44937.9,1336,43960,1274,977.9,62,27,4,7182,9261,210370755,3560.9,1322,8606,1326,2234831,557
+5,2047,2014,133,1881,1767,857,65370.1,1881,62726.7,1767,2643.4,114,38,7,9964,12661,270185993,7825.4,1861,11220.5,1863,4374801,879
+10,1596,1569,94,1475,1391,651,44422.7,1475,42397.6,1391,2025.1,84,21,4,7877,10008,228238861,7258.4,1458,6405.3,1458,2087529,661
+2,2078,2048,97,1951,1864,797,54095.8,1951,51848.6,1864,2247.2,87,50,18,9741,12912,297788595,4349.1,1938,8632.3,1939,3412337,806
+1,2208,2169,150,2019,1906,957,65665.6,2019,62790.4,1906,2875.2,113,66,21,10408,13120,292226651,4958,2007,10916.3,2008,4704019,987
+7,1716,1690,101,1589,1499,670,49524.1,1589,46974,1499,2550.1,90,15,5,8476,10939,251207248,4764.9,1570,12083,1570,2255083,670
+12,2162,2129,119,2010,1851,856,61026.3,2010,57310.4,1851,3715.9,159,40,15,9697,12377,274078027,9703.6,1973,11816.9,1976,3609704,896
+3,2005,1962,109,1853,1644,795,58565.1,1853,52036.1,1644,6529,209,64,16,9805,12279,276629206,8210.2,1828,10031.9,1830,3794694,915
+18,2148,2125,114,2011,1736,876,59957.4,2011,53737.8,1736,6219.6,275,60,14,10248,13602,312187176,9908.1,1979,10705.4,1983,4387065,980
+8,2055,2028,106,1922,1652,816,60540.8,1922,53996.6,1652,6544.2,270,32,6,10140,13389,302608271,9659.8,1878,9761.7,1889,3730489,941
+9,1548,1522,92,1430,1307,601,40081.8,1430,37320.1,1307,2761.7,123,24,10,7272,9443,216083923,4666.3,1414,5223.4,1414,3070859,683
+15,1429,1408,62,1345,901,452,35376.8,1345,25981.5,901,9395.4,444,2,1,6671,8326,178504488,3430.2,1326,6243.7,1326,3417966,769
+0,1374,1339,64,1275,1037,518,29342.8,1275,24418.9,1037,4923.9,238,0,0,6495,7941,168774119,3276.8,1247,2564.9,1250,2675061,635
+11,2280,2245,102,2143,1981,859,65758.8,2143,61190.3,1981,4568.5,162,71,18,10283,13840,333265770,9554.5,2115,11005.3,2116,3742564,871
+16,828,814,43,771,490,250,22225.7,771,15029.8,490,7195.9,281,0,0,4113,4998,104349134,1758.6,746,4091.7,748,2799730,451
+#HH h,hour,paid,comp,pool
+17,0,9,8,2
+14,0,21,20,20
+4,23,38,35,23
+13,23,30,28,24
+6,23,27,20,20
+5,0,27,26,16
+10,23,32,30,18
+2,23,45,43,38
+1,23,37,35,31
+7,23,39,38,33
+12,23,60,56,48
+5,23,44,41,35
+3,23,36,35,24
+18,23,48,45,43
+8,23,35,32,26
+9,23,37,34,23
+14,23,53,48,47
+17,23,35,33,26
+15,23,32,31,16
+0,23,21,19,10
+11,23,75,69,67
+10,0,24,19,13
+18,0,33,30,20
+16,23,6,6,4
+1,22,82,71,65
+2,22,62,57,54
+6,22,45,43,40
+12,22,100,92,85
+18,22,74,70,62
+15,22,51,48,21
+11,22,83,80,75
+3,22,58,56,36
+10,22,53,51,42
+17,22,54,51,40
+0,22,38,36,25
+13,22,71,65,57
+7,22,55,52,48
+9,22,62,60,57
+8,22,54,54,35
+14,22,74,72,65
+4,22,61,57,39
+16,22,13,13,5
+5,22,56,54,47
+8,21,90,86,72
+17,21,75,69,64
+13,21,92,89,76
+0,21,63,61,40
+4,21,86,83,70
+14,21,108,104,98
+5,21,110,102,97
+15,21,52,49,27
+11,21,105,99,93
+12,21,110,103,97
+3,21,115,108,97
+1,21,125,121,104
+10,21,93,85,82
+16,21,32,32,17
+2,21,114,106,99
+7,21,91,83,78
+6,21,86,79,76
+18,21,89,86,75
+9,21,92,86,80
+15,20,88,83,66
+4,20,131,126,108
+7,20,120,112,104
+8,20,161,149,133
+9,20,110,106,104
+18,20,150,144,124
+12,20,160,150,140
+3,20,132,128,122
+0,20,80,76,62
+10,20,135,124,118
+11,20,166,156,139
+5,20,128,119,114
+14,20,145,139,131
+17,20,105,99,92
+2,20,138,131,126
+6,20,93,87,83
+1,20,150,140,133
+16,20,47,44,29
+13,20,117,111,94
+17,19,104,97,87
+9,19,117,113,108
+3,19,161,154,147
+1,19,172,158,151
+0,19,107,106,88
+5,19,169,164,157
+11,19,186,175,150
+14,19,165,158,153
+8,19,156,150,137
+13,19,174,158,140
+12,19,161,152,146
+4,19,127,123,108
+16,19,59,57,42
+6,19,106,102,99
+7,19,138,130,123
+10,19,129,124,120
+2,19,168,161,152
+18,19,173,163,147
+15,19,107,102,66
+18,18,147,138,120
+15,18,111,108,86
+13,18,140,130,124
+11,18,173,168,162
+10,18,100,96,92
+7,18,125,122,120
+4,18,109,103,90
+3,18,155,146,136
+9,18,110,104,101
+17,18,115,111,102
+2,18,161,154,150
+12,18,144,133,122
+16,18,64,60,40
+8,18,149,145,136
+1,18,159,149,145
+5,18,147,142,136
+14,18,124,117,116
+0,18,93,88,82
+6,18,104,100,98
+15,17,81,79,61
+10,17,88,87,85
+11,17,137,133,125
+14,17,133,124,120
+8,17,144,136,123
+13,17,113,105,97
+3,17,129,123,106
+0,17,94,91,83
+5,17,132,121,114
+17,17,92,87,76
+12,17,110,107,99
+18,17,129,125,98
+2,17,114,108,107
+7,17,111,105,100
+9,17,86,76,74
+1,17,146,136,127
+4,17,103,101,89
+6,17,87,85,83
+16,17,69,66,52
+15,16,73,71,51
+5,16,95,87,84
+14,16,95,91,86
+16,16,46,44,34
+9,16,89,83,78
+18,16,102,98,78
+13,16,92,89,79
+3,16,113,104,90
+11,16,106,102,97
+12,16,135,129,121
+8,16,122,110,86
+7,16,111,101,98
+2,16,100,97,92
+17,16,91,82,71
+0,16,87,84,78
+4,16,79,75,61
+1,16,98,92,87
+10,16,83,78,78
+6,16,86,82,81
+12,15,94,89,79
+13,15,92,87,78
+9,15,75,69,65
+8,15,109,100,86
+17,15,75,71,61
+7,15,98,89,85
+2,15,113,107,105
+16,15,52,48,27
+5,15,101,92,89
+3,15,100,97,90
+1,15,107,96,91
+6,15,59,54,52
+4,15,74,71,64
+14,15,118,106,102
+11,15,118,113,102
+0,15,59,57,46
+15,15,82,76,54
+18,15,108,102,93
+10,15,75,73,69
+3,14,72,64,59
+17,14,67,59,50
+2,14,78,76,68
+7,14,61,53,52
+18,14,85,79,67
+8,14,87,84,72
+6,14,68,65,62
+10,14,75,72,70
+13,14,78,75,61
+12,14,86,81,74
+5,14,78,74,73
+1,14,101,99,97
+0,14,66,60,51
+14,14,97,93,87
+15,14,52,50,35
+16,14,38,33,28
+4,14,54,50,40
+11,14,91,90,84
+9,14,24,23,17
+16,13,44,43,29
+0,13,72,71,64
+10,13,66,62,59
+17,13,65,56,46
+7,13,73,71,65
+12,13,91,88,78
+9,13,71,65,59
+18,13,123,114,100
+15,13,83,80,67
+8,13,81,75,64
+5,13,92,88,82
+11,13,100,95,89
+4,13,66,64,46
+3,13,88,81,76
+2,13,87,85,81
+13,13,79,71,65
+1,13,96,91,86
+14,13,83,79,75
+6,13,55,51,46
+2,12,103,100,97
+3,12,62,59,52
+4,12,65,62,50
+1,12,113,100,93
+14,12,100,97,94
+5,12,74,69,65
+12,12,76,70,68
+8,12,87,78,67
+0,12,66,63,55
+9,12,82,77,69
+6,12,68,58,57
+13,12,84,78,67
+17,12,48,45,33
+18,12,90,84,65
+16,12,46,43,23
+11,12,105,99,93
+15,12,65,62,50
+10,12,46,41,39
+7,12,59,54,47
+11,11,128,120,115
+2,11,107,103,98
+9,11,85,79,72
+6,11,67,65,62
+17,11,79,72,63
+4,11,71,69,50
+5,11,110,103,96
+13,11,91,86,75
+0,11,80,73,65
+8,11,96,92,81
+14,11,93,87,78
+18,11,99,94,85
+1,11,110,101,95
+3,11,97,89,81
+12,11,103,99,91
+16,11,56,52,35
+7,11,78,72,70
+10,11,78,68,65
+15,11,86,79,54
+3,10,109,102,91
+14,10,108,101,97
+8,10,111,105,94
+2,10,112,109,107
+6,10,86,80,77
+15,10,73,68,43
+0,10,66,64,49
+7,10,81,80,78
+16,10,43,39,19
+12,10,113,108,105
+13,10,92,86,80
+18,10,111,106,93
+4,10,81,77,69
+5,10,104,94,93
+9,10,87,86,81
+1,10,106,102,95
+10,10,72,68,66
+17,10,77,71,59
+11,10,118,108,102
+3,9,108,103,99
+18,9,115,106,100
+17,9,80,77,66
+6,9,72,69,65
+4,9,91,85,78
+5,9,140,132,130
+2,9,127,119,114
+9,9,104,95,87
+14,9,134,128,124
+7,9,98,90,86
+1,9,119,113,108
+13,9,92,87,79
+15,9,85,83,65
+0,9,87,82,64
+8,9,113,109,100
+10,9,90,82,80
+12,9,125,122,113
+16,9,51,48,26
+11,9,126,122,111
+10,8,88,83,80
+11,8,109,107,100
+18,8,127,122,106
+14,8,132,123,114
+5,8,114,107,105
+3,8,100,95,84
+15,8,81,80,55
+13,8,123,112,99
+1,8,122,112,109
+0,8,65,59,50
+8,8,121,116,107
+7,8,86,83,79
+16,8,43,42,23
+17,8,90,88,79
+12,8,116,107,100
+2,8,127,124,121
+4,8,89,84,79
+6,8,82,81,79
+9,8,75,73,68
+12,7,106,99,92
+14,7,105,96,93
+13,7,97,92,84
+3,7,91,88,82
+17,7,75,69,61
+8,7,100,97,86
+15,7,65,62,37
+2,7,91,86,85
+6,7,75,71,66
+5,7,100,93,90
+1,7,86,80,78
+10,7,82,78,77
+11,7,105,103,96
+18,7,88,83,70
+16,7,36,35,18
+4,7,113,107,72
+7,7,86,84,79
+0,7,66,64,52
+9,7,74,71,66
+13,6,59,55,49
+3,6,92,88,82
+7,6,67,64,62
+10,6,74,70,68
+12,6,91,86,83
+1,6,87,78,78
+8,6,79,77,68
+16,6,24,23,19
+11,6,78,72,70
+17,6,77,68,63
+9,6,57,51,48
+5,6,82,78,76
+4,6,79,76,55
+14,6,63,63,57
+0,6,54,53,45
+15,6,54,54,26
+2,6,82,78,75
+18,6,92,87,80
+6,6,58,55,53
+15,5,34,33,10
+12,5,48,46,41
+18,5,75,72,63
+1,5,68,66,65
+13,5,57,54,42
+9,5,36,35,33
+5,5,56,49,46
+10,5,46,45,39
+14,5,37,36,35
+11,5,35,35,30
+8,5,58,57,42
+2,5,58,53,52
+17,5,60,57,50
+7,5,57,54,52
+0,5,28,27,21
+3,5,68,63,52
+6,5,42,40,38
+4,5,42,42,27
+16,5,16,15,9
+12,4,38,34,29
+1,4,24,23,21
+18,4,32,29,26
+3,4,30,27,16
+7,4,21,21,19
+5,4,19,16,13
+13,4,20,19,16
+4,4,30,28,25
+8,4,20,20,16
+6,4,18,18,18
+2,4,17,15,15
+11,4,14,13,10
+0,4,10,10,3
+17,4,14,14,11
+14,4,17,17,17
+10,4,20,20,19
+9,4,13,11,9
+16,4,6,6,3
+15,4,10,9,2
+6,3,6,6,5
+4,3,10,9,4
+13,3,17,16,11
+11,3,10,10,8
+1,3,11,10,7
+12,3,9,7,1
+14,3,7,6,6
+8,3,12,11,3
+9,3,7,7,0
+17,3,13,13,6
+0,3,7,6,1
+3,3,10,9,4
+10,3,7,7,4
+15,3,4,3,0
+2,3,8,7,6
+5,3,9,7,0
+7,3,4,3,0
+18,3,12,11,9
+16,3,4,4,1
+2,2,13,10,6
+5,2,6,6,1
+11,2,19,19,15
+14,2,11,10,6
+10,2,4,3,1
+13,2,13,11,9
+4,2,11,10,8
+3,2,7,7,2
+18,2,6,6,3
+12,2,10,10,6
+8,2,12,11,5
+7,2,7,7,4
+15,2,6,6,5
+6,2,3,3,1
+9,2,6,6,0
+0,2,4,2,0
+17,2,8,8,5
+16,2,4,4,3
+1,2,6,6,5
+11,1,16,16,13
+8,1,12,12,4
+6,1,8,8,4
+4,1,14,14,10
+12,1,19,18,13
+3,1,6,6,2
+9,1,11,10,3
+7,1,7,6,3
+5,1,21,17,8
+14,1,25,24,24
+15,1,9,9,1
+1,1,12,11,8
+18,1,17,17,9
+17,1,17,17,9
+16,1,7,7,4
+2,1,14,13,9
+0,1,4,4,0
+10,1,9,9,7
+13,1,13,12,7
+15,0,24,20,3
+9,0,12,10,5
+12,0,24,24,20
+1,0,32,29,27
+11,0,42,39,35
+13,0,28,28,20
+3,0,23,21,14
+6,0,14,14,9
+0,0,22,19,3
+8,0,19,16,9
+2,0,9,9,7
+7,0,17,15,14
+4,0,14,13,11
+16,0,8,7,0
+#POOLSZ h,s1,s2,s3,s4p
+14,11,428,303,17
+4,14,588,28,0
+5,23,761,73,0
+10,18,528,104,1
+2,23,496,266,12
+1,33,903,20,1
+7,22,482,152,14
+12,26,672,153,5
+3,21,701,73,0
+8,20,763,32,1
+13,24,738,9,0
+11,24,568,251,16
+18,35,823,18,0
+0,15,489,14,0
+9,15,474,108,4
+17,11,438,102,7
+6,15,371,160,9
+15,9,440,3,0
+16,11,238,1,0
+#KEC h,key,comp,pool,miss,p2f,np2f
+17,Kota Depok|Sawangan,398,366,9,13611,398
+14,Kota Jakarta Timur|Pulogadung,810,810,28,18500,810
+4,Kota Jakarta Timur|Duren Sawit,602,511,25,15541,602
+5,Kota Bekasi|Rawalumbu,259,255,5,11853,259
+10,Kota Depok|Pancoran Mas,280,275,2,10235,280
+2,Kota Bekasi|Bekasi Selatan,400,397,10,12407,400
+13,Kota Bekasi|Bekasi Utara,100,76,0,3299,100
+7,Kota Bks|Kec. Jatiasih,208,207,1,6393,208
+12,Kota Depok|Kec. Cipayung,18,17,0,537,18
+5,Kota Bekasi|Bekasi Timur,40,39,3,1245,40
+12,Kota Depok|Kec. Sukmajaya,143,139,5,4365,143
+3,Kota Jakarta Timur|Ciracas,86,70,4,2917,86
+18,Kota Jakarta Barat|Kec. Grogol petamburan,102,0,0,2036,102
+7,Kota Bekasi|Rawalumbu,48,47,2,1984,48
+8,Kota Jakarta Timur|Kec. Cipayung,53,50,1,2589,53
+9,Kota Jakarta Timur|Duren Sawit,387,365,1,9280,387
+14,Kota Jakarta Timur|Kec. Pulo Gadung,401,401,16,9153,401
+17,Kota Jakarta Barat|Kec. Grogol petamburan,68,0,0,1986,68
+1,Kota Bekasi|Bekasi Timur,338,322,8,8097,338
+13,Kota Jakarta Timur|Cakung,466,449,6,19611,466
+12,Kota Depok|Beji,704,689,7,19420,704
+14,Kota Jakarta Timur|Cakung,154,154,6,4037,154
+15,Kota Bogor|Bogor Utara,228,196,0,5679,228
+11,Kota Jakarta Selatan|Setiabudi,988,964,29,32428,988
+18,Kab. Bogor|Kec. Gn. Putri,207,194,6,6760,207
+5,Kab. Bekasi|Kec. Tambun Sel.,122,122,6,3053,122
+10,Kota Depok|Kec. Pancoran Mas,107,105,0,4642,107
+2,Kota Bks|Kec. Bekasi Sel.,192,192,6,6248,192
+12,Kota Jakarta Selatan|Jagakarsa,41,41,0,1126,41
+7,Kota Bekasi|Bekasi Selatan,32,31,0,627,32
+7,Kota Bekasi|Jatiasih,343,339,0,7587,343
+12,Kota Depok|Kecamatan Beji,194,188,1,6764,194
+5,Kota Bks|Kec. Bekasi Tim.,11,11,1,358,11
+1,Kota Bks|Kec. Bekasi Utara,170,168,5,5983,170
+5,Kota Bks|Kec. Rawalumbu,138,133,2,4762,138
+9,Kota Jakarta Timur|Pulogadung,150,135,1,3181,150
+8,Kota Jakarta Timur|Pasar Rebo,299,273,2,9502,299
+10,Kota Tangerang Selatan|Pamulang,85,85,1,3107,85
+1,Kota Bks|Kec. Bekasi Bar.,7,7,0,223,7
+13,Kota Jakarta Timur|Kec. Cakung,215,206,2,8595,215
+7,Kota Bekasi|Pondokmelati,151,149,0,6852,151
+7,Kota Bks|Kec. Pd. Melati,104,104,1,3154,104
+3,Kota Depok|Kec. Cimanggis,210,196,8,8824,210
+10,Kota Depok|Limo,373,370,4,8236,373
+11,Kota Jakarta Selatan|Setia Budi,246,243,11,5357,246
+12,Kota Depok|Kec. Pancoran Mas,109,105,6,2879,109
+12,Kota Depok|Cilodong,49,44,1,2761,49
+12,Kota Depok|Cipayung,67,62,2,2221,67
+0,Kota Bogor|Bogor Barat,376,331,0,6291,376
+3,Kota Depok|Kecamatan Beji,29,28,1,907,29
+8,Kota Jakarta Timur|Ciracas,277,261,8,7318,277
+14,Kota Jakarta Timur|Kec. Cakung,51,51,6,2470,51
+8,Kota Jakarta Timur|Kramatjati,319,297,2,11444,319
+9,Kota Jakarta Timur|Kec. Duren Sawit,203,190,6,6029,203
+3,Kota Depok|Cimanggis,500,463,20,13326,500
+11,Kota Jakarta Selatan|Kec. Tebet,80,79,3,2222,80
+18,Kota Bekasi|Jatisampurna,418,382,15,8941,418
+6,Kota Depok|Cimanggis,80,79,1,2212,80
+7,Kota Bks|Kec. Bekasi Sel.,30,30,1,615,30
+15,Kota Bogor|Bogor Tengah,222,156,1,4412,222
+11,Kota Jakarta Selatan|Tebet,173,167,4,4942,173
+9,Kota Jakarta Timur|Cakung,153,145,3,4870,153
+1,Kota Bekasi|Bekasi Selatan,130,127,6,4245,130
+6,Kota Jakarta Timur|Cipayung,279,277,4,9830,279
+10,Kota Depok|Sawangan,135,123,5,3471,135
+2,Kota Jakarta Timur|Kec. Duren Sawit,24,24,2,464,24
+2,Kota Bks|Kec. Pd. Gede,343,337,10,9114,343
+17,Kota Depok|Bojongsari,433,400,12,10669,433
+18,Kota Depok|Cimanggis,122,109,6,3540,122
+8,Kota Jakarta Timur|Kec. Kramat jati,155,146,0,4075,155
+14,Kota Jakarta Utara|Kelapa Gading,251,250,7,7675,251
+1,Kota Bekasi|Bekasi Utara,500,496,16,17743,500
+7,Kota Jakarta Timur|Kec. Cipayung,38,38,0,2903,38
+6,Kota Bekasi|Pondokmelati,123,122,4,3545,123
+4,Kota Jakarta Timur|Kec. Duren Sawit,393,335,17,9173,393
+1,Kab. Bekasi|Kec. Tambun Utara,29,28,2,861,29
+15,Kota Bogor|Bogor Timur,170,134,0,4234,170
+4,Kota Bekasi|Bekasi Barat,247,231,9,7572,247
+12,Kota Depok|Pancoran Mas,205,201,9,4380,205
+10,Kota Depok|Kec. Limo,148,146,1,3708,148
+8,Kota Jakarta Timur|Kec. Ps. Rebo,139,129,3,4957,139
+11,Kota Jakarta Selatan|Kecamatan Setiabudi,451,440,19,14070,451
+18,Kota Bks|Kec. Jatisampurna,192,178,10,5346,192
+7,Kota Bks|Kec. Pd. Gede,108,108,0,2929,108
+9,Kota Jakarta Timur|Kec. Cakung,67,66,0,1959,67
+13,Kab. Bekasi|Kec. Tarumajaya,80,78,0,2617,80
+6,Kota Bks|Kec. Pd. Melati,81,80,2,3325,81
+2,Kota Bekasi|Pondokgede,529,519,12,14460,529
+14,Kota Jakarta Timur|Jakarta,1,1,0,11,1
+5,Kota Bekasi|Mustikajaya,365,357,2,11003,365
+7,Kota Bekasi|Pondokgede,173,172,1,4358,173
+0,Kota Bogor|Tanah Sereal,274,256,0,7699,274
+5,Kab. Bekasi|Kec. Cibitung,8,7,0,2259,8
+3,Kota Depok|Sukma Jaya,259,246,7,7435,259
+5,Kota Bekasi|Bekasi Selatan,62,59,2,2910,62
+6,Kota Bekasi|Jatiasih,159,157,1,4928,159
+1,Kota Bks|Kec. Bekasi Tim.,95,92,2,2505,95
+17,Kab. Bogor|Kec. Gn. Sindur,22,20,1,1413,22
+15,Kota Bogor|Kec. Bogor Sel.,10,7,0,835,10
+8,Kota Jakarta Timur|Cipayung,108,93,3,3733,108
+13,Kota Bekasi|Bekasi Barat,48,40,2,1362,48
+0,Kota Jakarta Barat|Kec. Grogol petamburan,92,0,0,2194,92
+6,Kota Depok|Kec. Cimanggis,14,14,0,948,14
+18,Kab. Bogor|Kota Wisata,1,1,0,43,1
+18,Kota Bks|Jatisampurna,4,3,0,87,4
+11,Kota Jakarta Barat|Kec. Grogol petamburan,90,0,0,2303,90
+1,Kota Bekasi|Medan Satria,100,100,1,3370,100
+10,Kota Depok|Beji,61,58,0,1948,61
+3,Kota Depok|Tapos,143,123,4,4771,143
+15,Kota Bogor|Bogor Selatan,211,139,1,4903,211
+12,Kota Depok|Sukma Jaya,236,228,7,8291,236
+18,Kota Depok|Kec. Tapos,59,58,2,1986,59
+6,Kota Jakarta Timur|Kec. Cipayung,144,144,6,5575,144
+5,Kota Bekasi|Jawa Barat,3,3,0,111,3
+2,Kota Bekasi|Bekasi Barat,115,113,4,2332,115
+10,Kota Jakarta Barat|Kec. Grogol petamburan,34,0,0,748,34
+9,Kota Jakarta Timur|Jatinegara,150,137,5,3887,150
+14,Kota Jkt Utara|Kec. Klp. Gading,38,38,0,2150,38
+9,Kota Jakarta Timur|Makasar,57,56,1,2245,57
+3,Kota Depok|Cilodong,38,32,2,2077,38
+17,Kota Depok|Kec. Sawangan,73,66,0,2046,73
+18,Kota Wisata Cluster Monaco Residence Block W8 No. 3|Blok W8 No.3 Cluster Monaco Perumahan Kota Wisata,1,1,0,35,1
+3,Kota Depok|Beji,152,149,2,5749,152
+2,Kota Jakarta Barat|Kec. Grogol petamburan,51,0,0,1669,51
+10,Kota Tangerang Selatan|Kec. Pamulang,28,28,0,888,28
+18,Kota Depok|Tapos,133,128,1,4136,133
+8,Kota Jakarta Barat|Kec. Grogol petamburan,95,0,0,2185,95
+12,Kota Jakarta Barat|Kec. Grogol petamburan,69,0,0,1479,69
+15,Kota Bogor|Tanah Sereal,65,59,0,2128,65
+15,Kota Bogor|Bogor Barat,84,57,0,2359,84
+10,Kota Jakarta Selatan|Kec. Jagakarsa,6,6,0,224,6
+13,Kota Bekasi|Medan Satria,219,198,6,7909,219
+6,Kota Jakarta Timur|Kec. Ciracas,12,11,0,859,12
+3,Kota Jakarta Timur|Kec. Ciracas,29,28,2,768,29
+8,Kota Jakarta Timur|Kec. Ciracas,102,94,1,2591,102
+6,Kota Jakarta Timur|Ciracas,41,41,0,2267,41
+3,Kota Depok|Kec. Cilodong,11,11,0,794,11
+3,Kota Jakarta Timur|Pasar Rebo,31,26,1,827,31
+5,Kota Bekasi|Bantargebang,9,9,0,313,9
+13,Kota Bks|Kec. Bekasi Utara,30,21,1,1146,30
+15,Kota Jakarta Barat|Kec. Grogol petamburan,103,0,0,2954,103
+7,Kota Jakarta Timur|Cipayung,73,72,3,2723,73
+3,Kota Depok|Kec. Sukmajaya,103,98,5,2547,103
+1,Kab. Bekasi|Kec. Bekasi Utara,1,1,0,42,1
+5,Kota Bks|Kec. Mustika Jaya,122,121,4,4077,122
+2,Kota Jakarta Timur|Makasar,58,58,0,2142,58
+8,Kota Depok|Cimanggis,15,15,0,553,15
+3,Kota Jakarta Selatan|Jagakarsa,20,20,0,610,20
+4,Kota Jakarta Barat|Kec. Grogol petamburan,78,0,0,1863,78
+8,Kota Jakarta Timur|Makasar,153,137,3,4532,153
+6,Kota Bks|Kec. Jatisampurna,55,54,1,1057,55
+3,Kota Jakarta Barat|Kec. Grogol petamburan,54,0,0,1787,54
+7,Kota Bks|Kec. Rawalumbu,39,39,1,2057,39
+13,Kota Bks|Kec. Bekasi Bar.,29,23,2,888,29
+6,Kota Bekasi|Jatisampurna,114,112,2,2842,114
+7,Kota Jakarta Barat|Kec. Grogol petamburan,55,0,0,1362,55
+14,Kota Jakarta Barat|Kec. Grogol petamburan,74,0,0,1063,74
+9,Kota Jakarta Timur|Kecamatan Jatinegara,76,73,0,2312,76
+1,Kota Jakarta Barat|Kec. Grogol petamburan,47,0,0,1128,47
+12,Kota Jakarta Selatan|Kec. Jagakarsa,29,29,1,1283,29
+16,Kota Bogor|Bogor Utara,114,84,0,2913,114
+4,Kota Bks|Kec. Bekasi Bar.,141,131,5,5023,141
+8,Kota Jakarta Selatan|Jagakarsa,31,29,1,1164,31
+2,Kota Jakarta Timur|Kec. Makasar,44,44,2,1197,44
+13,Kota Bks|Kecamatan Medan Satria,99,96,0,3625,99
+8,Kota Jakarta Timur|Kec. Makasar,24,23,2,1074,24
+9,Kota Jakarta Timur|Kec. Pulo Gadung,63,57,1,2347,63
+12,Kota Depok|Jl. Griya Depok Asri Estate No.BLOK B8/9,1,1,0,16,1
+17,Kota Depok|Kec. Bojongsari,41,39,1,1614,41
+6,Kota Bks|Kec. Jatiasih,68,68,3,2591,68
+15,Kota Bogor|Kec. Bogor Utara,18,13,0,412,18
+5,Kab. Bekasi|Kec. Setu,10,9,0,286,10
+9,Kota Jakarta Timur|Kec. Makasar,20,19,1,691,20
+10,Kota Depok|Kec. Sawangan,54,52,3,1370,54
+2,Kota Jakarta Timur|Duren Sawit,38,37,1,800,38
+1,Kota Bks|Kec. Bekasi Sel.,27,26,1,919,27
+18,Kota Depok|Kec. Cimanggis,27,26,1,1063,27
+13,Kota Jakarta Barat|Kec. Grogol petamburan,84,0,0,2251,84
+10,Kota Depok|Kecamatan Beji,36,35,0,1360,36
+15,Kota Batu|No.10 Jalan Rambutan,1,0,0,13,1
+0,Kota Bogor|Kec. Tanah Sereal,17,15,0,384,17
+15,Kota Bogor|Kec. Bogor Tim.,11,6,0,238,11
+5,Kota Jakarta Barat|Kec. Grogol petamburan,53,0,0,1093,53
+13,Kab. Bekasi|Kec. Babelan,7,6,3,331,7
+6,Kota Jakarta Barat|Kec. Grogol petamburan,34,0,0,327,34
+18,Kota Wisata Residence Cluster Ub Vancouver Block Ub3 No. 11|Blok UB3 No.11 Cluster UB Vancouver Perumahan Kota Wisata,2,2,0,56,2
+16,Kab. Bogor|Kecamatan Bojonggede,3,1,0,792,3
+3,Kota Depok|Kec. Tapos,57,49,2,1767,57
+17,Kota Depok|Pancoran Mas,8,7,0,202,8
+10,Kota Depok|Cipayung,19,18,0,753,19
+2,Kota Administrasi Jakarta Timur|Jl. Perhub Raya No.BLOK B/25,1,1,0,21,1
+1,Kota Bekasi|Bekasi Barat,15,14,0,789,15
+10,Kota Jakarta Selatan|Jagakarsa,15,14,2,508,15
+1,Kota Bks|Médan Satria,1,1,0,24,1
+5,Kota Bekasi|Jl. Intan 3 No.BLOK I,2,2,0,38,2
+1,Kota Bks|Kecamatan Medan Satria,85,85,0,2407,85
+17,Kota Depok|Jl. Talaga Golf Muchtar No.BL B2/8,1,1,0,24,1
+7,Kota Bekasi|Jl. Blok D No.12,1,1,0,39,1
+6,Kota Jakarta Timur|DKI Jakarta,1,1,0,22,1
+2,Kota Bks|Kec. Bekasi Bar.,61,60,1,1182,61
+18,Kab. Bogor|Kec. Cileungsi,33,31,3,2357,33
+16,Kab. Bogor|Kec. Sukaraja,7,6,0,140,7
+3,Kota Depok|Kec. Pancoran Mas,3,3,0,103,3
+2,Kota Bekasi|Jl. Pondok Hijau Mas 2 No.BLOK B4,1,1,0,14,1
+15,Kota Batu|Jl. Teratai No.5,1,0,0,10,1
+1,Kab. Bekasi|Kec. Babelan,34,32,0,1190,34
+1,Kota Bks|Bekasi Utara,1,1,0,35,1
+8,Kota Jakarta Selatan|Pasar Minggu,11,4,2,364,11
+2,Kota Bks|Kec. Pondokgede,20,19,0,372,20
+3,Kota Jakarta Selatan|Kec. Jagakarsa,6,6,0,164,6
+5,Kota Bks|Kec. Bekasi Sel.,15,15,1,533,15
+9,Kota Jakarta Barat|Kec. Grogol petamburan,23,0,0,546,23
+0,Kota Bogor|Kec. Bogor Bar.,6,5,0,88,6
+5,Kota Bks|Rawa Lumbu,1,1,0,52,1
+2,Kota Bekasi|Rawalumbu,1,1,0,33,1
+7,Kab. Bogor|Kec. Gn. Putri,15,13,0,916,15
+15,Kota Bogor|Kecamatan Bogor Tengah,6,5,0,703,6
+16,Kab. Bogor|Kec. Cibinong,8,6,0,157,8
+10,Kota Tangerang Selatan|Jl. Bukit Utara 2 No.BLOK B4/3,1,1,0,42,1
+8,Kota Depok|Kec. Cimanggis,2,2,0,70,2
+4,Kota Bekasi|Jawa Barat,2,2,0,44,2
+16,Kota Bogor|Tanah Sereal,22,17,0,548,22
+14,Kota Jakarta Timur|Matraman,2,2,0,47,2
+9,Kota Jakarta Timur|DKI Jakarta,1,1,0,39,1
+16,Kota Bogor|Kec. Bogor Utara,7,6,0,167,7
+8,Kota Jakarta Selatan|Jakarta,2,2,0,58,2
+0,Kota Bogor|Jl. Taman Sari 3 No.BL. V11 - 3,1,1,0,19,1
+13,Kota Bekasi|Jl. Kavling Harapan RT.001/RW.031 No.11 B,1,1,0,36,1
+7,Kota Bks|Kec. Pondokgede,3,3,0,87,3
+2,Kota Bks|Kecamatan Pindokgede,1,1,0,21,1
+6,Kota Jakarta Timur|Kec. Cioayung,1,1,0,25,1
+6,Kab. Bogor|Kec. Gn. Putri,9,7,1,751,9
+16,Kota Jakarta Barat|Kec. Grogol petamburan,50,0,0,1556,50
+7,Kota Bekasi|Jawa Barat,1,1,0,16,1
+8,Kota Jakarta Selatan|Ps. Minggu,2,1,0,77,2
+15,Kota Batu|Depan Gerbang Pusdikintel,1,1,0,22,1
+4,Kota Jakarta Timur|Jln tumpi 4 blok CE 2 nomor 5B,1,1,0,11,1
+0,Kota Bogor|Jl. Perum Bukit Cimanggu VIlla No.BLOK MN/14,2,2,0,40,2
+12,Kota Depok|Kec. Cilodong,15,13,0,511,15
+4,Kota Administrasi Jakarta Timur|Jl. Kav Agraria No.N7/151,1,1,0,31,1
+10,Kota Depok|Jl. Komplek Arco No.BLOK A/82,1,1,0,26,1
+13,Kota Administrasi Jakarta Timur|Jl. Pulau Batam No.BL-D11/09,1,1,0,26,1
+3,Kota Depok|Jl. Chery 1 No.BL CC 2/06,1,1,0,27,1
+7,Kota Bekasi|Bantargebang,13,13,0,439,13
+7,Kota Jakarta Timur|Makasar,2,2,0,68,2
+2,Kota Jakarta Timur|Kec. Pd. Gede,1,1,0,28,1
+8,Kota Jakarta Selatan|Kec. Jagakarsa,15,10,2,484,15
+12,Kota Depok|Kec Beji,2,2,0,47,2
+17,Kota Depok|Kec. Pancoran Mas,1,1,1,47,1
+11,Kota Jakarta Selatan|QRJP+2PH Menteng Atas,1,1,0,20,1
+15,Kota Batu|Jl. H. Mansyur No.28E,1,0,0,28,1
+1,Kab. Bekasi|Kec. Tambun Sel.,2,2,1,67,2
+3,Kota Jakarta Timur|Kec. Ps. Rebo,5,4,0,145,5
+15,Kota Bogor|Kec. Bogor Bar.,7,3,0,125,7
+1,Kota Bekasi|Bekasi. Alfamart Danita,1,1,0,13,1
+3,Kota Depok|Jl. Permata 3 No.BLOK A2/5,1,1,0,19,1
+2,Kota Bks|Bekasi Barat,1,1,0,20,1
+18,Kota Bekasi|Bantargebang,3,2,0,96,3
+6,Kota Depok|Jl. Kavling No.37,1,1,0,16,1
+15,Kota Bogor|Gg. Mekar Jaya No.29,2,1,0,23,2
+6,Kota Jakarta Timur|Jakarta,1,1,0,35,1
+15,Kota Batu|Jl. Durian No. 2,1,1,0,18,1
+10,Kota Depok|Jawa Barat,2,2,0,72,2
+0,Kab. Bogor|Kec. Kemang,2,2,0,36,2
+18,Kota Bekasi|CC10/15,1,1,0,16,1
+7,Kota Bks|Rawa Lumbu,1,1,0,28,1
+10,Kota Depok|Kec. Cipayung,1,1,0,44,1
+15,Kota Batu|Jl. Kapten Yusuf,1,1,0,40,1
+18,Kota Wisata Cluster America Residence Block A2 No. 15|Blok A2 No.15 Cluster America Perumahan Kota Wisata,1,1,0,26,1
+3,Kota Depok|Kec. Ciracas,1,1,1,38,1
+12,Kota Depok|Jl. Ksu / Pemancar Rri Kp Cikupa No.33,1,1,0,27,1
+10,Kota Depok|Kavling UI Sektor Barat Blok F No.11-19,1,1,0,38,1
+7,Kota Bks|Kec. Mustika Jaya,1,1,0,38,1
+5,Kota Bekasi|Cluster Botanica No.3,1,1,0,43,1
+18,Kota Bekasi|Jawa Barat,1,1,0,18,1
+12,Kota Depok|Jl. Raya Ksu/ Pemancar Rri Kp.Parung Serab No.23/51,1,1,0,34,1
+17,Kota Depok|Jl. Telaga Golf Muchtar No.BLOK E11/16,1,1,0,14,1
+5,Kab. Bekasi|Kec. Mustika Jaya,3,3,0,65,3
+13,Kota Administrasi Jakarta Timur|Jl. Komplek Pulo Gebang Permai Blok H8 No.BL-H9/25,1,0,0,25,1
+2,Kota Bks|Bekasi Selatan,5,5,0,114,5
+5,Kab. Bekasi|Kec. Cikarang Bar.,4,4,0,160,4
+9,Kota Jakarta Timur|Jakarta,1,1,0,26,1
+0,Kab. Bogor|Kec. Ciomas,3,3,0,62,3
+6,Kota Jakarta Timur|Dki Jakarta,1,1,0,30,1
+18,Kota Bekasi|CC16/1,1,0,0,21,1
+13,Kota Jakarta Utara|Cilincing,6,6,0,204,6
+2,Kota Bekasi|Jl. Cenrawasih IX Blok 6A No.BLOK A17/158,1,1,0,23,1
+15,Kota Batu|Jl. H Mansyur II No. 47,1,1,0,27,1
+16,Kota Bogor|Kec. Tanah Sereal,2,2,0,58,2
+9,Kota Administrasi Jakarta Timur|Jl. Komplek Eramas 2000 No.BL. A6/08,1,1,0,27,1
+15,Kota Batu|Kebun Raya Residence Cluster Citra Park Ext No. 22,1,1,0,19,1
+17,Kota Depok|Jawa Barat,1,1,0,14,1
+0,Kab. Bogor|Ciomas,1,1,0,14,1
+10,Kota Tangerang Selatan|Jl. Bukit Utara 3 No.BLOK B6/6,1,1,0,30,1
+0,Kab. Bogor|Kec. Tamansari,1,1,0,23,1
+2,Kota Bks|Pondok Gedé,1,1,0,23,1
+12,Kota Depok|Jawa Barat,3,3,0,70,3
+3,Kota Depok|Jl. Inpres No.BLK CC/ 71,1,1,0,24,1
+7,Kota Bekasi|Blok Gcr No.80,1,1,0,27,1
+18,Kota Wisata Residence|Cluster Bellevue,1,1,0,36,1
+11,Kota Jakarta Selatan|Jakarta,2,2,0,67,2
+15,Kota Batu|Gg. Jengkol,2,2,0,52,2
+15,Kota Bogor|Gg. Masjid No.5,1,1,0,22,1
+10,Kota Depok|Kec. Cinere,1,1,0,17,1
+5,Kota Bekasi|Gg. Bahar No.28,1,1,0,30,1
+10,Kota Depok|Kec. Bojongsari,1,1,0,39,1
+3,Kota Depok|Jl. Inpres No.BLK CC/ 50,1,1,0,21,1
+16,Kota Bogor|Jl. Kav Btn No.H/9/8,1,1,0,18,1
+11,Kota Jakarta Pusat|Menteng,1,1,0,11,1
+14,Kota Jakarta Pusat|Cempaka Putih,3,3,0,47,3
+13,Kota Jakarta Timur|RXH5+Q9G Cakung Timur,2,2,0,73,2
+9,Kota Administrasi Jakarta Timur|Jl. Komplek Eramas 2000 No.BL B9/15,1,1,0,29,1
+7,Kota Bekasi|Jl. Blok D No.6,1,1,0,23,1
+15,Kota Batu|Jl. Rambutan No.19,1,0,0,16,1
+0,Kab. Bogor|Kec. Dramaga,2,2,0,46,2
+0,Kab. Bogor|Kec. Sukaraja,4,4,0,124,4
+18,Kota Wisata Residence Cluster Pesona Orlando|Blok RA4 No.15 Jalan Orlando Selatan Cluster Pesona Orlando Perumahan Kota Wisata,1,1,0,27,1
+10,Kota Depok|Jl. Kp.Grogol Sebrang No.22,1,1,0,43,1
+11,Kota Jakarta Selatan|Rt6rw6,1,1,0,22,1
+12,Kota Depok|Jl. Kavling Anturium No.22,1,1,0,25,1
+12,Kota Jakarta Selatan|DKI Jakarta,1,1,0,27,1
+3,Kota Depok|Jawa Barat,1,1,0,25,1
+4,Kota Administrasi Jakarta Timur|Jawa Barat 17136,1,1,0,33,1
+15,Kota Batu|Jl. Haminte Sanusi,1,1,0,19,1
+15,Kota Bogor|Jl. Komplek Perumda No.BLOK C/11,1,1,0,18,1
+12,Kota Depok|Perumahan Kavling BBM Asri Blok B No.29,1,1,0,36,1
+10,Kota Depok|Bojongsari,2,2,0,65,2
+11,Kota Jakarta Selatan|Karet Kuningan,1,1,0,21,1
+9,Kota Administrasi Jakarta Timur|Jl. Komplek Eramas 2000 No.BL. A7/21,1,1,0,34,1
+10,Kota Depok|1,1,1,0,32,1
+15,Kota Batu|Gg. Bebas,1,0,0,34,1
+12,Kota Depok|Jl. Pesona Khayangan Blok Dy No.BLOK BH/4,1,1,0,22,1
+17,Kab. Bogor|Kec. Parung,1,1,0,67,1
+13,Kota Harapan Indah Residence Cluster Asera One South|Blok 18S No.9 Jalan Asera Cluster Asera One South Perumahan Kota Harapan Indah,1,1,0,29,1
+12,Kota Depok|Sukmajaya,2,2,0,58,2
+15,Kota Batu|Perum Kanara Green Village Blok A No.1,1,1,0,22,1
+8,Kota Jakarta Timur|Kramat Jati,1,1,0,35,1
+7,Kota Bks|Bekasi Selatan,1,1,0,17,1
+6,Kab. Bekasi|Kec. Jatisampurna,1,1,0,33,1
+15,Kota Bogor|Gg. Emad No.49,1,0,0,20,1
+0,Kota Bogor|Jl. Tanjung 3 No.BLOK O10/14,1,1,0,34,1
+1,Kab. Bekasi|Kecamatan Medan Satria,1,1,0,31,1
+3,Kota Depok|Pancoran Mas,1,1,0,34,1
+3,Kota Depok|No.257 RT.6/RW.28,1,1,0,16,1
+1,Kota Bekasi|Rawalumbu,2,2,0,63,2
+15,Kota Batu|Gg. Acing No. 87,1,0,0,22,1
+7,Kota Bks|Kec. Bantar Gebang,5,5,0,177,5
+18,Kota Jakarta Timur|Kec. Ciracas,1,1,0,24,1
+10,Kota Tangerang Selatan|Jl. Bukit Selatan 12 No.BLOK G3/12,1,1,1,55,1
+9,Kota Administrasi Jakarta Timur|Jl. Kelurahan 1 No.GG B/08,1,1,0,22,1
+1,Kota Bks|Kec. Babelan,1,1,0,24,1
+6,Kota Bekasi|Jawa Barat,1,1,0,15,1
+18,Kota Depok|Dépok,1,1,0,29,1
+2,Kota Administrasi Jakarta Timur|Jl. Kavaleri No.BLK G/27,1,1,0,14,1
+3,Kota Depok|No.239 RT.1/RW.21,2,2,0,52,2
+9,Kota Administrasi Jakarta Timur|Jl. Kav Ptb Dki Blok C No.1,1,1,0,13,1
+16,Kab. Bogor|Kec. Citeureup,1,1,0,20,1
+4,Kota Jakarta Timur|Dki Jakarta,1,1,0,19,1
+12,Kota Depok|Depok,1,1,0,15,1
+4,Kota Administrasi Jakarta Timur|Jl. Kav Agraria No.172,1,1,1,82,1
+7,Kota Bks|Bekasi,1,1,0,28,1
+12,Kota Depok|Jl. Komplek Suka Maju Permai No.T-2,1,1,0,28,1
+3,Kota Depok|Jl. Bumi 2 No.BLOK A/07,1,1,0,12,1
+5,Kota Bekasi|Jl. Horison Tower No.BLOK  F111,1,1,0,30,1
+15,Kota Batu|Jl. H Mubarok No. 29,1,0,0,27,1
+5,Kab. Bekasi|Kec. Bekasi Tim.,1,1,0,14,1
+12,Kota Depok|Jl. Depok Pesona Estate 1 No.BLOK R/14,1,1,0,14,1
+3,Kota Depok|No.7 RT.5/RW.26,1,1,1,64,1
+2,Kota Bekasi|Jl. Palem Raya No.BLOK DD24,1,1,0,28,1
+13,Kab. Bekasi|RXPP+5P7 Pusaka Rakyat,1,1,0,23,1
+7,Kota Bekasi|Komplek Kavling Auri Blok IV No.1E,1,1,0,25,1
+16,Kab. Bogor|Kec. Bojonggede,1,0,0,28,1
+9,Kota Jakarta Timur|Negara,1,1,1,85,1
+5,Kota Legenda|Asa Padel Club Dukuh,1,1,0,14,1
+2,Kota Bks|Sel.,1,1,0,13,1
+0,Kota Bogor|Gg. Kelor No.44,1,1,0,25,1
+15,Kota Bogor|Jl. Pahlawan Belakang 144 No.B4,2,2,0,35,2
+2,Kota Bks|Kec. Jatiasih,1,1,0,15,1
+15,Kota Batu|Jl. Durian No. 1,1,0,0,25,1
+15,Kota Bogor|Kec. Tanah Sereal,1,0,0,22,1
+4,Kota Administrasi Jakarta Timur|Jl. Kav Dki No.C-12/6,1,1,0,17,1
+1,Kota Bekasi|Jawa Barat,3,3,0,53,3
+0,Kota Bogor|Jl. Perum Bukit Cimanggu VIlla No.BLOK M1/1,1,1,0,28,1
+1,Kota Bekasi|Q2M6+23X Harapan Baru,1,1,0,38,1
+10,Kota Tangerang Selatan|Jl. Bukit Selatan 12 No.BLOK G3/2,1,1,0,31,1
+1,Kota Bekasi|ok,1,1,0,21,1
+5,Kota Bks|Kec. Bantar Gebang,2,2,0,81,2
+12,Kota Depok|Kec. beji,1,1,0,13,1
+2,Kota Administrasi Jakarta Timur|Jl. Zeni No.BLK G/93,1,1,0,33,1
+7,Kota Jakarta Timur|DKI Jakarta,1,1,0,26,1
+4,Kota Administrasi Jakarta Timur|Jl. Kavling Agraria No.116,1,1,0,29,1
+3,Kota Depok|Jl. Permata 3 No.BLOK A2/1,1,1,0,18,1
+5,Kota Bekasi|M2G5+JPH Padurenan,1,1,0,29,1
+4,Kota Bks|Kec. Pd. Gede,1,1,0,182,1
+15,Kota Batu|Kebun Raya Residence Blok E No.21,1,1,0,304,1
+4,Kota Jakarta Timur|DKI Jakarta,1,1,0,10,1
+15,Kota Bogor|Jl. Matahari No.BLOK S7/10,1,0,0,25,1
+1,Kota Bekasi|Jl. Prof. Moh. Yamin Delta 3 No.7G,1,1,0,18,1
+15,Kota Bogor|Bogor. Uniko Coffee And Eatery Loji,1,0,0,12,1
+16,Kab. Bogor|Kec. Babakan Madang,1,0,0,342,1
+15,Kota Bogor|Jawa Barat,1,1,0,536,1
+#DUR h,k,m,n,s,bins
+17,1,wp,184,194.35,128 12 6 9 3 5 3 6 3 2 2 3 2 0 0 0 0 0 0 0 0 0 0
+17,1,pk,184,583.82,1 13 18 21 24 25 35 20 12 8 2 5 0 0 0 0 0 0 0 0 0 0 0
+17,1,wpk,184,0,184 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17,1,pwd,184,244.62,69 52 31 13 9 4 2 1 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0
+17,1,wd,180,868.82,29 18 15 10 12 6 12 14 8 7 10 9 12 9 6 3 0 0 0 0 0 0 0
+17,1,wdod,180,241.03,3 60 67 28 7 10 3 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17,1,oda,180,1235.79,4 1 2 4 6 8 9 29 22 18 19 28 15 6 8 1 0 0 0 0 0 0 0
+17,1,atc,180,442.85,4 12 41 40 25 10 19 13 9 1 3 3 0 0 0 0 0 0 0 0 0 0 0
+14,1,wp,270,281.43,192 27 11 6 5 3 5 2 3 3 1 4 5 2 1 0 0 0 0 0 0 0 0
+14,1,pk,270,1360.04,1 7 11 22 27 27 39 24 31 19 15 23 9 12 3 0 0 0 0 0 0 0 0
+14,1,wpk,270,0,270 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+14,1,pwd,270,496,69 43 39 22 17 30 34 6 2 5 0 1 0 1 0 0 1 0 0 0 0 0 0
+14,1,wd,262,1162.18,32 24 26 19 15 15 27 20 7 21 11 17 10 7 10 1 0 0 0 0 0 0 0
+14,1,wdod,262,331.13,7 102 88 41 7 9 5 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+14,1,oda,262,1084.62,18 20 17 17 18 24 28 31 25 20 21 10 7 4 2 0 0 0 0 0 0 0 0
+14,1,atc,262,779.29,3 29 52 40 38 26 17 18 10 10 4 8 4 1 1 0 1 0 0 0 0 0 0
+4,1,wp,190,1547.71,40 17 8 8 9 5 11 10 7 5 6 12 9 8 5 12 6 9 3 0 0 0 0
+4,1,pk,190,1253.66,0 4 7 4 9 7 26 20 21 25 19 25 8 7 5 0 1 1 1 0 0 0 0
+4,1,wpk,190,0,190 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+4,1,pwd,190,234.85,85 48 20 8 2 7 8 4 3 1 2 1 0 0 0 1 0 0 0 0 0 0 0
+4,1,wd,185,455.41,43 29 19 21 10 13 8 13 7 5 8 5 1 3 0 0 0 0 0 0 0 0 0
+4,1,wdod,185,231.25,12 72 49 31 13 3 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+4,1,itd,139,1354.62,0 0 0 0 0 0 6 14 8 15 22 20 17 21 10 5 0 1 0 0 0 0 0
+4,1,oda,185,838.75,8 13 12 10 14 13 28 19 19 13 12 10 4 9 1 0 0 0 0 0 0 0 0
+4,1,atc,185,597.02,2 15 35 38 19 16 18 13 6 8 2 8 1 0 3 0 0 1 0 0 0 0 0
+5,0,wp,1637,10837.93,1344 125 65 40 14 8 8 1 3 2 0 0 0 1 0 0 0 0 0 0 4 1 21
+5,0,pk,1635,6561.06,41 88 120 142 167 136 280 222 158 98 70 63 16 14 12 4 1 2 1 0 0 0 0
+5,0,wpk,1635,0,1635 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+5,0,pwd,1635,1953.18,725 440 229 89 45 20 29 17 6 6 3 2 1 5 7 3 2 5 0 1 0 0 0
+5,0,wd,1589,4382.55,319 270 187 127 120 97 128 82 62 42 48 47 28 22 2 2 2 2 2 0 0 0 0
+5,0,wdod,1589,2859.01,13 349 471 296 174 96 110 30 34 5 3 8 0 0 0 0 0 0 0 0 0 0 0
+5,0,itd,770,10992.97,0 0 0 0 1 1 2 22 22 36 66 109 91 103 159 105 35 16 2 0 0 0 0
+5,0,oda,1589,16993.19,6 4 9 12 19 30 66 81 130 132 140 205 181 236 199 112 19 8 0 0 0 0 0
+5,0,atc,1592,3769.22,68 344 359 254 158 88 116 68 29 22 20 26 12 15 8 1 2 2 0 0 0 0 0
+10,0,wp,1246,6224.36,961 82 64 35 26 13 23 15 3 4 1 5 0 0 0 0 0 0 0 0 0 0 14
+10,0,pk,1246,6125.6,13 38 35 42 45 77 209 255 184 129 102 80 21 11 3 2 0 0 0 0 0 0 0
+10,0,wpk,1246,0,1246 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+10,0,pwd,1246,952.97,997 137 52 14 9 4 8 1 0 1 2 5 1 2 3 0 3 6 1 0 0 0 0
+10,0,wd,1214,5845.87,81 106 102 87 85 94 115 102 93 57 61 89 60 45 24 6 3 3 1 0 0 0 0
+10,0,wdod,1214,1653.59,32 405 390 204 111 36 26 3 2 1 0 4 0 0 0 0 0 0 0 0 0 0 0
+10,0,oda,1213,9040.26,35 11 21 25 48 46 94 106 115 115 114 174 116 129 54 9 1 0 0 0 0 0 0
+10,0,atc,1213,2816.73,17 109 267 310 193 94 91 51 34 18 8 10 4 3 3 0 1 0 0 0 0 0 0
+2,0,wp,1694,8536.98,1488 81 34 30 20 13 7 2 0 0 0 0 0 0 0 0 0 0 0 0 0 1 18
+2,0,pk,1693,3717.28,82 276 304 286 227 166 179 81 42 13 10 16 6 4 0 1 0 0 0 0 0 0 0
+2,0,wpk,1693,0,1693 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+2,0,pwd,1693,2342.27,1026 452 103 30 22 6 5 0 0 2 1 2 1 2 6 7 3 10 13 1 1 0 0
+2,0,wd,1645,4642.77,172 263 194 182 150 128 178 112 97 58 31 37 25 9 7 0 1 1 0 0 0 0 0
+2,0,wdod,1645,2120.53,37 672 498 217 116 39 41 17 2 5 0 1 0 0 0 0 0 0 0 0 0 0 0
+2,0,oda,1645,11393.52,37 61 44 46 50 55 163 158 151 133 150 226 167 133 63 6 0 2 0 0 0 0 0
+2,0,atc,1645,4961.63,22 169 345 286 207 130 139 85 68 55 31 48 27 16 14 2 1 0 0 0 0 0 0
+13,0,wp,1535,15147.38,572 217 176 114 85 63 86 72 32 19 18 22 9 3 6 3 0 1 0 0 1 3 33
+13,0,pk,1531,6376.27,37 85 135 122 139 152 249 190 108 98 57 81 32 22 19 3 0 2 0 0 0 0 0
+13,0,wpk,1531,0,1531 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+13,0,pwd,1528,4781.36,445 194 125 80 82 60 137 118 90 62 43 36 19 7 4 5 2 12 5 0 2 0 0
+13,0,wd,1453,7421.52,170 213 117 106 102 74 136 103 65 77 73 75 47 45 23 8 2 1 1 1 6 3 5
+13,0,wdod,1453,2871.21,10 220 337 351 192 126 139 44 20 6 5 0 2 0 1 0 0 0 0 0 0 0 0
+13,0,oda,1455,12964.28,30 15 12 24 36 27 73 77 108 129 124 256 196 210 108 22 3 5 0 0 0 0 0
+13,0,atc,1458,4080.41,48 190 328 274 170 108 124 60 31 22 25 26 16 15 13 2 4 1 0 0 0 0 1
+1,0,wp,1781,10850.01,1542 99 44 26 15 7 7 4 2 0 1 1 0 0 0 0 1 0 0 0 0 4 28
+1,0,pk,1780,4344.04,52 238 294 285 245 185 234 108 57 43 17 16 3 2 0 1 0 0 0 0 0 0 0
+1,0,wpk,1780,0,1780 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1,0,pwd,1780,2385.83,722 626 157 82 52 44 36 9 12 2 2 3 6 3 5 2 3 6 8 0 0 0 0
+1,0,wd,1737,6699.3,219 238 164 125 106 95 177 132 100 80 62 93 58 54 28 2 2 2 0 0 0 0 0
+1,0,wdod,1737,3432.27,11 238 442 390 286 126 135 71 19 11 4 3 0 1 0 0 0 0 0 0 0 0 0
+1,0,itd,764,10681.42,1 0 0 0 1 1 12 17 26 29 35 62 90 201 194 58 29 8 0 0 0 0 0
+1,0,oda,1737,17718.69,15 15 18 20 28 38 75 88 108 136 136 230 234 291 214 65 20 5 0 1 0 0 0
+1,0,atc,1737,4928.27,56 253 333 308 202 126 153 78 58 38 21 46 19 27 11 6 1 1 0 0 0 0 0
+7,0,wp,1364,11704.82,891 143 87 64 48 29 39 17 6 6 1 3 0 0 0 0 0 0 0 0 0 4 26
+7,0,pk,1364,3985.67,39 103 155 187 210 175 216 106 71 41 23 28 4 4 2 0 0 0 0 0 0 0 0
+7,0,wpk,1364,0,1364 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+7,0,pwd,1364,2311.51,584 343 109 77 66 40 54 34 12 5 2 5 5 2 5 6 1 8 5 0 1 0 0
+7,0,wd,1313,4764.69,179 186 111 103 95 78 146 100 68 63 45 50 30 34 19 1 2 1 2 0 0 0 0
+7,0,wdod,1313,2105.86,20 313 415 244 159 69 71 9 1 9 3 0 0 0 0 0 0 0 0 0 0 0 0
+7,0,itd,706,8597.87,0 0 0 2 1 6 24 26 51 47 49 91 97 117 105 60 25 5 0 0 0 0 0
+7,0,oda,1313,8680.03,48 67 66 49 53 55 100 120 117 125 84 134 122 96 61 13 3 0 0 0 0 0 0
+7,0,atc,1313,4346.39,18 144 281 218 145 108 94 71 45 46 24 40 29 19 23 5 3 0 0 0 0 0 0
+12,0,wp,1679,11667.41,1293 146 79 41 34 26 15 10 6 3 0 0 0 0 0 0 0 0 0 0 0 2 24
+12,0,pk,1676,8056.98,32 47 50 55 94 126 270 319 248 166 117 84 39 21 6 0 0 2 0 0 0 0 0
+12,0,wpk,1676,0,1676 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+12,0,pwd,1676,1336.14,1395 162 37 10 7 7 19 3 3 3 5 3 5 2 6 2 0 2 3 1 0 0 1
+12,0,wd,1619,4950.6,229 254 208 139 119 97 155 119 86 60 44 50 21 20 6 6 2 1 2 1 0 0 0
+12,0,wdod,1619,2447.03,76 530 344 258 189 111 80 19 10 2 0 0 0 0 0 0 0 0 0 0 0 0 0
+12,0,itd,754,8505.57,0 0 1 0 0 1 9 25 49 72 63 141 91 135 129 32 4 1 1 0 0 0 0
+12,0,oda,1619,12664.37,28 7 21 28 28 42 136 163 183 184 146 222 161 158 93 17 1 0 0 1 0 0 0
+12,0,atc,1620,3779.5,17 197 344 360 239 130 161 76 39 19 12 9 6 7 2 0 0 1 1 0 0 0 0
+5,1,wp,226,382.6,138 13 16 8 9 7 12 7 4 4 1 2 1 2 1 0 0 0 0 0 0 1 0
+5,1,pk,226,1264.32,0 0 2 6 12 20 45 31 26 27 20 20 9 4 2 2 0 0 0 0 0 0 0
+5,1,wpk,226,0,226 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+5,1,pwd,226,345.15,76 60 43 16 12 4 4 4 1 2 0 0 0 0 0 1 2 1 0 0 0 0 0
+5,1,wd,221,898.5,40 31 24 13 9 9 22 15 13 9 7 6 8 4 5 2 2 2 0 0 0 0 0
+5,1,wdod,221,383.62,0 49 61 45 28 16 15 3 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+5,1,itd,156,2787.81,0 0 0 0 0 0 0 0 10 2 5 11 17 26 26 28 15 13 3 0 0 0 0
+5,1,oda,221,1977.36,3 2 1 2 4 7 12 18 21 24 16 31 26 26 22 5 0 1 0 0 0 0 0
+5,1,atc,221,461.24,6 53 54 36 20 20 8 7 5 2 3 5 0 2 0 0 0 0 0 0 0 0 0
+3,0,wp,1597,9448.37,898 163 123 119 61 50 69 31 19 11 8 9 1 2 2 2 0 1 1 0 1 5 21
+3,0,pk,1595,6977.9,32 50 98 103 126 125 276 244 200 129 56 99 36 11 9 0 0 1 0 0 0 0 0
+3,0,wpk,1595,0,1595 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+3,0,pwd,1595,2654.51,631 411 241 112 68 43 24 16 5 2 2 4 1 4 4 5 2 10 5 2 3 0 0
+3,0,wd,1543,4052.75,287 260 181 128 116 94 133 101 74 40 43 47 18 15 5 0 1 0 0 0 0 0 0
+3,0,wdod,1543,2276.05,129 418 318 326 189 81 50 27 3 2 0 0 0 0 0 0 0 0 0 0 0 0 0
+3,0,itd,654,7701.68,1 0 0 1 0 0 5 13 35 49 55 129 108 101 110 34 8 5 0 0 0 0 0
+3,0,oda,1543,13052.51,13 6 9 22 25 26 99 126 152 173 130 270 196 176 106 12 1 1 0 0 0 0 0
+3,0,atc,1544,3886.8,23 153 323 312 222 151 163 70 40 30 14 22 8 8 2 2 0 0 1 0 0 0 0
+18,1,wp,234,155.57,173 18 11 9 11 1 6 3 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
+18,1,pk,234,1438.61,0 1 6 11 8 15 38 38 27 24 21 15 14 11 2 1 0 1 0 1 0 0 0
+18,1,wpk,234,0,234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+18,1,pwd,234,129.22,158 47 14 7 4 2 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+2,0,itd,856,11129.47,3 1 1 0 0 5 22 28 44 42 38 101 122 165 178 75 20 11 0 0 0 0 0
+2,1,wp,245,95.33,208 11 6 6 5 2 1 3 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+2,1,pk,245,631.85,0 23 42 39 38 36 33 14 11 5 2 0 1 1 0 0 0 0 0 0 0 0 0
+2,1,wpk,245,0,245 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+2,1,pwd,245,207.96,126 81 22 9 4 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0
+2,1,wd,243,1000.22,20 31 22 15 17 20 31 14 22 10 10 11 6 9 4 0 0 0 1 0 0 0 0
+2,1,wdod,243,331.24,4 93 69 44 15 5 9 3 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+2,1,itd,227,3804.46,0 0 1 0 0 1 1 3 5 4 10 21 25 30 57 42 12 13 1 1 0 0 0
+2,1,oda,243,1350.39,9 11 12 9 10 7 24 32 39 20 19 25 16 6 4 0 0 0 0 0 0 0 0
+2,1,atc,243,914.41,5 21 32 42 29 28 29 11 8 7 6 11 2 5 4 1 0 1 0 1 0 0 0
+8,0,wp,1635,9488.6,1255 138 66 34 28 21 21 11 12 4 8 4 4 3 1 0 1 0 0 0 1 2 21
+8,0,pk,1625,8285.54,28 53 67 94 118 128 202 214 195 162 136 128 44 35 13 4 2 1 0 0 0 1 0
+8,0,wpk,1625,0,1625 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+8,0,pwd,1625,3083.53,725 312 180 94 54 40 62 46 27 21 9 12 9 5 5 4 4 7 5 2 2 0 0
+8,0,wd,1547,5629.56,246 269 178 125 108 88 125 100 80 58 40 48 37 24 7 2 0 2 1 3 2 0 4
+8,0,wdod,1547,2036.56,68 577 512 210 76 46 29 13 4 3 1 5 0 2 1 0 0 0 0 0 0 0 0
+8,0,oda,1545,13313.61,22 6 11 18 29 33 97 123 154 142 124 251 207 189 123 14 2 0 0 0 0 0 0
+8,0,atc,1548,4154.42,34 144 300 289 225 153 170 98 49 17 14 20 17 7 7 3 0 0 0 0 1 0 0
+9,0,wp,1227,5187.29,1104 35 17 5 10 7 11 5 7 4 0 6 0 0 0 0 0 0 0 0 0 4 12
+9,0,pk,1227,3932.73,38 122 138 140 137 144 181 115 85 35 25 45 12 6 3 1 0 0 0 0 0 0 0
+9,0,wpk,1227,0,1227 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+9,0,pwd,1227,1602.75,400 439 172 77 37 28 39 9 4 4 1 1 2 2 3 1 1 4 3 0 0 0 0
+9,0,wd,1206,4174.97,218 177 134 97 82 75 121 99 64 43 21 35 21 7 4 0 2 0 2 0 0 1 3
+9,0,wdod,1206,1875.75,26 281 423 226 116 64 31 25 11 2 0 1 0 0 0 0 0 0 0 0 0 0 0
+9,0,oda,1206,9286.48,15 10 17 26 31 38 91 111 116 126 110 203 138 111 49 12 2 0 0 0 0 0 0
+9,0,atc,1208,3396.88,16 99 222 234 177 121 134 72 57 18 20 10 9 8 6 2 1 1 0 1 0 0 0
+4,0,wp,1348,11368.09,264 160 139 121 87 64 98 70 57 42 28 52 36 65 46 1 0 1 0 0 0 1 16
+4,0,pk,1348,6748.02,21 39 68 69 82 100 204 201 171 123 83 91 50 22 19 3 2 0 0 0 0 0 0
+4,0,wpk,1348,0,1348 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+4,0,pwd,1348,2049.67,641 291 139 67 47 32 44 25 14 10 11 2 2 3 4 2 5 5 3 0 1 0 0
+4,0,wd,1275,3059.91,374 191 112 108 87 70 103 63 33 49 18 28 15 9 7 5 2 1 0 0 0 0 0
+4,0,wdod,1275,1520.99,101 539 343 153 63 46 12 12 3 3 0 0 0 0 0 0 0 0 0 0 0 0 0
+4,0,itd,515,4108.86,0 0 0 0 0 5 35 54 58 76 87 81 59 41 15 4 0 0 0 0 0 0 0
+4,0,oda,1275,6487.53,39 95 64 72 59 77 132 142 146 125 90 129 58 37 9 0 0 1 0 0 0 0 0
+4,0,atc,1275,4327.45,12 95 208 228 146 92 145 98 65 60 41 46 19 9 7 0 1 1 0 2 0 0 0
+14,0,wp,1650,8995.54,1291 126 75 38 18 17 18 11 9 13 5 3 1 2 1 0 0 0 0 0 0 6 16
+14,0,pk,1649,5937.4,54 138 154 175 167 151 230 194 135 87 48 73 21 12 10 0 0 0 0 0 0 0 0
+14,0,wpk,1649,0,1649 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+14,0,pwd,1649,2702.32,477 453 204 124 87 63 85 67 26 17 19 12 5 2 2 2 0 3 1 0 0 0 0
+14,0,wd,1584,4389.96,289 242 159 156 107 95 149 116 85 51 37 58 19 14 4 2 1 0 0 0 0 0 0
+14,0,wdod,1584,1822.16,64 728 500 163 75 27 13 12 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+14,0,oda,1584,7561.79,67 141 76 68 71 76 190 192 159 188 144 120 55 30 6 1 0 0 0 0 0 0 0
+14,0,atc,1584,5512.56,17 159 275 251 183 130 149 96 69 60 37 73 42 23 12 4 1 2 1 0 0 0 0
+14,0,itd,891,9322.16,0 0 0 1 2 6 33 69 76 89 92 157 94 114 91 47 16 3 1 0 0 0 0
+17,0,wp,1229,9485.42,831 125 85 63 40 17 23 12 4 0 1 1 0 2 0 0 0 0 0 0 1 1 23
+17,0,pk,1224,3581.07,26 95 153 146 177 135 242 120 51 29 19 21 8 1 1 0 0 0 0 0 0 0 0
+17,0,wpk,1224,0,1224 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17,0,pwd,1224,2320.4,549 369 105 67 42 19 20 3 2 0 1 4 3 3 8 5 3 11 7 1 1 0 1
+14,1,itd,205,2569.07,0 0 0 0 0 0 5 7 8 14 22 37 22 36 24 17 8 5 0 0 0 0 0
+15,0,wp,1145,6142.93,922 75 36 22 18 10 13 14 6 2 4 2 0 3 1 0 0 0 0 0 0 2 15
+15,0,pk,1145,2892.68,54 150 176 172 145 121 157 78 30 27 10 13 5 5 1 0 1 0 0 0 0 0 0
+15,0,wpk,1145,0,1145 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+15,0,pwd,1145,3341.49,269 410 219 83 38 22 15 4 6 4 5 3 5 7 5 5 5 26 9 2 2 0 1
+15,0,wd,1050,2180.5,305 154 114 74 87 64 78 58 34 38 18 17 5 3 1 0 0 0 0 0 0 0 0
+15,0,wdod,1050,862.11,153 673 152 46 13 5 5 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+15,0,oda,1050,8912.96,11 7 13 18 15 21 57 68 91 97 95 198 158 145 48 5 2 1 0 0 0 0 0
+15,0,atc,1050,2936.87,9 77 183 197 155 102 147 69 34 32 10 16 10 2 6 1 0 0 0 0 0 0 0
+11,0,wp,1818,10568.67,1215 194 97 81 55 39 44 22 19 7 11 5 1 3 1 0 0 0 0 0 1 5 18
+11,0,pk,1817,7962.54,61 106 141 155 161 139 245 197 177 133 83 106 63 27 13 5 2 3 0 0 0 0 0
+11,0,wpk,1817,0,1817 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+11,0,pwd,1816,4876.83,476 325 212 112 122 90 148 107 74 46 30 16 11 13 5 5 4 10 7 2 0 1 0
+11,0,wd,1735,5403.74,216 286 205 167 137 115 155 112 84 71 56 57 30 26 12 2 2 0 2 0 0 0 0
+11,0,wdod,1734,3439.96,19 222 467 389 249 162 142 44 14 4 3 9 7 2 1 0 0 0 0 0 0 0 0
+11,0,itd,917,11699.68,2 1 0 3 2 2 14 26 25 44 47 139 149 188 180 73 18 4 0 0 0 0 0
+11,0,oda,1735,9599.81,192 42 68 70 94 105 179 175 140 104 115 195 113 93 40 8 2 0 0 0 0 0 0
+11,0,atc,1740,5458.61,70 153 243 255 191 187 247 130 82 45 29 55 18 14 16 4 1 0 0 0 0 0 0
+18,0,wp,1749,10549.83,1357 167 82 51 18 19 16 3 3 0 0 2 1 0 0 0 0 0 0 0 0 2 28
+18,0,pk,1745,8469.44,36 56 57 71 114 145 301 285 231 156 104 87 43 34 16 4 3 2 0 0 0 0 0
+18,0,wpk,1745,0,1745 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+18,0,pwd,1744,2023.54,1180 322 99 36 18 8 11 6 7 3 5 8 7 7 5 6 1 9 5 0 1 0 0
+18,0,wd,1653,4279.41,537 204 151 121 90 74 101 92 69 56 46 51 27 21 5 5 0 2 0 1 0 0 0
+18,0,wdod,1653,2326.48,42 533 595 235 109 49 50 21 12 4 2 0 0 0 1 0 0 0 0 0 0 0 0
+18,0,oda,1654,14433.27,37 11 24 25 37 37 97 128 139 214 145 206 164 161 177 42 9 1 0 0 0 0 0
+18,0,atc,1655,3493.46,77 249 375 346 212 127 137 54 31 18 3 14 3 2 3 1 1 1 1 0 0 0 0
+10,1,wp,212,180.89,157 15 8 5 6 2 5 2 5 1 0 3 2 1 0 0 0 0 0 0 0 0 0
+10,1,pk,212,1132.76,0 0 5 4 13 15 37 34 38 22 18 14 6 3 2 0 1 0 0 0 0 0 0
+10,1,wpk,212,0,212 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+10,1,pwd,212,103.05,173 25 8 1 1 1 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0
+10,1,wd,210,1206.03,15 21 11 12 15 11 21 15 15 10 8 20 14 8 7 4 2 1 0 0 0 0 0
+10,1,wdod,210,307.79,6 53 71 39 24 10 6 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+10,1,oda,210,1370.84,5 3 3 9 4 11 24 17 23 22 19 34 25 8 2 1 0 0 0 0 0 0 0
+10,1,atc,210,484.62,1 13 46 50 36 19 28 8 4 2 1 0 1 1 0 0 0 0 0 0 0 0 0
+0,0,wp,1041,2529.9,946 38 17 16 9 3 3 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 7
+0,0,pk,1039,2720.31,39 123 147 147 141 119 152 77 37 25 10 13 6 2 1 0 0 0 0 0 0 0 0
+0,0,wpk,1039,0,1039 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0,0,pwd,1039,2366.86,394 308 167 45 27 13 9 8 4 2 1 6 5 11 8 3 5 15 6 1 1 0 0
+0,0,wd,956,2404.2,221 141 107 65 64 59 90 65 42 29 21 29 18 5 0 0 0 0 0 0 0 0 0
+0,0,wdod,956,1050,89 367 313 132 38 12 4 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0,0,oda,956,7599.44,11 3 8 9 29 27 81 81 86 102 82 174 120 90 44 8 1 0 0 0 0 0 0
+0,0,atc,956,2477.39,8 49 179 207 165 111 103 59 29 15 11 11 4 2 1 2 0 0 0 0 0 0 0
+9,1,wp,187,36.09,175 6 1 1 1 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+9,1,pk,187,733.55,0 2 14 23 17 23 31 31 19 9 10 4 1 2 1 0 0 0 0 0 0 0 0
+9,1,wpk,187,0,187 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+9,1,pwd,187,239.65,55 63 25 13 13 5 4 4 1 0 0 1 2 1 0 0 0 0 0 0 0 0 0
+9,1,wd,185,764.61,25 23 24 14 8 14 17 7 13 4 4 6 10 9 6 0 1 0 0 0 0 0 0
+9,1,wdod,185,308.59,2 38 60 32 22 14 11 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+9,1,itd,121,2019.4,0 0 0 0 0 0 0 1 2 2 8 13 15 17 32 17 7 4 1 1 1 0 0
+9,1,oda,185,1285.57,3 2 4 5 6 12 18 18 18 23 11 29 15 12 7 1 1 0 0 0 0 0 0
+9,1,atc,185,455.95,3 16 37 32 30 22 24 8 7 1 2 2 0 1 0 0 0 0 0 0 0 0 0
+9,0,itd,590,7810.85,0 0 1 1 0 0 3 9 17 24 35 82 104 128 126 36 20 3 1 0 0 0 0
+10,0,itd,608,7298.51,0 0 0 0 1 5 18 32 29 30 43 95 81 115 98 45 11 5 0 0 0 0 0
+7,1,wp,206,378.22,111 14 14 10 10 6 14 4 4 2 2 5 5 4 1 0 0 0 0 0 0 0 0
+7,1,pk,206,779.27,0 9 11 22 28 23 43 21 15 15 8 6 3 2 0 0 0 0 0 0 0 0 0
+7,1,wpk,206,0,206 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+7,1,pwd,206,270.51,89 51 18 13 6 11 7 6 2 1 0 0 0 0 0 0 1 1 0 0 0 0 0
+7,1,wd,202,810.27,19 32 19 16 15 7 26 14 8 9 11 5 12 4 2 2 1 0 0 0 0 0 0
+7,1,wdod,202,334.05,7 44 61 38 21 12 15 0 1 2 1 0 0 0 0 0 0 0 0 0 0 0 0
+7,1,oda,202,1354.19,6 5 9 10 6 7 19 23 22 20 14 24 15 11 5 4 1 1 0 0 0 0 0
+7,1,atc,202,502.91,1 37 55 40 24 7 9 7 6 2 1 4 3 5 1 0 0 0 0 0 0 0 0
+17,0,wd,1165,3331.37,273 143 109 86 66 50 116 99 65 48 26 47 25 9 2 0 0 1 0 0 0 0 0
+17,0,wdod,1164,1496.08,38 447 356 162 81 52 22 3 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17,0,oda,1164,9565.85,18 9 14 13 23 28 83 115 117 126 114 175 110 103 93 22 0 1 0 0 0 0 0
+17,0,atc,1164,2673.72,11 109 277 276 187 86 109 46 26 14 6 6 3 2 4 1 0 1 0 0 0 0 0
+18,0,itd,684,7956.19,1 0 0 0 2 4 9 8 29 43 78 147 90 110 115 41 6 1 0 0 0 0 0
+13,0,itd,625,8717.81,0 0 0 0 0 0 4 5 1 7 28 74 110 173 167 37 12 6 1 0 0 0 0
+18,1,wd,227,1352.15,41 17 7 10 15 7 16 11 14 10 11 20 13 12 14 7 1 1 0 0 0 0 0
+18,1,wdod,227,356.94,7 61 78 30 20 12 10 3 5 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+18,1,itd,194,2594.35,0 0 1 0 0 1 0 5 3 9 18 31 29 32 37 18 8 2 0 0 0 0 0
+18,1,oda,227,1757.71,11 2 4 5 4 5 12 22 30 27 14 35 17 20 14 3 2 0 0 0 0 0 0
+18,1,atc,227,491.84,12 28 53 40 30 22 22 7 6 4 0 1 0 1 1 0 0 0 0 0 0 0 0
+17,0,itd,501,6252.91,1 0 0 0 1 0 5 11 25 37 32 77 89 78 98 36 8 2 1 0 0 0 0
+12,1,wp,297,149.48,245 21 6 7 3 1 5 2 3 1 0 1 0 0 2 0 0 0 0 0 0 0 0
+12,1,pk,297,1646.59,1 3 2 7 20 17 52 51 43 28 23 22 17 9 1 0 1 0 0 0 0 0 0
+12,1,wpk,297,0,297 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+12,1,pwd,297,162.24,240 32 7 4 1 3 4 1 1 2 1 0 1 0 0 0 0 0 0 0 0 0 0
+12,1,wd,288,1105.84,38 37 29 23 26 16 21 15 17 18 7 17 10 7 5 1 1 0 0 0 0 0 0
+12,1,wdod,288,481.7,3 86 63 50 38 18 21 6 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+12,1,itd,259,3816.36,0 0 0 0 0 0 2 4 5 7 17 33 28 48 67 32 10 5 0 1 0 0 0
+12,1,oda,288,1718.63,15 5 9 10 6 25 32 30 29 26 22 41 18 14 4 1 0 1 0 0 0 0 0
+12,1,atc,288,716.55,3 34 58 60 40 24 34 15 9 3 3 2 0 1 1 0 0 1 0 0 0 0 0
+15,1,wp,181,100.78,146 10 6 3 5 3 2 1 1 0 1 2 0 1 0 0 0 0 0 0 0 0 0
+15,1,pk,181,537.49,0 6 20 33 27 24 32 20 6 7 3 3 0 0 0 0 0 0 0 0 0 0 0
+15,1,wpk,181,0,181 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+15,1,pwd,181,391.51,52 51 35 23 7 5 1 2 0 0 0 0 0 0 0 0 1 2 0 1 1 0 0
+15,1,wd,173,398.2,52 25 16 13 11 13 9 14 5 5 1 4 0 4 1 0 0 0 0 0 0 0 0
+15,1,wdod,173,157.79,20 111 28 6 4 0 2 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+15,1,oda,173,1459.48,1 0 1 3 3 6 9 14 12 20 14 31 33 18 6 2 0 0 0 0 0 0 0
+15,1,atc,173,505.54,1 14 27 35 28 14 18 14 9 3 1 4 4 0 0 1 0 0 0 0 0 0 0
+3,1,wp,233,583.53,129 19 16 6 5 6 14 6 2 1 4 6 5 5 6 1 0 2 0 0 0 0 0
+3,1,pk,233,1232.31,1 4 4 9 14 11 38 50 38 21 12 15 5 5 6 0 0 0 0 0 0 0 0
+3,1,wpk,233,0,233 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+3,1,pwd,233,190.08,107 57 32 16 13 3 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+3,1,wd,233,842.74,35 34 22 16 18 11 14 17 19 12 6 12 6 8 2 1 0 0 0 0 0 0 0
+3,1,wdod,233,367.18,12 55 51 56 32 13 9 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+3,1,itd,206,3091.36,0 0 0 0 1 0 0 3 6 5 17 18 27 38 47 28 12 2 2 0 0 0 0
+3,1,oda,233,1806.57,4 1 2 3 8 3 25 19 25 28 27 38 23 14 10 2 0 0 0 0 1 0 0
+3,1,atc,231,638.62,6 14 36 51 28 24 35 17 6 4 2 3 3 1 1 0 0 0 0 0 0 0 0
+8,0,itd,635,7949.32,0 0 0 0 0 1 1 10 25 32 54 95 101 138 136 29 10 3 0 0 0 0 0
+0,1,wp,209,35,189 10 4 3 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0,1,pk,208,556.51,0 16 38 38 24 22 35 17 9 4 1 3 0 1 0 0 0 0 0 0 0 0 0
+0,1,wpk,208,0,208 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0,1,pwd,208,217.55,90 52 38 15 2 2 4 1 0 1 1 0 0 1 0 0 0 1 0 0 0 0 0
+0,1,wd,202,514.05,56 26 30 16 17 4 8 10 7 9 7 1 7 3 1 0 0 0 0 0 0 0 0
+0,1,wdod,202,218.91,14 85 68 26 7 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0,1,itd,115,1339.61,0 0 0 0 0 0 2 0 4 7 6 22 24 32 12 6 0 0 0 0 0 0 0
+0,1,oda,202,1379.96,6 5 5 3 3 6 20 16 19 33 21 27 18 15 5 0 0 0 0 0 0 0 0
+0,1,atc,202,454.83,4 14 38 45 38 26 23 7 2 1 2 2 0 0 0 0 0 0 0 0 0 0 0
+6,0,wp,1153,8481.29,834 80 68 36 34 26 26 17 11 0 0 1 0 0 0 0 0 0 0 0 0 1 19
+6,0,pk,1150,3045.62,42 132 152 174 170 127 156 92 44 24 10 15 8 1 2 1 0 0 0 0 0 0 0
+6,0,wpk,1150,0,1150 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+6,0,pwd,1150,1174.4,395 335 192 113 55 24 20 6 3 1 0 2 2 1 1 0 0 0 0 0 0 0 0
+6,0,wd,1123,4296.12,126 147 98 88 87 77 102 103 63 56 31 68 27 22 21 6 1 0 0 0 0 0 0
+6,0,wdod,1123,1757.72,16 290 402 185 106 54 39 15 4 3 4 3 0 0 2 0 0 0 0 0 0 0 0
+6,0,oda,1123,9803.71,22 41 17 21 31 36 76 80 79 85 91 123 103 165 120 26 6 1 0 0 0 0 0
+6,0,atc,1123,3616.98,16 89 202 209 160 86 107 70 38 33 24 36 25 14 11 1 1 1 0 0 0 0 0
+11,1,wp,298,436.64,169 31 21 14 7 10 13 9 5 5 3 4 2 3 1 0 0 1 0 0 0 0 0
+11,1,pk,298,1592,3 8 10 17 26 22 47 30 26 28 25 27 15 7 6 1 0 0 0 0 0 0 0
+11,1,wpk,298,0,298 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+11,1,pwd,298,750.97,80 45 28 22 24 13 32 16 13 7 5 6 2 2 0 0 1 2 0 0 0 0 0
+11,1,wd,290,1023.85,38 52 20 28 19 22 23 23 18 8 8 12 7 5 4 1 2 0 0 0 0 0 0
+11,1,wdod,289,673.77,0 44 63 68 40 23 27 7 3 1 4 2 1 5 1 0 0 0 0 0 0 0 0
+11,1,oda,289,1329.94,41 13 15 15 21 23 42 23 23 21 10 10 9 9 10 3 1 0 0 0 0 0 0
+11,1,atc,289,880.07,22 21 47 39 29 26 42 21 8 10 6 8 2 5 3 0 0 0 0 0 0 0 0
+6,1,wp,173,124.72,133 12 3 5 4 2 7 1 1 1 1 2 0 1 0 0 0 0 0 0 0 0 0
+6,1,pk,172,515.24,0 13 21 29 23 22 26 15 9 5 3 5 1 0 0 0 0 0 0 0 0 0 0
+6,1,wpk,172,0,172 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+6,1,pwd,172,195.64,45 49 37 15 10 9 4 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+6,1,wd,169,704.16,12 25 16 9 7 14 18 19 8 7 6 14 6 6 1 0 1 0 0 0 0 0 0
+6,1,wdod,169,263.01,1 37 68 26 16 8 11 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+6,1,oda,169,1112.92,6 1 3 6 11 6 16 22 18 16 13 24 4 15 7 1 0 0 0 0 0 0 0
+6,1,atc,169,456.37,0 24 37 24 22 18 19 14 4 1 0 2 1 2 0 0 0 0 1 0 0 0 0
+11,1,itd,213,3175.32,0 0 0 0 0 1 4 4 3 10 9 27 25 36 46 30 12 5 1 0 0 0 0
+8,1,wp,254,273.05,192 18 7 4 5 3 2 3 5 3 1 2 2 5 2 0 0 0 0 0 0 0 0
+8,1,pk,253,1374.24,0 3 9 15 11 12 51 32 28 25 23 26 8 4 6 0 0 0 0 0 0 0 0
+8,1,wpk,253,0,253 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+8,1,pwd,253,374.11,110 48 33 15 9 8 8 7 4 3 2 2 0 3 0 0 1 0 0 0 0 0 0
+8,1,wd,247,924.26,41 31 32 19 16 8 23 20 14 8 11 5 4 8 1 2 2 1 1 0 0 0 0
+8,1,wdod,247,316.19,4 94 91 31 14 6 4 0 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+8,1,itd,205,2721.37,0 0 0 0 0 0 2 3 2 7 13 31 36 46 44 15 5 1 0 0 0 0 0
+8,1,oda,247,1682.56,5 5 4 4 6 15 23 35 22 24 21 41 18 15 5 2 1 1 0 0 0 0 0
+8,1,atc,247,616.53,3 27 54 43 29 20 34 16 8 5 2 6 0 0 0 0 0 0 0 0 0 0 0
+6,0,itd,584,8872.53,0 0 0 0 1 0 11 12 15 21 20 63 50 108 164 72 33 13 1 0 0 0 0
+7,1,itd,140,1974.13,0 1 0 0 0 1 3 4 8 14 17 12 10 20 19 11 10 10 0 0 0 0 0
+0,0,itd,409,4318.67,2 1 0 0 0 2 4 15 25 35 36 85 72 72 50 8 2 0 0 0 0 0 0
+1,1,wp,227,66.29,194 13 8 7 0 2 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+1,1,pk,227,613.92,1 19 42 34 30 24 35 24 9 3 3 1 1 1 0 0 0 0 0 0 0 0 0
+1,1,wpk,227,0,227 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1,1,pwd,227,204.74,93 81 26 12 7 3 3 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+1,1,wd,224,998.25,29 32 16 16 8 16 15 17 21 7 12 8 9 7 8 3 0 0 0 0 0 0 0
+1,1,wdod,224,458.95,1 18 54 51 51 20 17 5 4 3 0 0 0 0 0 0 0 0 0 0 0 0 0
+1,1,oda,224,1894.82,3 3 3 2 11 5 10 13 19 25 28 31 28 24 13 4 1 1 0 0 0 0 0
+1,1,atc,224,488.01,2 45 51 39 31 11 20 8 9 3 2 1 1 1 0 0 0 0 0 0 0 0 0
+15,0,itd,385,4645.86,0 0 0 0 1 2 9 9 9 14 16 55 76 115 64 13 2 0 0 0 0 0 0
+1,1,itd,196,3182.33,0 0 0 0 0 0 0 4 3 1 7 19 24 37 54 27 12 7 1 0 0 0 0
+13,1,wp,194,634.97,52 33 17 11 12 11 10 9 6 9 4 8 4 4 1 0 0 1 2 0 0 0 0
+13,1,pk,194,895.96,2 6 13 15 16 17 30 23 22 22 6 14 4 2 0 0 2 0 0 0 0 0 0
+13,1,wpk,194,0,194 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+13,1,pwd,194,583.44,44 16 15 18 11 12 23 15 14 8 9 3 4 1 0 1 0 0 0 0 0 0 0
+13,1,wd,189,890.61,25 31 18 5 10 9 17 15 9 12 7 6 10 7 4 1 1 1 0 0 1 0 0
+13,1,wdod,188,393.63,0 27 42 50 25 12 20 8 2 0 0 0 1 0 1 0 0 0 0 0 0 0 0
+13,1,itd,149,2000.58,0 1 0 0 0 0 0 0 3 5 5 17 39 36 29 10 2 1 1 0 0 0 0
+13,1,oda,188,1429.53,8 4 7 7 8 3 14 9 22 21 11 28 20 13 5 4 1 3 0 0 0 0 0
+13,1,atc,189,399.03,9 32 34 41 26 15 16 5 3 4 1 1 2 0 0 0 0 0 0 0 0 0 0
+6,1,itd,148,2768.72,0 0 0 0 0 0 1 2 3 2 3 9 9 11 43 38 19 8 0 0 0 0 0
+16,0,wp,607,4083.84,569 16 4 1 4 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 10
+16,0,pk,605,1462.04,29 100 90 100 63 52 71 55 17 14 6 4 1 2 1 0 0 0 0 0 0 0 0
+16,0,wpk,605,0,605 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+16,0,pwd,605,1917.86,111 200 150 47 31 12 4 2 0 1 0 1 5 3 10 4 0 13 8 2 1 0 0
+16,0,wd,559,2063.93,85 62 40 33 29 47 48 60 48 26 18 40 13 3 4 1 0 1 1 0 0 0 0
+16,0,wdod,559,502.18,89 326 89 26 14 9 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+16,0,itd,206,2555.13,0 1 0 0 0 0 0 4 8 5 17 27 40 45 51 5 3 0 0 0 0 0 0
+16,0,oda,559,5360.91,9 4 2 4 7 6 19 39 36 53 47 90 79 95 59 9 1 0 0 0 0 0 0
+16,0,atc,559,1751.83,6 36 96 104 79 59 74 39 19 10 5 11 12 2 3 0 0 4 0 0 0 0 0
+16,1,wp,141,7.82,139 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+16,1,pk,141,296.59,1 28 37 16 14 15 11 13 4 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+16,1,wpk,141,0,141 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+16,1,pwd,141,179.25,37 43 34 15 3 5 2 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0
+16,1,wd,139,390.79,21 21 20 8 12 11 13 10 10 4 4 2 1 1 0 0 0 1 0 0 0 0 0
+16,1,wdod,139,140.25,11 77 28 14 6 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+16,1,oda,139,1276.92,2 1 0 2 3 3 3 10 7 16 15 24 18 20 13 2 0 0 0 0 0 0 0
+16,1,atc,139,360.96,1 11 25 33 25 16 16 5 1 3 0 0 0 1 1 0 1 0 0 0 0 0 0
+10,1,itd,141,1818.68,0 0 0 0 0 0 1 5 4 9 7 20 22 27 30 13 3 0 0 0 0 0 0
+17,1,itd,168,2551.55,0 0 0 0 0 0 0 1 0 4 7 21 28 34 40 15 16 2 0 0 0 0 0
+15,1,itd,68,881.59,0 0 0 0 0 0 2 1 1 3 2 9 12 21 13 2 2 0 0 0 0 0 0
+16,1,itd,40,458.94,0 0 0 0 0 0 1 0 1 2 3 10 5 10 8 0 0 0 0 0 0 0 0
+#PICKERS h,name
+17,Afredjal Jaelani
+14,SEPTIAN DWI CAHYO
+4,MUHAMAD.DINOPATI IBRAHIM
+5,Nding Amsori
+10,Nofal Mahir Ibrachim
+2,arthur natanael tarigan
+13,ADLI NASRULLOH
+1,Ozanil hakim
+7,Muhamad Fadlan
+12,Kevin Khan Karim Aditya Laksono
+5,Kelvin juliyanna
+12,Sukam Ramadan
+3,Aldi erlanda
+18,Asep Darwin
+2,Candi Naufal Mukhlis
+2,Riki triwahyudi
+7,Ading Rohendi
+8,Muhamad alfatah
+9,MUHAMAD RIZAM HAWARI
+4,Tedi Supriyadi
+14,Abdul gofur
+17,Irwansyah
+15,Fajar maulana
+11,Muhammad Alfi Syahri
+7,Mochammad Hafiz Noor Alif Firdaus
+0,Mohamad Assegaf Sofyandi
+1,Lois Saputra
+2,Haeqal Ferdian Achmad
+5,Bagas Pratama
+7,Ade Ibrahim Maufick
+9,JOHAN NUR SYABAN
+18,Zambua putra lingga
+17,Anggi Wahyu Raharjo
+11,Berly irawan
+13,Muhamad Dimas Al Gazali
+18,Agil Afrilianto
+17,Erzha Bayu Setiyaji
+7,Mohamad Soleh
+3,Redho Warman
+11,Bayu Dwi Prasetya
+12,Muhammad Haikal Satiri
+0,Paskalis Djatmiko
+15,DEFAN FAHRIAN
+8,Evin eqiana
+14,MOHAMMAD RAYHAN PASHA
+8,Juni Adipura
+11,Farez Al Qodrie
+8,Trinanda Saputra
+9,Wisnu Fernandha junaedi
+3,Rizky Fadillah
+11,Bambang Budi Nugroho
+6,Hengky Sultan Alnabawi
+1,Rizky Wahyu Romadhon
+7,Asharry Asmawi
+6,Nanda Tomi Setiawan
+6,RAKA ARYA DZILLAH
+14,Ponco Okta Wibisono
+2,Muhammad Farhan
+11,Tomy
+14,Muhammad Zaidan Makesti
+4,FATA LEKHAN MUSYAFFA
+8,Ichsan Usafa
+1,Restu Agustinus Simanungkalit
+18,MUHAMMAD AKHDAN SETYANTO PUTRA ASMORO
+6,Egi Raditama
+13,Bintang Mata Fenur
+4,Regi satria wibawa
+1,M Agal Nadzhan
+4,Lukman Abdul Rohman
+7,Aldwika Mikola Loemika
+0,Racka rambimo
+5,Muhamad Juniawan
+10,Arif Mujahidin
+6,Imam fahri Al-ghozali
+3,Riski Maulana
+5,Bayugita Ciptaning Pujakesuma
+1,ABYAN PRADITA AKBAR
+11,Alif Erland Ramadan
+8,Mahesa pandu wardhana
+9,Deni Malik
+11,Alip khoerul faddilah
+5,Ahmad Aryansyah
+18,Muhammad Ridho Rizqiansyah Ghozali
+13,Jesen Aurick Pratama
+10,M Yumna Augusta Naufalino
+6,Sukma Warisanta
+18,Farhan Ferdiansyah Kosasih
+18,RIFAL SIANTAN
+11,Arisa Priyanto
+11,Farel Kurnia Rahman
+10,Fahrezi Dwi Agustyar
+10,Ibnu Sabil
+3,ADITYA SASI KIRANA
+17,Arya Permana Ridwan
+9,Rendra Aditya Pangestu
+6,Djean Nauval Febrian
+16,FAJAR UTOMO
+2,Rayhan Muhammad Adani
+16,Prananda Dicka Pratama
+12,Rafi Adifa Mukhtar
+14,RAHMAT SAHPUTRA
+9,Muhammad Fikry Yazid
+7,Muhamat syukriyanto
+0,RAMZY INZAGHI PRATAMA
+2,Muhammad Akbar Rizky
+13,DENI KURNIAWAN
+18,Randi Gustian Putra
+3,Widi Murtama
+8,Muhammad alfarizi
+8,Adrian syaputra
+18,Alif Nur Thorigi
+10,RIFKY FATAHILLAH SYAPUTRA
+15,Muhamad Iqbal
+3,Alwi Ardiansyah Harahap
+5,PANDJI SUMARYONO PUTRA
+2,muhammad dzaki
+12,Abdurrahman Nur Rizky Herjuno
+12,Alexzy Bayu Adjie Pramana
+9,Ahmad Fauzi
+1,Zakaria
+10,Muhammad Ripaldi
+3,prayoga jaya
+1,Alfien Goufina
+5,Muhamad Tolib Yadi Mulyadi
+18,Rian Septian
+13,Ryandani Kurniawan
+11,Afdal Rahman Jonedi
+13,RANGGA ADITYA PAMUNGKAS
+12,Sara Saefuloh
+1,Agung Dwi Hartono
+15,Taufiq Rochman
+1,Havis Tri Utomo
+15,Muhamad Zikri
+7,Rafiq al azis
+8,Daniel Exeldion Saerang
+4,Ade Fadilah
+17,azis nurkholis
+17,REVAN MULYA PRATAMA
+3,HERMAN MISWANTO
+13,Fakhri Ananda
+6,Muhammad Khidlir Ali - JTB
+18,Indra
+8,Arya Eka Pramuditya
+14,M. Tohir basri
+13,Gabriel Simon
+1,Rafly
+14,Muhammad A'Fwan
+17,Faris Akrom
+1,Ranto Ferdinan oktoabri
+4,Muhammad Samman Dega Abdullah
+2,Ferry Syaputra
+12,Imaduddin Rafi Salman Nugraha
+16,Deska Aundra Setya
+12,Ade Fachry Risfandy
+2,Rifqi Irham
+13,iqbal pambagyo
+14,Alq Muhammad Kabir Al Hafidh
+9,Noval Restu Darmawan - PGD
+9,Virdy Frambadi Prasetyo
+13,Raihan mifta hidayat
+13,Muhammad Faisal
+3,Ivan haryadi ramadhan
+18,Teguh Iman Nada
+7,Muhammad Dani
+11,Ikhwan Musafa
+7,Muhamad Asep maulana
+2,Mohammad Wahyu Adiyansyah
+5,RAFFI FADLYANDI
+12,Dimas rizaldi
+10,DIKKY ARDANA LUBIS
+6,Dandi Maulida
+9,Ahmad Fathier Ibrahim
+10,Rayhan Fadilla
+16,Raihan pratama
+1,Odih Supriyadi
+11,TRIYO WIJAYA
+15,Satrya ahmad habiby
+12,Riszki Bimo Nadiyan
+14,Muhammad Rizki Faisal
+10,Muhammad Daffa Dwi Andika
+13,Ibnu Fauzan Herdiansyah
+14,Topik Hidayat
+2,fikri putra anugrah
+3,Tio Bisma Wijayanto Sujarwo
+12,Bintang Ramadhan Surya Syahputra
+18,GILANG DWI SAPTIO
+16,MUHAMAD LATIP
+10,Devan Hardianto
+15,RENDI RAMADHAN
+3,Muhamad fajar allani
+11,Bramanta Ridho Pahlevi
+15,Angga Oktavian
+6,Amin Nur Alif
+5,M. Rosul
+9,Dafi Alfandi
+15,M Fahri Savarella
+5,Andi Maulana Rambe
+4,Muhammad Ghazian Alfarezi Rafkian Canoe
+17,Chaerul Anam
+16,Andika Budi Setiawan
+17,GITAN CAHYA ANANDA
+4,Alan Firmansyah
+1,AL FATHAN NICKY NAZWAR
+2,MOHAMAD DENI PRICAHYONO
+10,Enrizko Surradi
+9,Niko Kurniawan
+16,Falah Riyadi
+5,Dimas Agung Nugroho
+17,Mhmmd alghifari
+8,Fairuz Adiwangsa
+9,Nur Rohman
+8,Muhammad Ishlah Adriansyah
+13,Ahmad Andika Rihpai
+18,Muhammad Nuruddin
+0,Koko setyo asmoro
+18,Ismail adi massaid
+12,Muhammad Haikal
+11,Muhammad Hendra Pratama
+6,Muhammad Kafkha Rafael
+4,Dian Nurdiansah
+9,Ivan setiawan
+7,Noerfadilah
+11,Alif Haidar Maulidin
+14,Rohmat rojali
+7,Muhammad Muzaki
+18,Gunawan Nugraha Silaen
+18,FAREL PUTRA YULIANDI
+12,Radifan Givary Siswoyo
+0,Zulvi karnaen
+17,Muhamad Raihan islami srg
+14,achmad rizal
+0,Firman Surya pangestu
+4,Fahri Maulana Azizah
+5,MOCHAMAD AKBAR RAMADHAN
+3,Aris budiyansyah
+12,Gilang Maulana
+2,Muhammad Nabil Raihan
+1,Nurul Hidayat
+13,RANGGA APRILIO
+12,Allif Nandi Juniarta
+15,M.afrizal
+14,Alif al misky
+5,Daniel Prayogo
+17,Muhamad Saeful Bahri
+3,Alif Rivaldy
+7,Fauzan Nabil
+14,Muhammad Arkan Ramadhan
+16,farhan bisma mahendra
+7,Furqon Hakim.
+5,Achmad Fikri Pramudya
+0,Aditiar
+5,M. Fadhlan Al Bukori
+15,Agung Alvandi
+10,NOVAN HIDAYAT
+15,Ahmad Maulana
+4,Rizky Ramdani
+7,Arya Dannindra Pasha
+16,Andri Firmansyah
+12,Trio Krisnando
+5,Nugroho
+8,Dhimas Dwi Saputra
+4,SYARIF HIDAYAT TULOH
+11,Muhammad Ali Luthfi
+6,Gunawan
+6,Salman Alfarizi
+12,M.AGUS ISHAQ
+7,RIO PANJI PANGESTU
+3,Muhammad Airizza Sudais
+18,Mohammad syaiful Arif
+3,SENDY RAHMADANY
+7,Rizky Abdillah - JTB
+11,Teguh Imam Subakti
+0,ilham mulyadi
+0,Muhamad Mega jihad ramadhan
+5,Aflah Dinata
+3,AGSA AL FADILA RIYADI
+0,Gunawan
+8,Maulfi Ibnu Haikal
+11,Mohammad Dhiba
+1,Muhamad fazrul hadi
+1,Raihan Khoirus Qibran
+1,Arya Rachmat Rhamadhan
+1,Muhamlmad Kahfi nabil
+11,fikri muhhamad prihatin hanafi
+12,Feri Fadly
+9,GUFRON FATHUR RAHMAN
+14,Adis Tananto
+11,Rayyan Nurdiansyah Putra
+15,Aditya Rifki
+1,Radit Michael Maharditya
+7,Torang Jeverson
+11,Abdul Wahid Hamdi Umar
+6,Yusuf Fadila
+4,Hafidzul muchtar
+8,Ali Mansur Surya Dilaga
+13,Andreas
+4,ROMY
+8,Samuel Emiliano Mangantar Langoday
+5,Rio Aditya Pradana
+10,MUHAMAD RIFKY ALIANSYAH
+6,Diaz Ripalino
+12,Muhammad Firmansyah
+4,Calvin Adam Saputra
+11,Achmad Fadly
+16,Qurbaisy Qurrahman Akbar
+15,Rizki Maulana
+3,Cornell Darren Frizianno Nengkey
+14,MUHAMMAD NAUFAL HABIBIE
+8,Farhana Azizah
+1,RAFLY ACHMAD DANI
+3,Luqman Jaatsiyah Fathan Santoso
+14,Muhammad Firzi Firdaus
+0,Syamsul Huda
+18,Yoga Pratama
+5,SUKMA AL-AZIZ
+11,Usama Faza
+9,Jan Krismon Lumban Batu
+2,Febri Zakiran A
+3,ALVIAN ARIESTIANTO
+15,MUHAMMAD ALLIF RIFALDY
+18,Gilang Permana
+12,rasya ananda pratama putra
+10,Jonathan Raffi
+15,Sunan Haikal
+18,Adjie Sadewo
+18,Nursalam
+17,Aep alimudin
+11,MUHAMMAD RIVAL
+17,Muhammad Abdul Aziz
+1,Ahmad Fahri Pratama
+4,MUHAMMAD ABDUL FAQIH
+11,Anang Riyadi
+1,Abi Wahyudi
+18,Agung Kesuma
+1,Farhan Az Zuhri Zaen
+18,M. RIDHO
+5,Sulthan Faiq Adi Putra
+6,Muhammad Rizky
+8,Syah Alam
+8,ALDIYANSYAH
+3,Rizki Gumelar Ramandan
+0,Muhammad Rifai Firdaus
+13,Agung dzulkarnain
+4,Zahwan Al Ghifari
+15,Muhamad ages Setiawan
+15,Lukmanul Hakim
+12,Syaiful Darmawan
+10,Muhammad Drajat
+7,Nur Muhammad Yusuf
+10,Denis
+13,Ilham Setiawan
+11,Krisna Wardana
+2,MUHHAMAT NUR FIRMAN
+12,AHMAD RIFKI MAULANA
+14,Nurohadi Kusuma
+10,Fabiyanto Bagus Sadewo
+13,JAKA SRI NUGRAHA CANDRA PRADANA
+5,Alvino Lingga Febrian
+5,Iksir Putra Pradhana
+13,Imam Mustakim
+11,Ahmad fauzi
+0,ANGGA MAULANA
+0,Ardiansyah
+5,Irham Ulil qurba
+2,AHMAD BADRANI
+7,RISKI ABDUL ROHMAN
+11,Alghiffari Ramadhan
+2,Alfarel Akbar
+3,Aldi Bima
+11,Muhammad Affan Maliki
+8,Mochamad Haikal Ardiansyah
+9,Denis Keandre Dzihni
+8,Ferdi perian saputra
+1,ANDHIKA PUTRA RIZKY
+8,Rizki Yusuf alfajri
+8,Yanuar Ikka Sanjaya
+13,Dwiyanto Asharul Ramadhan
+9,Imam Taufiq
+9,Ahmad Fadila Hasan
+8,Muhamad Umar Fattah
+13,Mukhlis Rahmattulloh - DST
+13,Dika riya saputra
+13,Rahmat Hidayat
+9,Tegar Dwi Prabowo
+5,Given Geraldo Kaligis
+18,Dedy Prasetyo
+18,Muhamad Rizal
+18,Muhamad Fachrur Rozzy
+17,Bagas Setyo Aji
+0,Taufik Iskandar
+10,Diva putra deta
+15,Heldi Dwi Putra
+15,Asep Maulana Saputra
+3,Kevin Aditya Riswan
+18,Satria Ahmadi Rakha
+17,ARIYA PERDANA IRLAMBANG
+6,Juan Tober
+9,Bagas setiawan
+3,Dimas Adi Nugroho
+3,Pandu Tea
+6,Axel Fauzi Abdillah
+12,Immanuel Frederico Vince Pattiwael
+4,Yezzy Allyudin
+18,MUHAMMAD FEBYANSAH
+18,Muhammad Zainul Arifin
+8,Rasendriya Pratama
+2,Dimas aditya husni
+12,Amir Muhammad Nur
+10,HANAN IMANNUL HAKIM
+11,Sapinta Dewa
+6,alif raihan djufri
+14,Mohammad febri hardiansyah Efendi
+2,Jatnika Wibawa
+10,Hermawan Susanto
+8,Alief Ridhwan
+10,Fakhri maulana malik
+7,Faridz Iqbal - JTB
+5,ARDI KURNIAWAN
+14,TRIYAN WICAHSONO
+5,DANY SETIA PUTRA
+8,Muhamad Asip Haedar
+17,Aqshal Nalendra
+13,Bagus Setio Nugroho
+0,Jonathan Widiansah
+13,Erlangga Bayu Pratama
+7,Fajar Ary Lasa
+13,Ramdhani Septiano
+13,Ajinurhakim
+2,Dino Kurniawan
+11,Bayu setyadi
+7,Muhamad Arif
+6,Muhammad Iqbal attasiki
+2,A Willy Syahputro
+5,Prastowo Aristiyanto
+17,Muhammad Yogi Ferdiansyah
+7,Rizqi Haidar Abdussalam
+14,NUGROHO DWI CAHYO
+8,MUHAMMAD DZULRIFKI ZAEN
+14,Harryhendrar Hendrar
+4,Maulana Hasanudin
+9,Dimas Prayoga Dinata
+4,Putra nanang suryadi
+1,Rafa Dwi Arlendra
+7,Moch Jhovan Santiago
+3,DITO WITANANDA
+#PK p,n,sku,qty,pick,npick,hrs,miss
+0,56,270,329,171.8,56,16646145,4
+1,90,398,486,228.5,90,16646145,3
+2,93,440,560,429.2,93,16515199,1
+3,58,243,317,228.9,58,16252976,0
+4,75,398,497,402.6,75,16515087,0
+5,48,203,248,139.6,48,16515135,4
+6,85,375,519,295.4,85,16711681,0
+7,112,528,670,236.2,112,16711681,7
+8,106,502,634,253.1,106,131056,2
+9,51,213,253,187.4,51,16515072,1
+10,60,300,373,167.3,60,16646145,0
+11,114,478,587,458.1,113,16515135,0
+12,113,646,793,580.9,113,1015776,6
+13,44,264,337,239.3,44,16515097,7
+14,82,339,467,198.1,82,16646146,1
+15,68,295,377,149,68,16646205,1
+16,49,255,344,117.7,49,16515088,0
+17,51,274,337,336.7,51,16646152,1
+18,50,247,298,133.7,50,16515074,0
+19,95,296,363,278.8,95,16711681,1
+20,100,520,639,378,100,16646160,5
+21,68,401,506,207.7,68,16515135,3
+22,79,354,451,193.2,79,16646168,0
+23,77,429,603,330.6,77,16769024,1
+24,59,326,490,157.5,59,16515084,0
+25,68,329,417,146.5,68,16646176,0
+26,98,528,625,247,98,16515131,8
+27,126,677,898,315.1,126,262112,1
+28,73,389,495,313,73,16646144,0
+29,62,337,453,169.2,62,16646144,1
+30,69,327,437,180.7,69,262016,2
+31,67,261,346,260.4,67,16711680,3
+32,76,437,572,232.1,75,16711680,1
+33,43,212,252,138,43,16515072,0
+34,57,316,436,392.6,57,8257540,2
+35,75,311,429,284.2,75,16711681,2
+36,51,331,393,183.7,51,16646152,2
+37,88,478,626,319.1,88,16711681,1
+38,97,475,596,494.5,97,16515135,3
+39,81,362,513,337.6,81,16760832,0
+40,64,273,346,291.9,64,16515120,0
+41,71,362,531,177.4,71,16646144,0
+42,69,355,429,193.9,69,16515072,0
+43,54,285,379,301.2,54,12320793,1
+44,83,347,486,385.3,83,16646144,4
+45,56,334,444,251.6,56,16646144,2
+46,83,422,551,373.6,83,16711695,0
+47,78,317,442,423.8,77,16646175,2
+48,55,293,349,233,55,16711680,1
+49,95,442,511,488.3,95,16711739,3
+50,79,353,464,412.4,79,16515103,1
+51,71,364,431,171.4,71,16744448,1
+52,93,512,676,202.6,93,16769024,2
+53,3,11,22,5.8,3,160,0
+54,104,530,717,252,104,16711695,1
+55,51,220,271,113.9,51,16515120,1
+56,92,343,442,223.6,92,16646171,5
+57,79,400,554,160.4,79,16646152,1
+58,109,492,662,370.4,109,16760839,4
+59,88,470,615,329.4,88,16773120,3
+60,87,427,574,572.2,87,16515134,8
+61,80,349,430,338.6,79,16711682,1
+62,46,221,246,139.4,46,12320829,2
+63,43,220,311,215.7,43,16646160,4
+64,51,273,333,129.2,51,16646160,1
+65,80,375,474,216.2,80,16711684,1
+66,1,11,35,8.1,1,64,0
+67,74,381,507,194.1,74,12517376,3
+68,78,357,482,479.7,78,16711680,1
+69,31,161,200,107.3,31,15728648,1
+70,31,148,184,110.2,30,16646145,0
+71,39,189,236,179.1,39,12320784,1
+72,82,408,552,398.2,82,16711680,4
+73,88,431,582,181.9,88,16646168,2
+74,57,310,386,236.4,57,16711728,1
+75,74,388,496,301.2,74,16760832,4
+76,1,4,4,2.3,1,64,0
+77,71,329,449,422.4,71,16646157,1
+78,81,368,461,229.3,79,8126472,1
+79,68,301,413,258.5,68,15663104,2
+80,44,216,299,267.4,44,16646151,2
+81,95,420,588,318.8,95,16744448,1
+82,67,276,340,301.1,67,16646175,3
+83,77,437,549,245.9,77,16711680,4
+84,2,2,2,10.1,2,544,0
+85,1,3,6,11.9,1,256,0
+86,53,296,415,305,53,16646165,0
+87,55,293,382,299.1,55,16646144,3
+88,65,305,378,187,65,16678913,0
+89,53,213,304,299.1,53,16613376,3
+90,58,301,376,282.1,58,16646144,0
+91,71,393,506,368.3,71,16711680,0
+92,67,285,354,316.9,67,16515072,1
+93,63,307,376,181.1,63,16646144,1
+94,53,294,417,268,53,16711682,1
+95,4,29,36,13.3,4,688,0
+96,63,357,430,174.7,63,16515199,0
+97,127,621,810,262.7,127,131008,1
+98,58,275,322,120.1,58,16515191,0
+99,41,171,210,162.9,41,16515129,1
+100,102,467,579,413.9,102,49136,3
+101,78,408,511,250.6,78,16515103,2
+102,78,247,319,204,78,16646144,0
+103,139,694,827,304.3,139,16769024,0
+104,43,205,325,125.1,43,16711680,3
+105,60,263,359,224.3,60,16646164,0
+106,66,318,427,317.6,66,16711680,0
+107,91,435,593,388.3,91,16711708,5
+108,67,353,432,316.4,66,16646144,0
+109,48,223,289,300.5,48,16711680,1
+110,62,272,418,343.4,62,16646202,0
+111,44,250,318,138.4,44,16711680,1
+112,10,76,96,34.1,10,13107200,0
+113,1,7,8,7.6,1,128,0
+114,3,28,38,19.6,3,224,0
+115,97,473,635,220.9,97,16711717,3
+116,77,341,412,340.5,77,16773120,1
+117,67,294,385,271.3,67,16711680,2
+118,65,358,466,315,65,16744448,2
+119,139,731,913,377.3,139,524224,4
+120,28,133,175,148.7,28,14417936,0
+121,3,21,21,19.1,3,16480,0
+122,76,325,427,141.5,76,16744449,1
+123,99,452,580,351.8,99,16646144,2
+124,52,287,410,248.7,52,16646147,1
+125,59,304,452,294.4,57,16744448,1
+126,1,2,3,2.1,1,32,0
+127,81,567,736,632,81,16368,3
+128,82,353,443,300.9,82,16773120,1
+129,106,516,692,353.8,106,16769024,4
+130,133,598,777,344.8,133,16776960,0
+131,139,744,921,304.8,139,8372227,3
+132,108,540,666,259.1,108,16776704,1
+133,115,689,828,345.6,115,106480,3
+134,50,285,370,301.1,49,8257536,1
+135,67,300,423,265,67,8323072,0
+136,134,741,964,377.2,134,8388352,4
+137,137,738,966,375.4,137,8388096,2
+138,94,505,614,478.3,93,8388096,4
+139,58,333,405,298.1,58,8257561,0
+140,1,10,11,4.6,1,64,0
+141,57,260,386,276,57,8126513,1
+142,73,430,537,281.6,73,8257536,4
+143,107,679,937,531.5,107,65504,2
+144,103,441,638,255.2,103,8355840,1
+145,1,4,4,3,1,32,0
+146,1,21,25,9.7,1,64,0
+147,104,557,708,286.3,104,16368,0
+148,104,449,529,217.3,104,8257599,4
+149,2,14,14,14.1,2,160,0
+150,207,1004,1271,372.5,207,8355584,12
+151,3,20,20,22.5,3,544,0
+152,113,589,733,161.8,113,8387584,0
+153,1,1,5,3.7,1,128,0
+154,187,965,1282,435.9,186,8388096,3
+155,1,1,1,4.4,1,128,0
+156,123,592,862,551.4,123,8387584,3
+157,92,403,553,260.2,92,8372224,0
+158,79,391,510,228.4,79,8355840,4
+159,84,427,550,362.5,84,8355840,0
+160,73,409,534,360.4,73,32736,2
+161,91,511,607,482,91,8388096,7
+162,82,456,575,489,81,524256,0
+163,111,617,753,345.7,111,114656,0
+164,2,7,9,9.4,2,32,0
+165,61,359,461,305.4,61,8355840,0
+166,127,666,863,319.8,127,8388480,5
+167,85,489,611,374.4,85,8388096,3
+168,126,606,759,577.5,126,8256768,3
+169,45,160,204,154.8,45,8323072,1
+170,160,980,1249,407.4,160,4194048,5
+171,70,374,471,323.6,70,8257024,0
+172,2,35,57,19.4,2,16416,0
+173,1,5,7,2.9,1,128,0
+174,2,4,4,2.6,2,32,0
+175,114,503,665,470.1,114,8387584,1
+176,142,576,726,353,142,8388352,1
+177,124,658,873,715.3,124,4194048,3
+178,96,470,711,542.8,96,4194048,8
+179,133,620,757,662.3,133,4194048,5
+180,87,456,588,277.7,87,4177920,1
+181,72,341,497,328.1,72,63472,2
+182,1,6,6,1.6,1,128,0
+183,111,524,666,330,111,4185856,4
+184,64,336,414,325.9,64,4194048,6
+185,2,8,8,18.5,2,64,0
+186,106,628,741,242.8,105,4193792,0
+187,120,720,908,423.6,120,4194048,0
+188,133,645,770,286.9,133,4194048,0
+189,134,721,992,444.8,134,4194048,4
+190,94,419,540,260.9,94,4193280,3
+191,1,17,27,8.5,1,64,0
+192,105,630,799,341.3,105,262112,2
+193,106,605,823,478.2,106,4193792,2
+194,53,231,317,130.7,53,229248,0
+195,2,12,15,6.7,2,192,0
+196,84,391,447,295.5,84,524160,3
+197,135,761,944,858.7,135,4194176,6
+198,98,570,698,297.8,97,16368,3
+199,95,541,652,255.5,95,262112,0
+200,143,814,950,460.6,143,4194048,0
+201,126,636,866,611.9,126,4194048,5
+202,102,534,660,199.1,102,128992,1
+203,108,597,804,281.2,108,4193792,4
+204,134,732,940,701.6,134,4194240,2
+205,61,302,395,161.7,61,4177920,2
+206,93,480,600,231.8,93,524256,0
+207,2,16,24,12.3,2,96,0
+208,145,748,1015,320.5,145,4194048,3
+209,91,449,565,404.1,90,982528,1
+210,90,451,594,350.3,90,4062720,3
+211,104,612,807,756.4,104,4193792,1
+212,1,7,7,3.7,1,64,0
+213,89,523,771,485.5,89,524224,4
+214,106,637,825,283,106,4161280,0
+215,101,519,716,538.5,100,4193792,3
+216,2,3,6,5.2,2,320,0
+217,88,374,525,490.7,88,4193280,2
+218,110,591,772,259,109,4194176,2
+219,136,713,894,643.7,136,4194272,2
+220,1,8,9,4.5,1,128,0
+221,1,1,1,7.5,1,32,0
+222,74,317,435,434.9,74,2096640,3
+223,97,461,663,328.4,97,2068224,1
+224,88,523,706,248.8,88,2096384,1
+225,92,482,632,557.2,92,2096896,4
+226,56,302,377,343.3,56,2096896,1
+227,140,691,910,696.1,140,2097024,1
+228,111,516,622,239.7,111,2097024,0
+229,1,4,4,3.3,1,64,0
+230,110,519,707,379.3,110,2096896,2
+231,111,495,606,200.1,111,2096896,0
+232,113,621,814,681.2,113,2080640,2
+233,112,655,804,451.5,112,131056,4
+234,139,736,921,505.4,139,2097024,2
+235,110,539,666,615,110,2097024,1
+236,168,851,1143,342.3,168,2097088,2
+237,85,474,616,249.3,85,2080640,5
+238,50,206,274,258.1,50,2080768,0
+239,68,322,416,382.3,68,2097088,1
+240,94,459,555,286.8,94,2097024,0
+241,140,650,848,558.9,139,2097024,3
+242,92,458,631,353.9,91,2096896,0
+243,1,11,14,4,1,32,0
+244,112,657,805,544.4,112,2088896,6
+245,66,376,511,178.6,66,2096896,2
+246,125,577,752,545.1,125,2097024,2
+247,58,313,400,121.8,58,2096896,0
+248,96,555,707,296.9,96,1048512,1
+249,119,766,933,529.8,119,2096896,1
+250,1,7,17,2.9,1,128,0
+251,104,528,684,498.4,104,65504,1
+252,1,4,4,2,1,32,0
+253,107,651,848,513.6,107,2097120,0
+254,1,11,16,5.3,1,64,0
+255,100,564,784,348.1,100,1048448,6
+256,101,498,635,339.2,101,1048448,0
+257,95,464,586,235.6,94,1048448,0
+258,147,707,886,681.3,146,1048512,4
+259,91,504,604,409.4,91,1048320,1
+260,109,635,917,551.5,109,1048448,0
+261,81,429,557,452.7,81,1048448,1
+262,58,310,405,181,58,982784,0
+263,134,702,901,390.9,133,1048512,2
+264,112,527,633,285.2,110,950208,4
+265,129,597,809,689,129,1046464,2
+266,74,360,491,246.5,74,1048448,0
+267,2,4,9,5.6,2,96,0
+268,94,417,535,353.4,93,1048320,3
+269,55,265,367,221.5,54,786176,1
+270,87,487,624,227.5,87,1048192,0
+271,83,371,482,397.9,83,1048448,1
+272,13,41,54,33.4,13,115,0
+273,84,391,467,266.8,84,1048448,0
+274,1,3,3,1.4,1,64,0
+275,76,389,504,450.9,76,1048544,3
+276,88,474,539,235,87,1048512,0
+277,80,426,551,272.5,80,16368,1
+278,105,522,728,388.8,105,1040256,6
+279,78,403,523,202,78,1048448,2
+280,72,404,529,179.7,72,1048192,3
+281,73,308,408,130.3,72,1031680,4
+282,82,473,590,245.7,82,1048512,2
+283,64,331,444,307.1,64,1048320,5
+284,133,688,851,710.3,133,1048512,8
+285,101,590,728,267,101,16352,2
+286,97,498,680,234.7,97,1048512,0
+287,69,381,517,268.5,68,524160,7
+288,76,337,418,175.4,76,524160,0
+289,1,11,11,5.4,1,256,0
+290,65,446,565,204,65,518016,0
+291,83,432,612,237.6,83,524224,4
+292,93,597,802,320.7,93,524256,1
+293,100,496,621,605.1,100,524224,8
+294,100,561,790,623.5,98,523136,1
+295,1,22,22,15.8,1,2048,0
+296,78,424,520,614.5,78,524160,9
+297,65,381,488,418.7,65,524224,2
+298,65,362,460,233.6,65,520064,1
+299,122,750,946,581.4,122,524256,2
+300,98,529,693,306.1,98,524256,4
+301,116,590,763,596,116,524224,1
+302,1,5,5,9.3,1,256,0
+303,1,4,4,3.2,1,32,0
+304,66,408,461,211.7,66,262112,0
+305,70,348,436,182.1,70,262112,0
+306,75,407,504,353.7,75,245696,2
+307,118,640,794,627,118,262080,9
+308,96,466,573,586.7,96,262016,6
+309,106,560,669,258.3,106,262080,2
+310,82,497,608,404.6,82,245728,4
+311,121,568,746,350,121,262080,5
+312,67,366,438,196,67,229312,0
+313,75,407,531,464.8,75,262112,2
+314,100,600,740,554.5,99,262080,3
+315,64,327,428,531.5,64,262080,3
+316,86,432,580,223.6,86,262016,1
+317,82,447,580,215.3,82,261056,1
+318,86,512,592,472.4,86,253888,1
+319,85,494,595,211.5,85,262080,0
+320,82,389,534,392.6,82,262080,5
+321,70,407,570,422.8,70,131040,1
+322,89,516,656,538.9,89,262112,2
+323,87,547,686,248.5,87,262112,0
+324,98,555,697,486.3,98,262112,2
+325,103,615,818,578.9,102,262112,1
+326,99,545,702,345.2,99,262112,2
+327,64,281,367,150.1,64,253888,2
+328,98,579,712,370.4,97,262112,1
+329,92,438,585,232.1,92,262112,4
+330,109,578,803,525.2,109,262112,6
+331,73,378,459,435.1,73,262112,6
+332,149,773,947,377.1,149,262128,1
+333,84,419,529,345,84,262112,1
+334,64,379,458,205.5,64,196544,0
+335,85,358,417,361.4,85,262112,2
+336,53,340,431,285.2,53,262112,2
+337,89,490,682,244.9,89,262112,1
+338,105,581,820,602.7,105,262112,0
+339,101,525,679,590.3,100,262080,1
+340,102,650,831,413,102,262112,6
+341,84,437,518,213.6,84,131040,0
+342,63,304,368,466.2,63,122752,0
+343,111,602,818,502.5,111,131040,2
+344,94,462,630,248.1,94,131040,0
+345,89,501,629,251.9,89,131040,0
+346,105,600,805,622.6,105,131040,2
+347,92,471,621,520.1,92,131040,0
+348,105,571,680,381.6,105,131040,2
+349,91,443,522,505.7,91,131056,3
+350,92,524,658,231,92,130816,1
+351,80,409,559,539.7,80,131040,4
+352,95,480,602,241,95,131040,2
+353,102,556,674,472,101,131040,1
+354,102,437,587,218.4,102,131040,0
+355,90,512,622,544.1,90,131056,1
+356,90,453,568,429.5,90,131008,3
+357,101,537,720,407.3,101,131040,0
+358,82,397,498,432.8,82,131056,6
+359,89,510,667,379.5,88,130560,2
+360,93,550,843,390.1,93,126944,3
+361,88,452,534,291.1,88,131040,0
+362,83,498,618,260.3,82,131040,0
+363,102,554,692,422.5,102,131056,1
+364,109,604,847,243.4,109,131040,0
+365,87,457,599,181.7,87,98288,1
+366,83,443,525,426.5,83,131040,5
+367,155,753,1001,263.2,155,131056,6
+368,102,538,673,390.5,102,131040,1
+369,100,429,590,416.9,100,61424,4
+370,66,392,519,351.2,65,65504,0
+371,80,364,438,269.1,80,65504,0
+372,84,443,588,297.7,84,65472,2
+373,108,642,811,237.2,108,65520,4
+374,82,501,753,472.3,82,65504,2
+375,121,678,891,400.5,121,65520,1
+376,84,454,634,324.7,84,65472,0
+377,90,539,664,334.1,90,30704,2
+378,90,478,629,243.6,90,32704,0
+379,1,3,5,4.8,1,256,0
+380,80,518,646,276.7,79,32736,2
+381,95,514,663,409.9,95,16368,1
+382,113,626,867,411.2,113,16352,3
+383,63,372,518,189.6,63,16320,0
+384,14,74,88,52.7,14,11776,0
+385,80,463,598,401.3,80,16368,4
+386,82,529,692,395.2,82,8176,3
+387,89,425,570,392.2,89,8160,1
+388,102,519,624,247.4,102,4080,3
+389,81,495,562,276.5,81,4080,0
+390,29,156,214,155.9,29,2016,0
+391,23,125,139,58,23,63,0
+392,29,154,196,80.4,29,63,0
+393,9,30,44,30,9,35,0
+394,27,144,185,133.6,27,63,0
+395,17,87,93,51.2,17,58,0
+396,9,24,41,13.8,9,48,0
+397,19,63,84,39.5,19,62,0
+398,12,92,98,56.9,12,48,0
+399,23,88,111,92.5,23,61,0
+400,29,144,167,73.1,29,55,0
+401,21,98,129,94,21,55,0
+402,19,89,101,80.2,19,62,3
+403,15,77,94,47.1,15,58,0
+404,6,34,41,33.7,6,56,0
+405,9,34,43,49.2,9,52,0
+406,11,59,78,27,11,62,0
+407,19,66,74,58.9,19,51,0
+408,21,91,121,92.6,21,63,0
+409,7,50,65,31.8,7,17,0
+410,11,74,90,31.7,11,18,0
+411,21,102,124,68.5,21,31,2
+412,1,9,9,3.2,1,16,0
+413,6,27,37,26.8,6,19,0
+414,26,107,125,151.9,26,31,0
+415,17,75,87,69,17,27,0
+416,16,71,95,49.1,16,19,0
+417,17,79,96,47.9,17,27,1
+418,19,50,64,33.5,19,30,1
+419,13,82,101,45.1,13,27,1
+420,7,42,51,30.2,7,24,0
+421,16,73,90,36.9,14,31,0
+422,24,92,115,59.8,24,31,0
+423,24,84,102,39.9,24,31,0
+424,16,107,132,64.2,16,30,0
+425,7,42,57,26.1,7,21,0
+426,12,51,63,39.5,12,28,1
+427,14,54,73,43.3,14,27,0
+428,4,9,11,2.9,4,19,0
+429,11,50,64,41.8,11,29,0
+430,8,37,49,31.7,8,31,0
+431,5,15,25,8.4,5,9,0
+432,14,54,71,29.2,14,31,0
+433,19,86,116,59.2,19,15,0
+434,4,26,31,12.5,4,10,0
+435,5,21,27,14.2,5,13,0
+436,4,10,12,6,4,3,0
+437,4,9,9,14.6,4,3,0
+438,12,30,37,25.4,12,3,1
+439,4,21,33,10.2,4,1,0
+440,1,3,3,1,1,1,0
+441,2,8,8,11.2,2,1,0
+442,5,38,63,14.5,5,1,0
+443,1,3,3,0.9,1,1,0
+444,1,2,2,1.7,1,1,0
+#GEO h,lat,lon,n,pool,miss
+17,-1285,21354,3,1,0
+14,-1239,21379,68,68,3
+4,-1244,21388,36,31,1
+5,-1253,21401,10,10,0
+10,-1278,21360,9,9,0
+2,-1252,21396,16,16,0
+13,-1243,21397,13,5,0
+1,-1229,21405,6,5,1
+7,-1260,21392,9,9,0
+12,-1285,21363,12,11,1
+5,-1252,21404,17,17,0
+12,-1284,21366,24,23,0
+3,-1272,21377,9,8,2
+18,-1235,21360,128,0,0
+2,-1253,21396,24,24,0
+2,-1253,21391,27,26,1
+7,-1257,21396,27,26,2
+8,-1260,21379,8,7,0
+9,-1244,21384,34,32,0
+4,-1248,21383,29,28,0
+14,-1240,21379,65,65,1
+4,-1245,21384,38,31,4
+17,-1235,21360,77,0,0
+1,-1246,21403,27,26,1
+13,-1240,21393,6,6,0
+12,-1278,21364,5,5,0
+14,-1240,21386,23,23,2
+15,-1321,21365,6,3,0
+11,-1244,21365,115,113,4
+18,-1273,21392,10,10,1
+5,-1258,21410,21,20,0
+10,-1279,21356,18,17,0
+2,-1251,21395,32,32,2
+5,-1255,21413,1,1,0
+12,-1271,21361,12,12,0
+7,-1256,21391,15,15,0
+5,-1235,21360,67,0,0
+7,-1257,21391,17,17,0
+5,-1248,21416,4,4,0
+0,-1307,21356,6,5,0
+1,-1247,21402,17,17,0
+12,-1275,21366,25,25,0
+10,-1275,21351,15,12,0
+4,-1248,21388,36,34,5
+9,-1248,21382,15,14,0
+5,-1261,21402,13,13,0
+1,-1242,21403,28,28,0
+11,-1245,21367,36,36,1
+5,-1254,21400,14,14,0
+9,-1241,21377,17,16,0
+8,-1260,21373,32,28,2
+10,-1271,21350,6,6,0
+7,-1266,21395,4,3,1
+17,-1275,21339,8,7,0
+9,-1247,21379,21,19,0
+18,-1268,21394,11,9,1
+17,-1280,21350,3,2,0
+1,-1246,21396,9,9,0
+13,-1233,21393,32,31,2
+7,-1260,21387,44,44,1
+18,-1278,21389,13,13,1
+17,-1286,21352,6,6,0
+14,-1235,21379,82,82,0
+3,-1271,21368,25,24,0
+12,-1272,21364,115,114,0
+10,-1275,21357,36,36,0
+11,-1244,21367,175,173,3
+12,-1279,21362,27,27,3
+12,-1285,21365,7,7,0
+12,-1283,21359,3,3,0
+0,-1313,21353,16,15,0
+15,-1316,21363,22,18,0
+3,-1275,21368,19,18,0
+8,-1266,21374,4,4,0
+14,-1239,21381,27,27,1
+8,-1267,21373,10,10,2
+11,-1244,21368,81,77,0
+12,-1282,21370,13,11,0
+8,-1256,21371,24,24,0
+9,-1245,21379,20,17,0
+3,-1279,21374,15,13,0
+11,-1245,21368,115,113,5
+0,-1306,21360,10,9,0
+18,-1278,21384,28,26,1
+18,-1275,21392,10,8,0
+6,-1274,21382,2,2,0
+7,-1256,21392,8,8,0
+18,-1271,21392,10,10,0
+15,-1319,21357,10,5,1
+14,-1236,21376,47,47,0
+10,-1282,21357,4,4,0
+14,-1237,21376,52,52,2
+11,-1243,21364,70,68,0
+3,-1274,21370,26,25,1
+9,-1242,21387,21,21,1
+12,-1277,21364,19,19,0
+1,-1248,21400,16,16,0
+18,-1275,21384,24,21,3
+7,-1262,21392,19,19,0
+6,-1275,21380,17,17,0
+6,-1268,21381,16,16,2
+14,-1237,21377,77,77,5
+10,-1272,21350,11,10,0
+2,-1250,21387,6,6,1
+2,-1255,21383,12,12,0
+8,-1257,21372,33,32,1
+17,-1277,21349,12,11,1
+11,-1244,21364,66,61,1
+10,-1278,21358,22,21,0
+9,-1241,21389,24,24,2
+11,-1242,21365,156,149,3
+18,-1277,21380,33,31,1
+14,-1240,21388,11,11,1
+5,-1249,21414,12,12,0
+4,-1246,21386,38,37,2
+8,-1255,21371,19,18,0
+8,-1265,21372,6,5,0
+14,-1234,21379,30,30,0
+1,-1243,21400,7,7,0
+7,-1261,21381,2,2,0
+12,-1281,21367,20,19,0
+17,-1287,21354,6,6,0
+7,-1259,21391,3,3,0
+1,-1243,21403,29,29,0
+9,-1235,21360,37,0,0
+1,-1249,21398,13,13,1
+18,-1273,21390,7,6,0
+11,-1243,21368,72,72,2
+6,-1263,21385,19,18,0
+10,-1281,21359,11,11,0
+7,-1258,21388,16,16,0
+14,-1238,21376,55,55,2
+5,-1253,21413,5,5,0
+13,-1234,21394,36,36,0
+12,-1283,21367,19,18,1
+8,-1265,21375,9,9,0
+4,-1249,21384,25,21,2
+1,-1247,21404,12,11,0
+17,-1286,21347,3,3,0
+4,-1250,21388,18,15,0
+1,-1234,21411,13,13,1
+15,-1323,21364,16,14,0
+7,-1263,21392,5,5,0
+7,-1257,21395,21,21,0
+4,-1246,21394,15,15,2
+7,-1260,21386,15,15,0
+4,-1235,21360,104,0,0
+7,-1256,21390,35,34,0
+0,-1310,21347,5,5,0
+5,-1253,21398,11,10,1
+12,-1272,21361,6,6,0
+0,-1312,21347,23,22,0
+10,-1273,21354,12,11,0
+15,-1319,21361,34,22,0
+8,-1262,21372,30,28,0
+1,-1244,21400,75,75,2
+9,-1246,21381,26,23,0
+12,-1276,21365,9,9,0
+12,-1274,21364,26,26,0
+11,-1241,21366,27,27,0
+4,-1244,21386,31,28,2
+6,-1275,21381,32,31,0
+18,-1272,21383,23,21,1
+15,-1320,21363,8,5,0
+7,-1255,21387,18,18,0
+12,-1280,21364,15,14,0
+9,-1243,21385,23,23,0
+1,-1241,21403,6,6,0
+13,-1234,21396,15,15,0
+3,-1276,21378,22,18,0
+14,-1240,21377,53,53,1
+6,-1264,21386,17,17,1
+10,-1235,21360,51,0,0
+2,-1253,21381,11,11,0
+15,-1317,21363,22,19,0
+14,-1239,21378,29,29,2
+5,-1263,21401,3,3,0
+7,-1261,21395,3,3,0
+7,-1255,21391,29,28,0
+15,-1319,21366,5,4,0
+18,-1276,21385,7,7,1
+1,-1246,21406,13,11,0
+7,-1256,21388,24,24,1
+18,-1278,21383,24,23,2
+1,-1243,21406,10,9,1
+4,-1249,21385,28,22,1
+14,-1236,21381,40,40,4
+0,-1308,21358,17,15,0
+18,-1276,21388,19,18,0
+5,-1258,21412,14,13,0
+8,-1255,21373,19,15,0
+13,-1232,21393,50,49,0
+4,-1248,21393,10,9,1
+9,-1243,21383,11,8,0
+10,-1274,21352,4,3,0
+2,-1251,21386,40,39,2
+11,-1245,21366,63,59,7
+7,-1259,21384,9,9,0
+5,-1254,21397,13,13,0
+1,-1244,21401,13,13,1
+0,-1305,21354,1,1,0
+8,-1256,21373,26,25,0
+3,-1275,21369,26,22,0
+11,-1243,21369,37,35,2
+1,-1235,21360,58,0,0
+2,-1253,21393,15,15,0
+0,-1309,21356,11,11,0
+2,-1253,21383,17,17,0
+5,-1251,21397,22,22,0
+12,-1278,21367,14,12,0
+12,-1274,21363,62,60,0
+8,-1269,21374,5,4,0
+15,-1317,21362,13,11,0
+0,-1311,21346,8,8,0
+12,-1278,21361,17,17,1
+18,-1277,21383,8,8,0
+5,-1257,21409,16,16,0
+17,-1283,21352,19,18,0
+6,-1262,21388,19,19,1
+12,-1272,21367,43,43,1
+0,-1317,21352,4,3,0
+13,-1241,21390,12,11,0
+8,-1266,21372,21,20,0
+11,-1243,21365,124,121,3
+9,-1245,21380,35,32,0
+2,-1250,21395,31,31,1
+11,-1243,21367,182,179,12
+17,-1274,21342,2,2,0
+3,-1279,21371,14,12,1
+2,-1250,21396,26,26,0
+14,-1235,21377,21,21,3
+18,-1275,21381,35,29,3
+6,-1269,21381,9,9,0
+4,-1247,21387,40,33,1
+4,-1247,21388,21,18,1
+15,-1328,21358,2,0,0
+12,-1279,21365,24,24,3
+13,-1230,21397,24,23,0
+8,-1235,21360,124,0,0
+2,-1256,21384,9,9,0
+8,-1263,21377,7,6,1
+15,-1323,21361,10,8,0
+13,-1242,21393,16,13,1
+0,-1235,21360,117,0,0
+13,-1230,21396,9,8,0
+8,-1257,21371,17,17,0
+18,-1281,21388,13,12,0
+4,-1248,21387,44,33,1
+10,-1278,21356,20,20,0
+5,-1256,21406,15,15,0
+7,-1261,21387,24,24,0
+18,-1274,21394,2,2,0
+14,-1238,21375,12,12,1
+2,-1235,21360,63,0,0
+18,-1274,21388,20,16,2
+11,-1244,21366,107,104,7
+17,-1274,21344,6,6,0
+8,-1265,21371,20,19,0
+8,-1263,21373,17,16,0
+11,-1235,21360,112,0,0
+1,-1245,21399,43,42,0
+10,-1280,21356,18,18,0
+14,-1235,21383,26,26,1
+10,-1275,21360,24,23,0
+18,-1273,21384,21,17,1
+3,-1281,21374,9,8,1
+2,-1254,21386,28,28,1
+15,-1325,21361,5,4,0
+17,-1283,21356,7,6,0
+12,-1284,21364,13,12,3
+18,-1280,21382,24,24,0
+6,-1264,21385,11,11,0
+1,-1247,21406,11,11,0
+6,-1263,21383,17,16,0
+18,-1282,21388,13,12,0
+0,-1312,21348,20,18,0
+5,-1258,21407,23,23,0
+14,-1237,21380,27,27,1
+8,-1262,21379,13,12,0
+11,-1242,21366,103,101,7
+11,-1241,21368,14,14,1
+17,-1280,21354,2,2,0
+9,-1241,21387,9,9,0
+4,-1249,21388,38,30,0
+6,-1265,21380,11,11,0
+2,-1249,21394,34,33,1
+2,-1253,21394,22,22,2
+16,-1296,21368,2,2,0
+17,-1279,21349,17,13,0
+12,-1272,21366,28,28,0
+2,-1251,21396,13,13,0
+16,-1303,21366,3,3,0
+12,-1273,21367,12,12,0
+9,-1244,21379,20,19,0
+17,-1279,21351,20,16,0
+18,-1279,21385,2,2,0
+4,-1245,21389,22,17,1
+10,-1271,21354,23,23,0
+4,-1245,21385,32,26,2
+2,-1252,21391,33,33,2
+15,-1316,21361,6,4,0
+5,-1258,21409,17,16,0
+9,-1248,21379,12,11,0
+11,-1244,21369,49,47,1
+17,-1283,21350,12,10,1
+12,-1273,21364,79,78,0
+3,-1284,21371,6,3,0
+17,-1276,21346,10,10,0
+18,-1279,21383,41,41,0
+4,-1250,21387,10,10,0
+9,-1243,21376,11,10,0
+9,-1243,21382,9,6,0
+1,-1232,21405,3,2,0
+9,-1248,21376,7,7,1
+17,-1279,21352,12,11,0
+13,-1233,21397,31,31,0
+7,-1259,21389,16,16,0
+14,-1234,21380,23,23,0
+5,-1256,21410,6,5,0
+14,-1233,21379,56,56,0
+18,-1277,21391,5,4,1
+0,-1315,21351,18,15,0
+5,-1257,21399,11,11,1
+5,-1261,21399,3,3,0
+14,-1235,21376,22,22,0
+17,-1280,21355,14,13,0
+3,-1274,21368,11,11,0
+15,-1318,21362,29,22,0
+10,-1275,21353,22,22,1
+15,-1319,21354,7,5,0
+12,-1235,21360,102,0,0
+0,-1311,21349,5,2,0
+10,-1277,21359,29,27,1
+12,-1273,21363,19,19,0
+13,-1236,21393,20,20,0
+15,-1320,21361,10,6,0
+2,-1251,21383,28,28,0
+17,-1273,21343,7,5,0
+6,-1267,21378,19,19,1
+12,-1276,21364,19,17,0
+18,-1274,21390,5,5,0
+6,-1264,21387,6,6,0
+11,-1242,21369,42,42,1
+4,-1246,21389,24,23,1
+3,-1270,21371,11,11,0
+1,-1248,21407,15,13,0
+3,-1273,21367,65,64,0
+8,-1254,21373,5,4,0
+11,-1243,21366,103,102,3
+10,-1269,21350,6,6,0
+4,-1245,21388,21,17,1
+7,-1256,21393,11,11,1
+3,-1272,21369,9,9,1
+14,-1236,21379,35,35,1
+7,-1258,21389,16,16,0
+14,-1238,21379,50,50,2
+18,-1273,21386,9,7,0
+1,-1246,21410,4,4,0
+15,-1319,21362,14,12,0
+15,-1321,21362,14,13,0
+15,-1325,21360,4,2,0
+10,-1273,21352,13,13,0
+16,-1307,21365,4,1,0
+5,-1255,21401,13,13,0
+14,-1235,21360,93,0,0
+5,-1255,21408,16,15,0
+18,-1279,21381,19,19,0
+0,-1310,21356,6,5,0
+8,-1269,21375,6,5,0
+4,-1249,21382,14,13,2
+9,-1242,21380,18,16,0
+18,-1270,21393,23,23,1
+17,-1284,21355,15,15,0
+2,-1254,21384,11,11,0
+18,-1277,21381,7,7,1
+7,-1257,21390,18,18,0
+13,-1241,21395,6,3,1
+3,-1276,21374,4,3,0
+5,-1252,21405,3,3,0
+2,-1251,21393,19,19,1
+7,-1262,21385,6,6,0
+18,-1286,21379,27,23,1
+15,-1314,21360,18,18,0
+18,-1278,21380,29,29,0
+3,-1277,21368,16,15,0
+15,-1315,21356,2,1,0
+16,-1303,21362,4,3,0
+2,-1253,21390,26,26,0
+4,-1245,21392,24,23,1
+5,-1256,21401,11,11,1
+9,-1243,21380,13,13,1
+10,-1271,21360,11,11,1
+13,-1235,21360,96,0,0
+16,-1306,21363,21,15,0
+13,-1237,21396,17,16,0
+17,-1274,21348,4,4,0
+4,-1248,21394,7,7,1
+18,-1273,21383,17,16,0
+1,-1247,21407,7,5,0
+5,-1251,21414,10,10,0
+13,-1240,21396,1,0,0
+13,-1241,21397,11,5,0
+2,-1252,21381,13,13,1
+12,-1281,21369,13,13,0
+6,-1271,21377,12,12,0
+18,-1275,21382,20,19,1
+10,-1274,21357,29,29,0
+1,-1241,21401,6,6,0
+10,-1272,21354,6,4,1
+10,-1270,21350,4,4,0
+17,-1281,21350,32,28,1
+12,-1271,21363,10,10,0
+5,-1251,21398,29,26,2
+0,-1313,21346,43,40,0
+9,-1247,21381,33,33,1
+3,-1270,21375,13,12,1
+1,-1242,21398,2,2,0
+8,-1264,21374,12,12,0
+0,-1314,21347,30,26,0
+3,-1279,21378,7,7,0
+14,-1236,21377,56,56,2
+17,-1281,21348,2,2,0
+17,-1282,21350,20,18,3
+17,-1281,21347,8,6,0
+13,-1238,21399,4,4,0
+2,-1253,21387,17,17,0
+3,-1275,21374,24,22,1
+7,-1258,21386,6,6,0
+0,-1320,21351,10,6,0
+15,-1319,21353,4,3,0
+15,-1328,21364,10,9,1
+2,-1252,21388,24,22,2
+3,-1281,21371,5,5,1
+3,-1269,21373,7,6,0
+11,-1242,21367,88,87,3
+5,-1251,21403,3,3,0
+2,-1252,21389,23,22,0
+12,-1279,21364,4,4,1
+9,-1245,21378,27,23,1
+1,-1242,21399,7,7,0
+18,-1272,21393,17,17,0
+4,-1244,21387,23,15,0
+5,-1259,21414,9,9,0
+5,-1263,21398,5,5,0
+17,-1283,21349,7,7,0
+3,-1274,21371,15,14,1
+13,-1236,21399,16,16,0
+13,-1237,21399,20,20,0
+9,-1247,21382,18,18,0
+13,-1236,21401,10,9,0
+12,-1285,21362,9,7,0
+17,-1280,21353,9,9,0
+13,-1242,21391,6,5,0
+18,-1279,21389,15,15,0
+2,-1252,21397,2,2,0
+18,-1280,21384,29,28,0
+2,-1254,21394,55,55,3
+10,-1272,21357,8,8,0
+18,-1274,21382,24,21,0
+17,-1284,21351,6,6,0
+12,-1278,21362,18,17,0
+5,-1259,21398,22,20,1
+1,-1245,21398,69,69,1
+12,-1284,21370,20,18,0
+14,-1235,21380,25,25,0
+15,-1318,21363,20,18,0
+12,-1281,21363,8,8,0
+3,-1274,21369,25,24,1
+14,-1238,21378,29,29,0
+7,-1262,21386,6,5,0
+8,-1268,21371,14,14,0
+5,-1252,21399,12,12,0
+2,-1252,21387,18,18,1
+3,-1273,21371,22,21,2
+8,-1267,21371,13,13,0
+13,-1238,21391,12,12,0
+9,-1243,21388,9,9,0
+2,-1251,21390,47,46,1
+18,-1276,21386,11,11,0
+18,-1272,21392,19,19,0
+15,-1323,21365,17,11,0
+15,-1235,21360,122,0,0
+7,-1258,21381,10,10,1
+9,-1242,21376,18,16,0
+1,-1244,21402,27,27,0
+3,-1272,21367,42,40,1
+3,-1277,21371,6,5,0
+17,-1273,21345,9,9,0
+2,-1250,21397,8,8,0
+12,-1273,21361,10,10,0
+15,-1323,21358,3,1,0
+17,-1285,21349,3,3,0
+18,-1275,21387,7,5,0
+17,-1282,21352,18,18,1
+13,-1242,21397,15,8,1
+1,-1239,21402,6,6,0
+2,-1250,21389,12,10,0
+15,-1323,21357,11,7,0
+5,-1253,21405,4,4,0
+7,-1257,21389,20,20,0
+14,-1236,21383,15,15,0
+8,-1263,21376,17,16,0
+15,-1315,21362,12,12,0
+1,-1245,21400,64,63,1
+1,-1248,21405,11,10,1
+18,-1276,21392,8,8,0
+15,-1319,21363,20,16,0
+3,-1273,21378,11,10,0
+2,-1252,21386,23,22,3
+10,-1277,21354,18,17,0
+5,-1262,21405,12,12,0
+13,-1239,21391,12,12,1
+17,-1278,21349,19,16,2
+0,-1311,21359,10,10,0
+13,-1234,21392,52,51,0
+10,-1277,21356,18,18,0
+12,-1275,21364,27,26,0
+7,-1262,21381,13,13,0
+1,-1250,21404,19,19,0
+6,-1270,21378,9,9,0
+17,-1275,21348,7,7,0
+9,-1243,21381,20,17,1
+0,-1314,21346,12,10,0
+8,-1269,21370,3,3,0
+3,-1280,21376,9,6,0
+1,-1245,21401,10,10,1
+5,-1265,21402,13,13,0
+7,-1267,21395,1,0,0
+12,-1279,21363,15,15,1
+6,-1271,21382,5,5,0
+12,-1276,21368,5,5,0
+3,-1271,21367,14,14,0
+12,-1276,21363,24,24,0
+4,-1246,21391,27,25,1
+15,-1328,21366,5,2,0
+0,-1317,21351,3,3,0
+4,-1247,21394,12,11,0
+10,-1273,21350,11,11,2
+9,-1242,21377,24,24,0
+12,-1277,21365,16,16,0
+8,-1260,21378,1,0,0
+14,-1233,21376,9,9,2
+4,-1244,21390,10,8,0
+16,-1299,21360,4,0,0
+14,-1240,21380,25,25,1
+6,-1271,21385,13,13,0
+12,-1271,21365,9,9,0
+14,-1238,21380,47,47,1
+3,-1274,21367,45,44,2
+12,-1272,21365,16,16,0
+0,-1312,21350,13,12,0
+15,-1322,21361,8,5,0
+15,-1327,21364,6,3,0
+0,-1313,21345,7,7,0
+13,-1236,21402,12,12,0
+18,-1274,21383,34,32,2
+8,-1264,21372,23,17,0
+4,-1249,21383,29,27,1
+9,-1245,21381,26,26,1
+1,-1243,21401,20,20,0
+3,-1235,21360,76,0,0
+0,-1313,21355,9,9,0
+5,-1254,21401,14,14,1
+17,-1277,21347,35,33,2
+18,-1281,21389,9,6,0
+12,-1274,21366,46,42,0
+10,-1276,21354,13,13,0
+5,-1267,21403,2,2,0
+18,-1276,21379,9,9,0
+18,-1287,21381,7,6,0
+13,-1236,21391,23,20,0
+9,-1242,21378,20,14,0
+6,-1270,21379,10,10,0
+17,-1286,21354,5,5,0
+7,-1258,21396,17,17,0
+14,-1235,21381,20,19,0
+2,-1251,21384,23,23,0
+14,-1239,21387,11,11,0
+10,-1273,21360,6,6,0
+17,-1281,21352,4,4,0
+5,-1258,21408,33,33,0
+17,-1282,21349,10,8,0
+13,-1238,21398,8,8,0
+15,-1322,21354,1,0,0
+5,-1249,21409,5,4,0
+0,-1311,21357,13,13,0
+6,-1273,21381,12,12,0
+12,-1277,21362,21,19,2
+12,-1282,21365,24,23,0
+14,-1232,21379,26,26,2
+15,-1324,21363,7,6,0
+5,-1252,21397,11,11,0
+3,-1272,21376,8,4,1
+13,-1244,21394,8,5,0
+11,-1241,21365,62,61,1
+0,-1313,21347,17,17,0
+6,-1265,21387,14,14,0
+18,-1272,21384,30,20,0
+13,-1232,21397,1,1,0
+2,-1251,21391,31,30,0
+6,-1269,21384,7,7,0
+7,-1235,21360,74,0,0
+9,-1246,21382,15,15,0
+6,-1267,21381,15,15,0
+12,-1285,21364,9,8,0
+2,-1250,21382,22,22,0
+0,-1316,21351,7,7,0
+8,-1258,21373,24,23,1
+2,-1252,21384,21,21,1
+18,-1276,21380,31,29,1
+0,-1310,21350,15,12,0
+3,-1269,21372,11,10,0
+17,-1278,21348,10,10,0
+2,-1252,21395,26,26,0
+18,-1273,21393,12,12,0
+12,-1284,21360,4,4,0
+9,-1243,21378,11,8,0
+17,-1274,21347,9,9,0
+18,-1280,21379,10,10,0
+10,-1281,21358,11,11,0
+17,-1283,21357,3,3,0
+16,-1309,21362,5,3,0
+16,-1235,21360,73,0,0
+17,-1274,21346,24,23,1
+1,-1238,21407,10,10,1
+9,-1243,21384,12,12,0
+4,-1249,21390,6,6,0
+16,-1299,21362,4,1,0
+8,-1259,21381,6,3,0
+10,-1275,21356,6,6,0
+12,-1272,21362,29,29,0
+3,-1272,21368,20,20,0
+7,-1262,21383,14,14,1
+9,-1242,21385,19,19,1
+1,-1250,21401,11,10,0
+0,-1312,21360,5,5,0
+5,-1256,21403,24,24,1
+6,-1266,21378,7,7,0
+4,-1249,21391,4,4,0
+1,-1242,21406,13,13,0
+12,-1277,21363,34,34,1
+18,-1278,21390,11,11,0
+7,-1257,21388,26,24,0
+5,-1259,21401,2,2,0
+2,-1250,21393,25,24,0
+1,-1244,21407,5,4,0
+13,-1231,21401,5,5,0
+2,-1253,21397,1,1,0
+0,-1314,21357,16,14,0
+17,-1280,21348,12,11,1
+5,-1253,21404,17,16,3
+8,-1266,21377,8,8,0
+10,-1277,21360,13,13,0
+6,-1266,21389,12,12,0
+2,-1256,21383,9,8,0
+6,-1270,21386,8,8,0
+12,-1282,21367,20,20,1
+2,-1252,21390,36,34,1
+15,-1314,21361,10,8,0
+5,-1255,21416,3,2,0
+4,-1246,21388,7,5,0
+8,-1257,21375,8,7,0
+4,-1249,21392,10,9,0
+14,-1240,21387,10,10,1
+18,-1276,21391,21,21,0
+16,-1300,21360,4,2,0
+1,-1248,21402,12,12,1
+18,-1279,21386,24,20,0
+6,-1268,21390,3,3,0
+9,-1241,21381,22,22,0
+4,-1246,21393,12,11,0
+0,-1311,21351,5,3,0
+9,-1241,21378,32,30,1
+13,-1241,21392,10,8,1
+13,-1237,21393,26,25,0
+4,-1248,21385,41,34,2
+18,-1279,21382,24,24,1
+18,-1280,21389,19,17,1
+1,-1250,21397,11,10,1
+2,-1249,21396,14,14,0
+1,-1244,21403,22,22,0
+16,-1310,21363,13,12,0
+14,-1237,21375,14,14,0
+12,-1276,21362,14,14,0
+14,-1240,21378,45,45,1
+8,-1267,21367,9,9,0
+13,-1231,21393,17,17,1
+13,-1237,21398,13,13,0
+15,-1315,21364,18,14,0
+14,-1234,21377,9,9,0
+15,-1318,21361,20,17,0
+4,-1247,21386,36,31,1
+18,-1280,21387,10,8,0
+10,-1276,21360,14,13,0
+3,-1270,21368,12,11,0
+9,-1248,21377,14,13,1
+16,-1308,21366,12,9,0
+1,-1249,21404,3,3,0
+4,-1244,21389,10,8,0
+14,-1232,21377,8,8,0
+9,-1247,21377,30,29,2
+18,-1280,21388,15,14,0
+12,-1279,21366,16,16,0
+15,-1322,21363,8,8,0
+2,-1254,21385,25,25,0
+8,-1256,21378,3,2,0
+0,-1312,21346,7,6,0
+1,-1249,21405,18,17,0
+3,-1277,21370,16,15,1
+12,-1278,21366,14,13,2
+8,-1255,21372,18,17,0
+7,-1255,21389,24,24,0
+18,-1271,21393,31,31,0
+8,-1263,21374,26,22,1
+18,-1274,21393,23,21,0
+1,-1244,21405,6,6,1
+14,-1237,21379,34,34,1
+5,-1255,21414,6,5,0
+3,-1272,21371,14,14,1
+4,-1249,21387,51,45,3
+5,-1253,21402,16,16,0
+3,-1274,21375,14,13,1
+8,-1259,21372,22,21,1
+17,-1275,21346,10,10,0
+3,-1280,21373,4,4,0
+7,-1260,21388,21,21,0
+7,-1263,21394,9,8,0
+7,-1264,21393,16,15,1
+17,-1281,21354,9,9,0
+1,-1242,21401,3,2,0
+1,-1243,21402,64,64,1
+12,-1281,21368,15,15,1
+17,-1272,21344,4,4,1
+3,-1273,21377,3,3,0
+1,-1245,21406,10,9,1
+7,-1261,21386,19,19,0
+4,-1249,21389,33,29,2
+18,-1277,21384,65,64,4
+10,-1276,21355,14,14,0
+6,-1263,21390,8,8,0
+1,-1246,21402,16,16,1
+9,-1243,21386,7,7,0
+1,-1237,21410,2,2,0
+12,-1283,21368,13,12,0
+13,-1232,21394,17,17,0
+8,-1257,21377,41,38,1
+13,-1238,21397,27,27,0
+8,-1261,21376,13,11,1
+2,-1248,21395,29,29,2
+18,-1277,21386,25,25,1
+5,-1255,21409,10,10,0
+13,-1236,21394,22,22,0
+5,-1253,21403,14,13,0
+3,-1272,21374,21,18,0
+4,-1248,21389,22,20,1
+13,-1241,21391,10,10,0
+17,-1284,21353,5,4,0
+6,-1263,21386,19,19,2
+1,-1245,21409,5,5,0
+7,-1259,21393,13,13,0
+15,-1322,21356,8,5,0
+5,-1262,21408,5,4,0
+15,-1326,21359,14,8,0
+16,-1303,21363,3,0,0
+13,-1243,21393,18,16,1
+5,-1250,21412,3,3,0
+12,-1276,21367,11,11,0
+6,-1265,21391,14,14,1
+13,-1234,21398,5,5,0
+12,-1271,21364,17,17,0
+12,-1277,21367,42,42,1
+1,-1243,21410,4,4,0
+13,-1235,21402,8,8,0
+12,-1280,21365,15,15,0
+16,-1307,21370,3,2,0
+9,-1250,21381,17,17,0
+6,-1270,21387,7,7,0
+11,-1241,21367,25,23,1
+8,-1260,21380,5,5,0
+8,-1259,21373,17,13,0
+15,-1317,21364,4,3,0
+2,-1253,21392,11,11,1
+13,-1235,21397,20,20,0
+1,-1238,21411,1,1,0
+5,-1260,21402,17,16,0
+12,-1283,21363,6,6,0
+8,-1269,21376,11,11,0
+3,-1277,21375,13,13,0
+10,-1274,21354,30,29,0
+6,-1270,21388,5,5,0
+12,-1279,21371,2,2,0
+0,-1309,21354,4,3,0
+17,-1274,21341,14,11,0
+12,-1275,21363,26,24,0
+15,-1319,21358,10,4,0
+1,-1251,21397,1,1,1
+2,-1251,21388,23,23,0
+15,-1318,21364,13,12,0
+7,-1258,21393,12,12,0
+5,-1264,21400,9,9,0
+0,-1312,21354,18,17,0
+6,-1263,21388,14,14,0
+2,-1253,21385,26,26,3
+0,-1315,21347,7,7,0
+12,-1284,21362,9,8,0
+13,-1236,21392,28,27,0
+1,-1247,21408,5,4,0
+13,-1236,21396,27,26,1
+13,-1236,21398,12,12,0
+13,-1229,21402,9,9,0
+8,-1262,21378,18,18,0
+4,-1248,21390,17,14,1
+1,-1241,21405,23,23,4
+2,-1250,21385,22,22,0
+11,-1244,21370,23,23,0
+13,-1236,21390,4,4,0
+0,-1309,21350,6,5,0
+18,-1283,21383,15,12,0
+1,-1251,21404,5,5,0
+2,-1250,21394,18,18,1
+9,-1245,21382,30,29,1
+12,-1283,21369,15,15,2
+1,-1248,21409,7,6,1
+16,-1302,21361,8,4,0
+10,-1275,21355,23,23,0
+5,-1259,21406,5,5,0
+9,-1243,21375,2,2,0
+3,-1270,21369,13,12,0
+1,-1249,21397,6,6,0
+14,-1239,21375,12,12,0
+18,-1282,21389,7,6,0
+18,-1277,21385,15,15,1
+7,-1256,21389,18,18,0
+17,-1286,21349,1,0,0
+18,-1279,21390,8,7,0
+9,-1244,21382,10,9,1
+15,-1322,21357,8,5,0
+1,-1245,21397,19,19,0
+10,-1272,21353,40,40,1
+10,-1275,21359,19,19,0
+5,-1261,21406,9,9,0
+13,-1233,21400,20,19,0
+3,-1272,21373,16,13,0
+9,-1244,21378,16,15,1
+15,-1313,21361,1,1,0
+0,-1314,21350,12,11,0
+1,-1247,21400,6,6,0
+6,-1272,21391,6,5,0
+18,-1275,21380,10,10,0
+7,-1254,21390,26,26,0
+4,-1248,21386,21,20,0
+6,-1266,21393,10,9,0
+5,-1251,21410,3,3,0
+8,-1266,21370,15,11,0
+9,-1240,21388,2,2,0
+0,-1313,21350,5,4,0
+4,-1246,21387,23,21,0
+11,-1243,21370,6,6,0
+18,-1279,21394,3,1,0
+9,-1242,21386,11,11,0
+13,-1235,21392,27,27,0
+9,-1249,21381,15,15,0
+17,-1272,21338,2,1,0
+3,-1269,21368,8,8,0
+8,-1259,21375,24,24,0
+7,-1265,21394,5,5,0
+10,-1275,21354,26,25,1
+3,-1274,21373,20,18,3
+5,-1250,21408,1,1,0
+15,-1324,21359,7,4,0
+3,-1270,21374,4,4,0
+6,-1266,21379,11,11,0
+3,-1277,21377,6,5,0
+5,-1258,21398,9,8,1
+8,-1265,21376,2,1,0
+6,-1264,21382,7,7,1
+7,-1266,21394,3,3,0
+18,-1279,21380,34,33,0
+2,-1254,21395,23,23,1
+17,-1284,21349,3,3,0
+8,-1258,21376,10,9,0
+3,-1276,21369,20,17,0
+3,-1283,21372,13,11,1
+0,-1317,21349,6,4,0
+10,-1272,21356,35,34,0
+3,-1269,21371,10,8,0
+13,-1240,21392,17,15,0
+8,-1267,21370,11,9,0
+17,-1282,21354,16,16,0
+8,-1258,21377,18,17,0
+1,-1242,21400,11,11,0
+7,-1263,21395,7,7,1
+14,-1233,21377,10,10,1
+0,-1310,21346,9,8,0
+3,-1273,21374,18,16,0
+13,-1235,21390,7,6,0
+3,-1274,21376,17,16,0
+6,-1269,21390,10,10,0
+2,-1252,21394,38,37,0
+7,-1261,21385,9,9,0
+5,-1262,21401,12,12,0
+5,-1258,21417,9,9,0
+2,-1251,21385,31,31,3
+15,-1322,21360,14,9,0
+9,-1242,21390,1,1,0
+18,-1279,21387,21,20,0
+4,-1247,21391,15,15,0
+7,-1262,21382,29,29,0
+5,-1255,21397,12,11,0
+13,-1238,21396,10,8,1
+15,-1325,21356,5,1,0
+5,-1252,21400,29,29,1
+12,-1276,21361,19,18,0
+15,-1328,21361,2,2,0
+15,-1327,21360,8,8,0
+7,-1260,21397,2,2,0
+3,-1281,21376,5,4,0
+9,-1248,21380,16,16,0
+6,-1235,21360,44,0,0
+1,-1246,21405,20,20,0
+15,-1328,21368,2,1,0
+17,-1279,21354,5,5,0
+0,-1313,21356,18,17,0
+6,-1263,21387,23,22,2
+1,-1250,21398,9,9,1
+9,-1241,21385,10,9,0
+8,-1259,21374,7,6,0
+5,-1259,21405,7,6,0
+0,-1310,21354,8,6,0
+3,-1275,21375,28,26,2
+6,-1264,21391,9,9,0
+5,-1259,21411,37,36,1
+13,-1233,21399,12,11,0
+17,-1283,21354,6,6,0
+5,-1261,21401,6,6,1
+14,-1238,21377,39,39,2
+12,-1277,21361,11,11,0
+15,-1320,21354,12,9,0
+10,-1273,21357,23,23,0
+6,-1265,21386,13,13,0
+15,-1324,21362,7,2,0
+17,-1287,21353,3,2,0
+10,-1277,21358,9,9,1
+6,-1265,21385,3,3,0
+18,-1276,21393,16,15,1
+1,-1234,21405,4,4,1
+11,-1245,21365,12,12,0
+5,-1246,21412,2,2,0
+5,-1257,21398,5,5,0
+16,-1308,21371,3,1,0
+9,-1244,21383,23,20,0
+15,-1322,21359,15,10,0
+1,-1246,21397,13,13,0
+0,-1309,21355,5,5,0
+14,-1239,21380,39,39,2
+15,-1324,21365,14,10,0
+8,-1266,21376,6,6,0
+8,-1258,21372,34,32,0
+7,-1254,21389,15,15,0
+18,-1277,21387,5,4,0
+12,-1281,21365,6,6,0
+5,-1264,21404,7,6,0
+10,-1282,21358,5,5,0
+5,-1254,21404,12,12,1
+7,-1258,21394,2,2,0
+2,-1253,21382,15,15,0
+1,-1244,21399,9,9,0
+9,-1241,21376,11,10,0
+12,-1286,21362,2,2,0
+11,-1242,21368,44,44,1
+1,-1246,21399,17,17,0
+1,-1247,21398,7,6,0
+8,-1259,21379,9,9,1
+17,-1282,21347,9,9,0
+14,-1230,21378,1,1,0
+16,-1303,21361,1,1,0
+1,-1240,21402,10,10,1
+8,-1263,21380,14,12,0
+3,-1284,21373,3,3,1
+17,-1276,21344,9,9,0
+6,-1269,21380,17,17,0
+8,-1257,21376,24,23,0
+1,-1247,21403,22,22,1
+6,-1264,21392,3,3,0
+0,-1310,21345,2,2,0
+5,-1263,21408,4,4,0
+1,-1244,21398,33,33,0
+7,-1264,21395,7,7,1
+18,-1278,21387,3,3,0
+4,-1247,21385,36,29,2
+10,-1271,21352,12,12,0
+3,-1278,21377,11,11,1
+5,-1254,21403,7,7,0
+9,-1241,21379,28,24,0
+17,-1273,21339,11,10,1
+13,-1232,21404,9,8,3
+9,-1244,21381,15,15,0
+1,-1241,21404,13,13,1
+14,-1239,21388,13,13,0
+3,-1283,21371,6,6,0
+14,-1240,21376,30,30,2
+4,-1246,21384,15,12,1
+6,-1269,21382,5,5,0
+17,-1281,21355,8,8,0
+5,-1259,21412,10,10,0
+2,-1248,21396,11,10,0
+13,-1235,21393,16,16,0
+15,-1320,21356,4,3,0
+13,-1229,21399,3,2,0
+17,-1282,21353,28,27,0
+13,-1236,21395,6,6,1
+12,-1280,21368,11,10,0
+13,-1235,21391,7,7,0
+1,-1250,21402,7,7,0
+3,-1272,21370,18,16,1
+12,-1275,21365,21,21,1
+7,-1258,21383,11,11,0
+6,-1272,21387,3,3,0
+6,-1264,21389,7,7,0
+15,-1327,21359,7,5,0
+18,-1280,21390,20,19,0
+13,-1243,21392,18,15,1
+3,-1280,21372,9,9,0
+5,-1254,21402,7,7,0
+16,-1298,21361,3,2,0
+1,-1241,21400,3,3,1
+3,-1279,21376,4,4,0
+3,-1270,21370,3,3,0
+7,-1262,21384,13,13,0
+15,-1318,21360,10,6,0
+6,-1265,21379,6,6,0
+5,-1247,21413,6,6,1
+2,-1254,21383,13,13,0
+9,-1245,21383,33,31,0
+3,-1275,21371,34,33,4
+10,-1277,21357,11,11,0
+9,-1242,21375,10,10,1
+5,-1257,21407,15,14,0
+8,-1266,21369,9,7,0
+2,-1249,21392,15,15,0
+17,-1279,21353,10,9,1
+13,-1232,21403,11,10,0
+10,-1285,21359,5,4,0
+14,-1240,21385,19,19,1
+17,-1285,21347,4,4,0
+18,-1277,21390,4,4,0
+17,-1285,21350,3,3,0
+9,-1241,21388,7,7,0
+6,-1264,21390,12,11,1
+18,-1276,21384,13,12,1
+0,-1311,21354,9,7,0
+12,-1278,21363,29,28,2
+6,-1266,21386,5,5,0
+10,-1274,21360,15,15,0
+18,-1280,21391,4,4,0
+6,-1267,21385,12,12,0
+1,-1235,21403,3,3,0
+1,-1246,21408,12,10,1
+6,-1273,21382,8,7,0
+15,-1324,21364,7,4,0
+9,-1242,21389,13,13,0
+1,-1248,21395,1,1,0
+8,-1260,21376,31,26,0
+3,-1282,21375,2,2,0
+18,-1278,21386,12,11,0
+17,-1287,21349,5,5,0
+1,-1236,21403,5,4,0
+8,-1257,21373,21,20,0
+13,-1234,21393,10,10,1
+13,-1235,21396,26,25,1
+16,-1309,21361,3,1,0
+9,-1246,21378,26,26,0
+9,-1243,21389,8,7,0
+8,-1258,21375,17,17,0
+3,-1280,21371,4,3,0
+0,-1316,21347,1,1,0
+8,-1261,21375,25,24,1
+9,-1247,21383,10,10,0
+17,-1280,21351,11,10,0
+5,-1258,21399,10,9,0
+18,-1272,21385,4,3,0
+10,-1278,21359,29,29,0
+12,-1282,21363,10,10,1
+10,-1273,21359,9,8,2
+15,-1321,21359,12,9,0
+15,-1326,21366,3,3,0
+2,-1250,21391,18,17,0
+13,-1234,21402,1,1,0
+16,-1306,21368,11,5,0
+13,-1229,21403,2,1,1
+5,-1255,21402,10,10,0
+1,-1240,21407,8,7,0
+14,-1234,21381,8,8,0
+8,-1256,21372,14,14,0
+3,-1278,21379,4,3,0
+9,-1250,21380,5,5,0
+5,-1256,21412,1,1,0
+8,-1260,21375,8,6,0
+4,-1247,21390,13,13,0
+2,-1250,21383,20,20,0
+9,-1247,21378,23,22,0
+10,-1276,21351,10,9,1
+6,-1264,21379,13,12,1
+7,-1259,21388,14,14,0
+9,-1244,21377,20,19,0
+4,-1249,21386,33,29,1
+7,-1257,21384,14,14,0
+17,-1274,21345,5,4,0
+1,-1251,21398,3,3,1
+13,-1232,21400,20,20,0
+5,-1257,21418,2,2,0
+1,-1240,21404,8,8,1
+12,-1283,21370,8,8,0
+8,-1259,21376,10,9,0
+13,-1240,21391,11,11,0
+4,-1246,21395,9,7,0
+0,-1317,21354,5,3,0
+17,-1287,21357,2,2,0
+4,-1248,21391,12,11,0
+0,-1319,21350,4,3,0
+2,-1255,21394,27,27,0
+15,-1318,21355,4,3,0
+0,-1311,21347,13,13,0
+16,-1305,21363,2,1,0
+9,-1248,21381,39,38,0
+9,-1246,21383,26,25,1
+13,-1234,21400,8,8,0
+17,-1277,21342,3,3,0
+4,-1246,21385,19,16,0
+3,-1280,21367,5,5,0
+17,-1275,21344,10,8,0
+18,-1278,21379,7,6,1
+8,-1268,21374,8,7,0
+12,-1284,21367,14,13,1
+1,-1246,21401,18,18,2
+17,-1280,21349,6,6,0
+10,-1276,21353,12,12,1
+8,-1267,21376,10,10,0
+5,-1254,21416,4,3,0
+10,-1274,21359,16,16,0
+1,-1247,21397,13,13,2
+7,-1254,21392,14,14,0
+12,-1286,21360,3,3,1
+5,-1257,21404,9,9,0
+3,-1283,21373,18,15,0
+7,-1256,21385,6,6,0
+18,-1278,21385,4,4,0
+6,-1272,21388,3,2,0
+3,-1279,21377,14,12,0
+17,-1281,21351,13,13,1
+2,-1255,21382,11,11,0
+16,-1307,21372,6,2,0
+18,-1275,21391,26,23,2
+12,-1283,21361,10,9,0
+1,-1246,21404,13,13,1
+9,-1249,21382,6,5,1
+5,-1256,21407,13,13,0
+6,-1269,21388,11,11,0
+16,-1302,21366,2,2,0
+0,-1305,21359,12,11,0
+12,-1279,21361,7,7,0
+13,-1235,21401,12,12,0
+2,-1250,21384,12,12,1
+17,-1282,21348,10,9,0
+12,-1282,21369,24,23,1
+14,-1239,21376,30,30,1
+16,-1312,21364,3,1,0
+13,-1238,21390,15,14,0
+16,-1295,21366,2,2,0
+13,-1232,21399,13,13,0
+14,-1236,21385,2,2,0
+2,-1248,21394,17,17,0
+18,-1281,21382,18,18,1
+8,-1264,21375,9,8,0
+7,-1254,21391,34,33,0
+5,-1252,21402,9,9,0
+6,-1270,21380,5,5,0
+10,-1279,21358,5,5,0
+13,-1231,21399,5,5,0
+10,-1277,21353,8,8,0
+15,-1327,21361,9,6,0
+3,-1278,21374,2,2,0
+0,-1308,21356,13,13,0
+9,-1246,21377,16,16,0
+16,-1312,21362,7,4,0
+1,-1251,21402,5,5,0
+18,-1276,21389,2,2,0
+6,-1271,21386,3,3,0
+6,-1273,21389,12,12,1
+5,-1254,21410,7,7,0
+10,-1278,21355,20,20,0
+1,-1240,21408,2,2,0
+15,-1315,21357,3,3,0
+17,-1285,21348,6,5,0
+7,-1253,21391,15,15,0
+10,-1279,21355,16,16,0
+16,-1305,21366,3,3,0
+7,-1259,21396,9,9,0
+6,-1273,21390,7,6,0
+10,-1273,21356,17,17,1
+6,-1266,21381,4,4,0
+15,-1322,21358,7,4,0
+16,-1293,21368,6,4,0
+14,-1240,21381,13,13,0
+12,-1282,21364,9,9,0
+2,-1252,21393,21,21,1
+5,-1265,21400,13,12,0
+10,-1275,21349,3,3,0
+6,-1266,21390,12,12,1
+18,-1286,21377,1,1,0
+4,-1247,21383,16,15,0
+9,-1246,21380,17,17,0
+13,-1237,21394,10,10,1
+14,-1233,21378,22,22,0
+13,-1239,21390,23,20,0
+13,-1235,21395,13,13,1
+6,-1264,21380,15,15,1
+13,-1244,21396,2,1,0
+3,-1276,21370,8,8,0
+17,-1278,21352,12,10,1
+12,-1271,21362,5,5,0
+7,-1258,21390,7,7,0
+7,-1258,21391,20,19,0
+15,-1323,21363,12,10,0
+5,-1255,21398,10,10,0
+3,-1277,21376,16,15,0
+9,-1247,21380,27,26,0
+8,-1265,21370,15,13,0
+1,-1244,21409,9,9,0
+6,-1268,21379,8,8,0
+2,-1255,21384,19,19,0
+7,-1255,21388,16,16,0
+6,-1268,21382,9,9,0
+4,-1246,21390,9,9,1
+1,-1238,21408,6,5,0
+5,-1247,21412,6,6,0
+8,-1260,21372,42,40,0
+16,-1315,21365,4,3,0
+1,-1240,21401,7,6,0
+17,-1277,21348,24,21,0
+3,-1273,21370,17,16,0
+18,-1286,21378,17,15,2
+3,-1278,21369,6,6,0
+13,-1241,21396,2,2,0
+1,-1238,21406,5,4,1
+1,-1237,21406,3,2,0
+10,-1278,21357,13,13,0
+2,-1253,21386,28,28,0
+8,-1256,21374,16,15,0
+3,-1271,21377,2,1,0
+3,-1279,21369,11,11,0
+5,-1252,21401,14,14,0
+10,-1279,21359,4,4,0
+10,-1271,21356,23,22,0
+0,-1307,21355,7,7,0
+18,-1279,21379,3,3,0
+7,-1259,21386,13,13,0
+0,-1312,21356,10,10,0
+17,-1284,21347,14,11,0
+2,-1253,21389,17,17,0
+10,-1272,21358,7,7,0
+3,-1270,21367,12,12,0
+1,-1241,21406,5,5,0
+3,-1271,21375,4,4,0
+1,-1242,21405,8,8,0
+1,-1248,21398,19,18,0
+15,-1325,21364,9,4,0
+7,-1259,21382,11,11,0
+5,-1258,21411,8,7,0
+12,-1283,21362,7,7,0
+3,-1274,21374,15,14,2
+18,-1280,21380,4,4,0
+6,-1266,21385,18,18,0
+17,-1273,21346,4,4,0
+8,-1263,21379,7,6,0
+15,-1318,21354,5,3,0
+9,-1243,21379,9,6,0
+14,-1232,21378,20,20,1
+18,-1273,21394,4,3,0
+0,-1313,21354,18,17,0
+3,-1271,21374,9,8,0
+9,-1242,21388,5,4,0
+6,-1269,21383,8,8,0
+10,-1271,21357,42,42,0
+7,-1257,21387,18,18,0
+16,-1304,21367,3,2,0
+13,-1237,21402,5,4,0
+12,-1283,21365,8,8,0
+6,-1270,21382,8,8,0
+1,-1247,21396,6,5,0
+16,-1307,21363,7,5,0
+4,-1250,21389,7,6,0
+16,-1308,21361,2,1,0
+1,-1247,21395,9,9,0
+3,-1269,21375,3,3,0
+13,-1232,21392,3,3,0
+0,-1313,21352,4,3,0
+3,-1276,21368,14,14,0
+0,-1311,21358,10,9,0
+1,-1243,21405,14,14,1
+5,-1259,21408,21,20,0
+17,-1276,21349,4,4,0
+2,-1251,21394,24,24,0
+2,-1250,21388,14,13,0
+8,-1268,21372,4,4,0
+10,-1275,21358,9,9,0
+7,-1260,21384,20,19,0
+3,-1279,21367,18,17,0
+15,-1324,21357,3,1,0
+13,-1239,21392,27,24,0
+3,-1278,21375,11,10,0
+18,-1281,21381,4,4,0
+8,-1267,21372,14,14,0
+18,-1287,21380,9,7,0
+1,-1231,21406,4,3,0
+5,-1252,21403,11,11,0
+9,-1241,21380,9,8,0
+1,-1239,21407,4,3,0
+6,-1271,21381,9,9,0
+6,-1262,21391,2,2,0
+6,-1269,21378,3,3,0
+18,-1275,21383,16,15,1
+5,-1265,21407,5,5,0
+8,-1268,21375,9,8,0
+17,-1273,21347,10,10,0
+7,-1259,21394,14,14,1
+5,-1257,21408,8,8,0
+8,-1257,21374,19,18,1
+18,-1280,21381,9,9,1
+8,-1255,21375,17,15,0
+7,-1258,21395,12,12,0
+3,-1274,21377,19,19,3
+6,-1269,21387,7,7,1
+4,-1244,21392,13,11,0
+10,-1274,21355,19,19,0
+8,-1259,21378,9,8,0
+8,-1261,21372,16,15,0
+2,-1253,21384,28,28,0
+17,-1283,21353,3,3,0
+16,-1296,21362,6,2,0
+5,-1248,21411,6,6,0
+6,-1266,21380,8,8,0
+7,-1268,21394,2,2,1
+7,-1256,21383,8,8,0
+16,-1298,21364,8,8,0
+13,-1235,21394,26,26,0
+17,-1277,21343,3,3,0
+5,-1268,21403,2,2,0
+3,-1279,21368,16,15,2
+13,-1233,21401,14,13,0
+1,-1249,21406,4,4,0
+4,-1245,21386,28,23,2
+7,-1255,21390,22,22,0
+7,-1253,21390,12,12,0
+8,-1256,21369,3,1,1
+2,-1252,21385,22,21,2
+1,-1231,21408,2,2,0
+7,-1255,21392,8,8,0
+13,-1240,21390,22,20,0
+3,-1275,21370,18,18,2
+17,-1285,21353,9,9,0
+4,-1244,21385,14,13,0
+8,-1262,21376,10,10,1
+6,-1263,21391,10,10,1
+10,-1274,21358,6,6,1
+5,-1260,21407,11,11,0
+14,-1236,21380,26,26,0
+9,-1249,21378,15,15,3
+0,-1313,21344,4,4,0
+9,-1249,21380,7,7,0
+18,-1276,21383,17,17,0
+10,-1271,21358,14,14,0
+17,-1282,21355,15,14,0
+9,-1241,21383,9,6,0
+17,-1275,21345,9,9,0
+17,-1273,21341,11,9,0
+1,-1251,21400,10,10,0
+10,-1274,21356,5,5,0
+9,-1245,21377,23,22,0
+17,-1280,21347,12,12,1
+8,-1267,21375,17,16,0
+5,-1260,21398,1,1,0
+8,-1262,21374,8,8,0
+3,-1278,21370,8,8,0
+5,-1258,21405,9,9,0
+1,-1245,21408,7,7,0
+8,-1268,21368,19,16,3
+9,-1242,21379,11,10,0
+1,-1241,21402,3,3,0
+1,-1248,21403,22,20,1
+5,-1257,21397,5,5,0
+3,-1272,21375,16,14,0
+1,-1248,21399,11,11,0
+2,-1254,21387,13,13,0
+3,-1272,21378,13,13,0
+5,-1264,21398,14,14,0
+6,-1270,21383,9,9,0
+9,-1242,21381,4,4,0
+6,-1266,21391,12,12,0
+17,-1280,21345,1,1,0
+11,-1242,21370,5,5,1
+16,-1310,21362,6,4,0
+13,-1244,21395,7,3,0
+2,-1252,21392,16,15,1
+5,-1261,21405,11,11,0
+1,-1249,21401,4,4,0
+3,-1278,21367,10,10,0
+5,-1265,21405,2,2,0
+5,-1252,21398,15,15,1
+2,-1255,21393,13,13,0
+4,-1245,21390,19,19,0
+8,-1263,21372,8,8,0
+3,-1277,21378,15,14,0
+13,-1233,21392,11,11,0
+1,-1243,21409,7,6,0
+3,-1275,21367,10,10,0
+6,-1266,21388,13,13,0
+6,-1274,21381,28,27,1
+3,-1277,21369,15,15,0
+10,-1283,21358,10,10,0
+1,-1238,21403,4,4,0
+12,-1281,21366,20,18,1
+10,-1271,21351,14,14,0
+10,-1274,21351,14,14,0
+10,-1271,21355,8,8,0
+0,-1312,21353,15,15,0
+5,-1259,21407,19,19,1
+14,-1239,21386,8,8,0
+17,-1284,21348,11,11,1
+18,-1281,21384,5,5,0
+17,-1284,21352,3,3,0
+16,-1301,21367,4,3,0
+17,-1285,21357,5,5,1
+18,-1274,21395,4,4,0
+5,-1263,21405,3,3,0
+10,-1281,21357,9,9,0
+1,-1249,21399,22,22,0
+6,-1269,21377,7,6,0
+17,-1274,21339,4,4,0
+3,-1278,21371,12,12,0
+1,-1242,21410,2,2,0
+12,-1281,21361,5,5,0
+12,-1272,21363,17,17,0
+16,-1307,21362,3,3,0
+16,-1301,21362,2,1,0
+15,-1316,21362,16,14,0
+8,-1261,21374,18,17,0
+7,-1260,21391,5,5,0
+12,-1281,21364,19,17,0
+5,-1254,21415,2,2,0
+6,-1270,21381,8,8,0
+10,-1272,21351,3,3,0
+3,-1278,21368,22,21,0
+1,-1244,21408,19,17,3
+5,-1256,21399,5,5,0
+8,-1258,21371,21,21,0
+7,-1262,21391,12,12,0
+6,-1265,21381,9,9,1
+6,-1263,21382,11,11,0
+5,-1256,21397,10,10,2
+0,-1309,21360,4,4,0
+12,-1280,21361,18,16,0
+3,-1276,21379,12,12,0
+6,-1267,21380,12,12,0
+12,-1274,21362,8,8,0
+6,-1268,21380,4,4,0
+16,-1300,21367,8,6,0
+5,-1253,21400,9,9,0
+6,-1268,21386,4,4,0
+8,-1261,21373,12,12,0
+3,-1273,21376,16,12,1
+15,-1319,21355,13,8,0
+17,-1278,21345,2,2,0
+0,-1313,21357,8,8,0
+3,-1276,21375,15,15,1
+14,-1235,21378,19,19,0
+13,-1237,21401,5,5,0
+13,-1242,21390,6,5,0
+1,-1242,21412,1,1,1
+14,-1239,21377,30,30,1
+12,-1274,21361,26,25,0
+15,-1317,21358,8,5,0
+6,-1267,21392,2,1,0
+18,-1282,21377,8,6,0
+3,-1269,21370,9,8,0
+5,-1261,21408,3,2,1
+6,-1270,21377,14,14,0
+8,-1257,21370,11,11,0
+1,-1243,21408,9,8,2
+7,-1261,21384,9,8,0
+18,-1280,21394,4,3,0
+0,-1316,21353,8,6,0
+8,-1266,21371,24,23,0
+10,-1274,21353,12,12,0
+10,-1282,21359,13,12,0
+9,-1245,21376,1,1,0
+15,-1316,21356,8,6,0
+1,-1240,21410,2,2,0
+18,-1283,21382,10,10,1
+17,-1273,21337,10,9,1
+1,-1236,21409,1,1,0
+1,-1243,21404,15,15,0
+0,-1306,21356,3,2,0
+6,-1269,21379,14,14,0
+2,-1250,21381,10,10,0
+16,-1309,21367,3,1,0
+10,-1273,21358,2,2,0
+8,-1262,21375,8,8,0
+12,-1280,21369,28,27,1
+18,-1285,21378,3,3,0
+0,-1309,21358,25,25,0
+1,-1245,21402,9,9,0
+13,-1236,21397,15,13,0
+18,-1278,21382,10,10,1
+3,-1284,21370,1,1,0
+18,-1284,21383,14,14,0
+3,-1283,21376,2,1,0
+7,-1267,21393,2,2,0
+9,-1244,21385,6,6,0
+1,-1245,21410,3,2,0
+5,-1256,21402,9,9,0
+6,-1263,21389,5,5,0
+5,-1254,21399,11,10,0
+3,-1279,21370,13,13,1
+18,-1283,21380,2,2,0
+5,-1258,21400,4,4,0
+16,-1298,21366,3,2,0
+5,-1260,21404,7,7,0
+18,-1274,21391,27,26,1
+13,-1231,21394,9,9,0
+2,-1256,21396,1,1,0
+1,-1244,21412,1,1,0
+18,-1276,21382,13,12,0
+6,-1269,21389,9,9,0
+16,-1293,21365,4,3,0
+3,-1273,21372,6,6,0
+2,-1251,21382,23,23,0
+5,-1259,21402,2,2,0
+3,-1274,21366,3,2,0
+8,-1265,21369,14,13,0
+3,-1284,21372,6,6,0
+16,-1313,21364,7,6,0
+0,-1307,21349,4,2,0
+5,-1254,21407,6,6,0
+2,-1256,21382,5,5,1
+4,-1245,21395,13,12,2
+1,-1245,21405,18,17,1
+0,-1314,21351,6,5,0
+7,-1256,21386,12,11,0
+1,-1248,21397,6,6,0
+8,-1262,21373,10,10,1
+1,-1245,21411,1,1,0
+5,-1255,21407,12,11,0
+8,-1258,21379,16,14,0
+1,-1243,21398,13,13,0
+17,-1286,21356,7,7,0
+8,-1256,21376,8,7,0
+2,-1254,21382,14,14,0
+12,-1285,21361,2,2,0
+1,-1246,21398,13,13,0
+6,-1265,21378,21,21,1
+0,-1307,21358,6,6,0
+0,-1314,21354,10,7,0
+8,-1256,21375,14,12,0
+5,-1265,21410,1,1,0
+15,-1317,21365,3,2,0
+7,-1257,21393,9,9,0
+16,-1295,21363,4,3,0
+15,-1321,21354,6,5,0
+7,-1256,21395,3,3,0
+10,-1278,21354,20,20,0
+12,-1273,21362,13,13,1
+5,-1251,21417,2,2,0
+6,-1268,21387,7,6,0
+6,-1270,21389,11,11,0
+8,-1267,21377,11,11,0
+18,-1282,21380,2,2,0
+15,-1314,21359,3,1,0
+0,-1316,21346,6,4,0
+7,-1257,21383,14,14,0
+16,-1303,21367,10,9,0
+0,-1316,21352,4,4,0
+8,-1266,21375,20,19,0
+15,-1320,21364,7,6,0
+1,-1237,21405,5,5,0
+8,-1254,21372,7,7,0
+18,-1284,21382,24,23,1
+13,-1234,21395,6,6,0
+12,-1284,21365,9,9,0
+2,-1254,21397,6,6,0
+18,-1275,21379,4,3,0
+15,-1316,21360,11,7,0
+17,-1283,21346,6,6,0
+17,-1285,21344,7,7,0
+8,-1259,21380,7,6,0
+2,-1254,21396,16,16,0
+7,-1260,21394,7,7,0
+9,-1244,21376,9,9,0
+10,-1276,21361,5,5,0
+0,-1309,21357,12,11,0
+8,-1264,21377,13,13,0
+1,-1241,21408,5,5,1
+16,-1312,21363,10,7,0
+15,-1321,21363,12,8,0
+1,-1250,21407,2,2,0
+18,-1275,21386,5,5,0
+6,-1268,21393,5,5,0
+10,-1276,21358,4,4,0
+13,-1237,21392,4,4,0
+0,-1311,21360,7,5,0
+15,-1322,21352,5,5,0
+16,-1302,21365,13,10,0
+3,-1271,21369,3,3,0
+2,-1253,21395,14,14,1
+7,-1259,21387,18,18,0
+16,-1306,21372,9,2,0
+9,-1243,21390,5,5,0
+8,-1259,21371,11,9,0
+7,-1261,21391,11,11,0
+10,-1273,21353,21,17,1
+0,-1318,21353,9,8,0
+17,-1287,21352,7,6,0
+8,-1268,21369,5,5,0
+14,-1235,21382,22,22,0
+7,-1258,21385,13,13,0
+15,-1322,21362,14,11,0
+1,-1242,21404,10,10,0
+13,-1228,21403,3,2,0
+5,-1255,21418,2,2,0
+7,-1254,21388,10,10,0
+10,-1276,21359,11,11,0
+1,-1230,21406,2,2,0
+3,-1282,21371,11,10,0
+4,-1245,21387,27,20,3
+7,-1258,21384,9,9,0
+17,-1276,21348,4,4,0
+2,-1252,21383,20,20,0
+12,-1283,21360,5,5,0
+3,-1281,21378,2,1,0
+7,-1259,21385,12,12,0
+1,-1241,21411,4,4,0
+15,-1327,21363,3,2,0
+1,-1246,21411,2,2,1
+5,-1256,21409,25,25,0
+9,-1244,21375,5,3,0
+18,-1285,21381,6,6,0
+17,-1284,21357,1,1,0
+1,-1236,21404,11,9,1
+10,-1270,21351,6,6,0
+0,-1305,21357,3,3,0
+18,-1268,21393,5,5,0
+16,-1314,21364,3,2,0
+0,-1320,21349,2,2,0
+2,-1254,21393,17,17,1
+0,-1311,21353,6,5,0
+3,-1276,21373,4,4,0
+5,-1257,21406,12,12,0
+12,-1280,21366,13,13,1
+3,-1275,21373,18,17,1
+6,-1271,21392,6,4,0
+5,-1259,21409,4,4,0
+8,-1268,21376,14,13,0
+4,-1247,21384,29,24,1
+15,-1323,21359,6,4,0
+10,-1280,21360,14,14,1
+5,-1266,21407,3,2,0
+6,-1271,21376,4,4,0
+10,-1277,21355,5,5,0
+5,-1263,21407,3,3,0
+14,-1236,21384,2,2,0
+17,-1278,21347,18,18,0
+6,-1267,21384,11,11,0
+16,-1306,21366,5,3,0
+10,-1280,21359,11,11,0
+4,-1249,21393,7,6,0
+8,-1262,21377,8,7,0
+18,-1271,21394,5,3,0
+0,-1307,21359,7,6,0
+11,-1243,21371,3,2,0
+7,-1261,21393,4,3,0
+13,-1230,21402,1,0,0
+1,-1235,21405,4,4,0
+4,-1250,21390,7,5,0
+2,-1251,21381,3,3,0
+18,-1282,21392,2,2,0
+12,-1280,21362,15,15,0
+3,-1273,21375,11,11,2
+12,-1278,21365,7,7,1
+17,-1285,21352,5,5,0
+5,-1254,21411,11,11,0
+18,-1268,21395,5,4,0
+2,-1251,21387,18,17,0
+5,-1251,21407,2,2,0
+5,-1254,21414,15,14,1
+17,-1276,21343,7,6,0
+10,-1280,21361,6,6,0
+1,-1231,21405,2,2,0
+17,-1282,21351,9,9,0
+16,-1306,21371,4,4,0
+15,-1324,21360,6,3,0
+5,-1258,21402,6,6,0
+17,-1282,21338,3,3,0
+2,-1255,21395,29,29,1
+16,-1313,21361,2,2,0
+1,-1240,21405,19,19,1
+6,-1266,21392,7,7,1
+7,-1256,21384,11,11,0
+10,-1273,21351,9,9,0
+12,-1275,21361,12,12,0
+7,-1255,21386,5,5,0
+2,-1249,21393,7,7,0
+1,-1238,21409,4,3,0
+6,-1264,21378,4,4,0
+18,-1274,21381,5,2,0
+13,-1235,21399,16,16,0
+10,-1278,21353,4,4,0
+8,-1258,21381,3,3,0
+12,-1280,21370,12,12,0
+1,-1243,21407,6,6,0
+8,-1263,21375,12,11,0
+7,-1263,21393,4,4,0
+8,-1268,21370,9,9,0
+18,-1273,21387,3,1,0
+7,-1259,21383,7,7,0
+0,-1321,21352,2,2,0
+17,-1273,21342,5,4,0
+5,-1259,21403,4,4,0
+15,-1318,21356,2,1,0
+17,-1275,21334,1,1,0
+18,-1275,21385,7,7,0
+5,-1262,21407,9,9,0
+16,-1302,21362,5,3,0
+0,-1309,21359,2,2,0
+15,-1315,21363,8,8,0
+3,-1273,21373,21,18,3
+0,-1311,21356,4,3,0
+0,-1310,21353,4,4,0
+12,-1284,21359,1,1,0
+17,-1284,21344,7,6,0
+8,-1265,21377,9,8,0
+5,-1251,21404,10,9,0
+15,-1320,21362,22,16,0
+4,-1243,21385,5,5,0
+12,-1285,21359,2,2,0
+9,-1248,21378,9,9,0
+1,-1241,21410,14,14,0
+18,-1281,21378,4,4,0
+15,-1324,21361,9,4,0
+1,-1233,21407,6,5,0
+17,-1275,21347,9,9,0
+14,-1240,21375,1,1,0
+6,-1268,21388,5,5,0
+2,-1255,21385,15,15,1
+14,-1240,21382,19,19,1
+17,-1273,21340,7,6,0
+7,-1257,21382,7,7,0
+5,-1258,21403,6,6,0
+5,-1257,21413,1,1,0
+6,-1268,21384,11,11,0
+17,-1279,21347,15,15,0
+15,-1320,21358,4,2,0
+5,-1257,21402,3,3,0
+17,-1275,21341,2,2,0
+5,-1261,21407,3,3,0
+8,-1256,21370,11,7,1
+8,-1257,21381,3,2,0
+13,-1240,21395,5,4,0
+17,-1283,21347,8,8,0
+5,-1251,21415,5,5,0
+17,-1285,21355,4,3,0
+15,-1316,21365,8,8,0
+6,-1261,21387,1,1,0
+1,-1244,21397,14,14,0
+17,-1286,21355,5,4,0
+16,-1304,21361,2,1,0
+8,-1256,21381,1,1,0
+5,-1253,21399,10,10,1
+6,-1267,21393,5,5,1
+10,-1271,21353,13,13,0
+3,-1271,21370,8,8,0
+6,-1267,21390,11,11,0
+6,-1262,21390,9,9,1
+1,-1250,21406,7,7,0
+13,-1238,21392,4,4,0
+15,-1325,21358,2,2,0
+0,-1313,21348,13,13,0
+2,-1250,21390,12,11,0
+10,-1277,21350,6,6,0
+3,-1269,21367,4,4,0
+15,-1321,21355,2,0,0
+5,-1260,21403,6,5,0
+3,-1269,21369,8,7,0
+15,-1322,21364,8,6,0
+12,-1282,21362,3,3,0
+12,-1271,21367,3,3,0
+15,-1328,21356,8,4,0
+1,-1248,21404,4,4,0
+4,-1246,21392,14,14,0
+5,-1252,21414,10,10,1
+0,-1318,21350,4,3,0
+13,-1233,21398,13,13,1
+17,-1275,21340,5,5,0
+1,-1238,21405,6,6,0
+2,-1250,21392,15,15,0
+17,-1275,21343,5,4,0
+8,-1266,21368,6,6,0
+8,-1254,21376,1,1,1
+13,-1244,21391,2,2,0
+0,-1319,21353,6,6,0
+3,-1279,21379,9,7,1
+0,-1309,21353,16,15,0
+16,-1305,21368,2,2,0
+7,-1261,21388,5,5,0
+2,-1249,21397,8,8,0
+3,-1276,21376,11,10,0
+18,-1278,21388,2,1,1
+17,-1281,21341,7,6,0
+8,-1265,21374,6,6,0
+3,-1276,21377,2,2,0
+16,-1297,21368,2,1,0
+5,-1261,21398,4,4,0
+16,-1297,21365,2,2,0
+7,-1259,21390,12,12,0
+12,-1276,21366,18,18,0
+7,-1254,21387,4,4,0
+13,-1238,21394,6,6,0
+6,-1267,21387,5,5,0
+12,-1275,21362,6,6,0
+18,-1277,21379,6,6,0
+13,-1237,21397,9,9,0
+12,-1283,21364,8,8,0
+13,-1230,21398,16,15,0
+5,-1257,21400,6,5,0
+2,-1255,21392,7,7,0
+3,-1277,21374,10,10,1
+16,-1314,21363,8,5,0
+4,-1245,21394,8,8,1
+10,-1280,21358,10,10,0
+5,-1266,21404,5,5,0
+3,-1279,21372,7,7,0
+5,-1268,21402,1,1,0
+18,-1280,21383,6,6,0
+3,-1274,21372,4,4,0
+5,-1249,21410,6,5,0
+4,-1245,21391,23,22,1
+15,-1327,21355,6,5,0
+17,-1285,21356,7,6,0
+15,-1318,21358,5,4,0
+15,-1315,21365,5,4,0
+8,-1260,21371,3,3,0
+3,-1275,21378,14,13,1
+13,-1236,21400,8,8,0
+7,-1255,21385,14,14,0
+6,-1263,21381,14,14,0
+0,-1314,21356,6,5,0
+12,-1281,21362,4,4,0
+16,-1297,21362,4,4,0
+7,-1257,21385,12,12,0
+16,-1304,21369,9,7,0
+14,-1238,21381,12,12,0
+12,-1284,21369,2,2,1
+16,-1293,21366,9,4,0
+16,-1297,21366,4,3,0
+9,-1241,21386,3,3,0
+7,-1259,21392,6,6,0
+8,-1262,21371,1,1,0
+13,-1235,21400,7,7,0
+18,-1273,21388,36,34,1
+15,-1323,21355,1,1,0
+10,-1272,21352,6,6,0
+5,-1257,21401,6,6,0
+12,-1282,21368,7,7,0
+1,-1240,21400,5,5,0
+13,-1231,21397,6,6,0
+16,-1312,21361,14,14,0
+5,-1255,21406,9,9,0
+13,-1226,21394,1,0,0
+1,-1251,21403,5,4,0
+3,-1276,21371,16,15,1
+0,-1312,21358,15,15,0
+8,-1266,21373,9,8,0
+3,-1273,21369,22,20,2
+18,-1273,21382,6,6,0
+16,-1295,21368,6,4,0
+15,-1323,21356,8,4,0
+8,-1255,21376,7,6,0
+8,-1256,21377,1,1,0
+1,-1242,21402,11,11,1
+5,-1257,21403,13,13,1
+5,-1266,21405,6,6,0
+0,-1312,21351,9,8,0
+16,-1300,21366,3,3,0
+12,-1277,21366,19,16,0
+8,-1268,21377,7,5,0
+17,-1277,21352,5,4,0
+10,-1273,21355,22,22,1
+12,-1280,21363,6,6,0
+16,-1311,21369,3,2,0
+0,-1316,21354,10,8,0
+5,-1266,21406,4,4,0
+14,-1237,21378,10,10,0
+0,-1309,21347,2,2,0
+7,-1259,21381,5,5,1
+10,-1276,21356,17,17,0
+13,-1244,21392,10,9,0
+15,-1315,21361,6,6,0
+5,-1260,21413,2,2,0
+8,-1259,21377,9,8,0
+12,-1280,21367,14,13,0
+17,-1277,21345,2,1,0
+1,-1234,21404,6,6,0
+0,-1314,21352,9,8,0
+3,-1278,21376,11,8,0
+17,-1287,21348,6,5,1
+15,-1329,21357,6,5,0
+6,-1262,21389,5,5,0
+13,-1241,21398,5,5,0
+18,-1285,21379,8,6,0
+5,-1252,21417,3,3,0
+3,-1269,21374,7,6,0
+16,-1304,21368,7,3,0
+1,-1248,21406,5,5,0
+5,-1252,21413,6,6,0
+3,-1280,21366,1,1,0
+8,-1260,21374,18,18,1
+10,-1279,21360,2,2,0
+3,-1277,21379,3,3,0
+7,-1258,21387,13,13,0
+8,-1263,21378,21,19,1
+17,-1272,21336,4,4,0
+6,-1264,21383,11,11,0
+2,-1249,21395,16,15,0
+8,-1267,21368,13,12,0
+5,-1264,21407,1,1,0
+7,-1261,21383,9,9,0
+16,-1306,21367,1,1,0
+5,-1253,21414,3,3,0
+13,-1242,21394,5,5,0
+1,-1230,21408,3,3,0
+10,-1275,21352,9,9,1
+0,-1315,21355,11,10,0
+15,-1326,21367,1,1,0
+8,-1258,21378,5,5,1
+13,-1227,21404,9,8,3
+1,-1236,21405,1,1,1
+8,-1258,21380,6,6,1
+17,-1283,21348,12,10,0
+3,-1273,21368,24,24,0
+10,-1278,21361,2,2,0
+17,-1277,21338,2,2,0
+17,-1272,21345,3,3,0
+6,-1264,21381,16,16,1
+3,-1280,21377,8,8,0
+5,-1261,21410,1,1,0
+17,-1278,21338,4,4,0
+4,-1247,21389,9,8,1
+15,-1316,21366,3,2,0
+13,-1237,21400,8,8,0
+1,-1244,21406,6,6,0
+15,-1321,21361,10,6,0
+2,-1251,21392,4,4,0
+6,-1266,21387,8,8,0
+10,-1280,21357,8,7,0
+18,-1281,21390,5,4,0
+13,-1242,21398,13,9,0
+2,-1255,21396,7,7,0
+3,-1275,21372,15,15,1
+16,-1308,21362,13,9,0
+4,-1245,21393,8,8,1
+16,-1311,21366,8,4,0
+18,-1274,21384,15,12,1
+6,-1265,21388,9,9,0
+8,-1257,21380,4,4,0
+13,-1234,21397,5,5,0
+13,-1235,21398,17,16,1
+3,-1271,21371,6,6,1
+16,-1311,21362,5,3,0
+13,-1234,21391,3,3,0
+17,-1276,21342,11,11,0
+1,-1240,21403,4,4,0
+10,-1272,21355,15,15,0
+0,-1319,21351,8,6,0
+5,-1259,21399,5,5,0
+3,-1276,21372,8,8,1
+8,-1254,21375,9,9,0
+5,-1251,21405,4,4,0
+16,-1297,21367,7,5,0
+7,-1267,21394,10,10,0
+11,-1242,21364,21,20,0
+7,-1260,21393,8,8,0
+6,-1263,21384,13,13,0
+18,-1279,21384,10,9,1
+16,-1302,21367,8,6,0
+6,-1263,21380,15,15,1
+1,-1244,21404,9,9,0
+0,-1317,21348,3,2,0
+6,-1265,21393,5,5,0
+0,-1312,21345,5,5,0
+14,-1239,21385,3,3,0
+17,-1283,21351,5,5,0
+7,-1257,21394,5,5,0
+15,-1324,21367,4,3,0
+5,-1255,21400,5,5,0
+13,-1238,21389,9,9,0
+17,-1278,21353,4,4,0
+1,-1240,21406,6,6,1
+0,-1314,21353,4,4,0
+8,-1263,21369,4,3,0
+5,-1255,21403,8,8,0
+5,-1255,21415,3,2,1
+13,-1238,21400,3,3,0
+18,-1276,21390,1,1,0
+1,-1245,21404,10,10,0
+8,-1258,21374,15,14,0
+16,-1302,21363,3,2,0
+6,-1262,21387,8,8,0
+2,-1253,21388,11,11,0
+7,-1268,21396,1,1,0
+7,-1256,21387,23,23,0
+0,-1313,21358,11,9,0
+5,-1259,21410,15,15,0
+15,-1326,21358,4,3,0
+4,-1248,21392,9,9,0
+17,-1284,21356,11,10,0
+7,-1264,21394,5,5,0
+7,-1256,21381,1,1,0
+0,-1305,21358,2,2,0
+17,-1273,21338,3,3,0
+17,-1284,21350,6,3,1
+18,-1279,21392,5,4,0
+1,-1247,21410,1,1,0
+16,-1295,21371,2,1,0
+0,-1305,21355,1,1,0
+0,-1311,21344,5,5,0
+15,-1318,21366,12,10,0
+0,-1308,21359,1,1,0
+7,-1258,21392,9,9,0
+5,-1256,21405,9,9,1
+16,-1302,21369,9,8,0
+18,-1272,21394,5,3,1
+17,-1287,21358,3,3,0
+14,-1231,21378,3,3,0
+2,-1252,21382,15,15,0
+5,-1260,21411,10,10,0
+1,-1242,21408,2,2,0
+1,-1249,21402,8,8,0
+5,-1255,21405,5,5,1
+16,-1301,21364,2,2,0
+17,-1273,21348,2,2,0
+1,-1250,21399,4,4,0
+0,-1314,21355,12,10,0
+16,-1307,21364,2,2,0
+6,-1272,21390,5,5,0
+17,-1286,21350,5,5,0
+8,-1255,21370,4,4,0
+17,-1278,21343,3,3,1
+16,-1308,21364,5,5,0
+18,-1274,21385,4,4,0
+16,-1305,21361,5,5,0
+5,-1251,21416,5,5,0
+1,-1235,21409,2,2,0
+14,-1237,21383,3,3,0
+17,-1277,21337,2,2,1
+1,-1241,21399,8,7,0
+16,-1308,21363,7,6,0
+15,-1325,21366,2,0,0
+7,-1259,21395,7,7,0
+18,-1281,21377,12,11,2
+3,-1273,21379,5,5,0
+17,-1275,21349,2,2,0
+3,-1281,21377,4,4,0
+16,-1307,21360,1,1,0
+17,-1278,21336,1,1,0
+16,-1315,21364,2,2,0
+3,-1275,21379,4,4,0
+17,-1278,21350,1,1,0
+6,-1270,21390,4,4,0
+13,-1242,21396,4,1,0
+5,-1259,21404,3,3,0
+15,-1321,21353,5,3,0
+17,-1277,21336,1,1,0
+8,-1256,21380,3,2,1
+17,-1280,21342,3,3,0
+0,-1304,21352,2,2,0
+10,-1277,21352,1,0,0
+15,-1325,21359,6,3,0
+5,-1250,21415,3,3,0
+0,-1312,21352,6,6,0
+1,-1246,21409,6,5,0
+8,-1255,21374,4,4,0
+17,-1279,21346,2,1,1
+0,-1317,21345,1,1,0
+17,-1283,21342,2,2,0
+6,-1273,21387,1,1,0
+0,-1311,21352,6,6,0
+16,-1304,21362,1,1,0
+5,-1256,21408,5,5,0
+1,-1245,21403,11,10,0
+7,-1260,21396,2,2,0
+5,-1258,21406,8,8,0
+0,-1305,21353,2,2,0
+6,-1271,21378,7,7,0
+12,-1284,21368,9,9,1
+15,-1328,21365,10,7,0
+5,-1268,21404,1,1,0
+0,-1310,21348,1,1,0
+5,-1250,21414,2,2,0
+7,-1262,21394,2,2,0
+16,-1306,21360,2,2,0
+1,-1242,21407,9,9,0
+18,-1273,21385,8,7,0
+2,-1250,21386,6,6,1
+5,-1256,21416,1,1,0
+10,-1271,21359,7,7,0
+0,-1313,21359,3,3,0
+5,-1263,21412,3,3,0
+17,-1279,21339,3,3,1
+3,-1278,21378,4,4,0
+18,-1274,21392,4,4,0
+1,-1237,21402,7,7,0
+1,-1233,21410,1,0,0
+18,-1280,21393,5,4,0
+6,-1272,21382,1,1,0
+6,-1267,21391,4,4,0
+13,-1231,21398,17,17,0
+0,-1312,21359,5,4,0
+3,-1279,21375,4,4,0
+14,-1239,21384,4,4,0
+9,-1249,21379,4,4,0
+5,-1250,21411,3,3,0
+10,-1277,21351,1,1,0
+5,-1265,21399,4,4,0
+2,-1254,21392,6,6,0
+16,-1298,21365,5,5,0
+5,-1267,21408,2,2,0
+4,-1248,21384,9,8,0
+15,-1326,21356,3,2,0
+8,-1267,21374,4,3,0
+13,-1225,21395,3,3,0
+15,-1317,21366,2,2,0
+0,-1316,21349,4,4,0
+15,-1328,21367,2,2,0
+15,-1319,21356,5,2,0
+15,-1317,21367,10,9,0
+5,-1260,21406,5,4,0
+1,-1248,21410,1,1,0
+1,-1249,21400,11,10,0
+7,-1261,21392,9,9,0
+7,-1260,21395,1,1,0
+18,-1271,21384,5,5,0
+0,-1311,21350,4,3,0
+10,-1275,21350,2,2,0
+8,-1269,21377,10,10,2
+5,-1264,21408,2,2,0
+18,-1281,21391,2,2,0
+5,-1261,21404,3,3,0
+13,-1231,21400,19,19,0
+0,-1307,21357,11,11,0
+1,-1235,21408,3,2,2
+7,-1257,21392,3,3,0
+10,-1281,21360,8,8,0
+5,-1252,21412,5,5,0
+17,-1287,21346,3,3,0
+15,-1320,21357,8,5,0
+16,-1305,21360,2,1,0
+5,-1249,21408,2,2,0
+16,-1310,21366,2,2,0
+13,-1228,21404,2,2,0
+0,-1306,21352,7,7,0
+16,-1309,21363,3,3,0
+13,-1238,21401,1,1,0
+1,-1251,21401,6,6,0
+5,-1255,21411,2,2,0
+15,-1326,21360,9,8,0
+18,-1269,21393,11,11,0
+5,-1252,21410,2,2,0
+13,-1225,21392,1,1,0
+12,-1283,21366,8,7,0
+17,-1279,21344,2,2,0
+15,-1315,21360,12,10,0
+9,-1241,21375,10,10,0
+17,-1286,21346,4,3,0
+17,-1279,21345,3,3,0
+16,-1311,21361,2,1,0
+5,-1251,21406,3,3,0
+17,-1280,21352,11,10,0
+1,-1235,21411,3,3,0
+16,-1309,21366,2,2,0
+16,-1298,21360,3,1,0
+16,-1294,21369,3,2,0
+1,-1241,21409,5,5,0
+3,-1270,21372,2,2,0
+5,-1260,21399,4,4,0
+1,-1249,21403,3,3,0
+5,-1260,21405,4,4,0
+15,-1323,21360,4,3,0
+18,-1281,21394,5,4,1
+15,-1317,21357,8,7,0
+13,-1227,21403,4,4,0
+6,-1265,21392,5,5,0
+6,-1264,21388,9,9,0
+0,-1314,21349,6,6,0
+6,-1271,21383,2,2,0
+15,-1325,21363,6,5,0
+0,-1312,21355,12,12,0
+16,-1314,21368,3,1,0
+5,-1257,21410,6,6,0
+13,-1239,21400,3,3,0
+5,-1256,21404,4,4,0
+10,-1279,21361,2,2,0
+17,-1274,21343,6,5,0
+2,-1254,21381,6,6,0
+14,-1241,21380,2,2,0
+17,-1277,21340,1,1,0
+6,-1271,21389,4,4,0
+5,-1264,21397,4,3,0
+13,-1239,21393,7,7,0
+17,-1287,21345,4,4,0
+1,-1247,21399,4,4,0
+7,-1253,21388,5,5,0
+15,-1320,21355,7,7,0
+0,-1315,21353,3,3,0
+15,-1328,21357,6,5,0
+1,-1236,21406,2,2,0
+6,-1267,21379,12,12,0
+18,-1278,21392,4,3,0
+13,-1237,21391,9,7,0
+5,-1254,21405,7,7,0
+6,-1268,21389,4,4,0
+1,-1247,21405,6,6,1
+13,-1232,21395,5,5,0
+12,-1286,21359,3,3,0
+5,-1264,21406,3,3,0
+15,-1321,21357,3,1,0
+16,-1294,21365,1,0,0
+0,-1311,21355,5,5,0
+13,-1240,21397,5,3,0
+16,-1311,21365,4,3,0
+5,-1256,21414,1,1,0
+0,-1307,21353,1,1,0
+7,-1265,21395,3,3,0
+3,-1280,21375,6,6,1
+3,-1281,21375,3,3,0
+17,-1277,21346,10,10,0
+7,-1261,21382,4,4,0
+5,-1260,21401,2,2,0
+17,-1283,21339,1,0,0
+13,-1243,21395,6,4,1
+10,-1272,21360,4,4,0
+0,-1308,21347,1,1,0
+15,-1321,21358,5,4,0
+0,-1307,21348,3,2,0
+17,-1281,21353,7,7,0
+5,-1250,21413,4,4,0
+17,-1279,21348,12,10,0
+13,-1238,21395,4,4,0
+18,-1282,21394,1,0,0
+18,-1268,21396,1,1,0
+5,-1252,21415,4,4,0
+16,-1310,21361,6,3,0
+0,-1307,21360,1,1,0
+0,-1319,21352,6,6,0
+1,-1245,21407,4,4,1
+17,-1288,21346,1,1,0
+17,-1285,21345,4,4,0
+0,-1315,21344,2,2,0
+0,-1317,21350,5,4,0
+3,-1285,21371,2,1,0
+17,-1279,21350,2,1,0
+0,-1315,21352,6,4,0
+2,-1251,21389,13,13,0
+12,-1271,21360,4,4,0
+16,-1307,21361,2,1,0
+7,-1260,21383,4,4,0
+1,-1236,21407,2,2,0
+5,-1259,21397,1,1,0
+5,-1250,21409,5,5,2
+1,-1236,21411,2,2,0
+15,-1314,21363,4,3,0
+1,-1250,21403,6,6,0
+1,-1230,21405,2,2,1
+0,-1306,21353,4,3,0
+5,-1257,21405,10,10,1
+5,-1253,21416,3,3,1
+0,-1312,21357,10,8,0
+16,-1301,21370,2,2,0
+13,-1233,21395,3,3,0
+18,-1279,21388,6,5,0
+17,-1273,21344,3,3,0
+15,-1322,21353,2,0,0
+6,-1271,21384,4,4,0
+14,-1237,21381,14,14,0
+12,-1285,21360,6,6,0
+18,-1281,21395,3,2,0
+15,-1326,21363,2,2,0
+5,-1255,21404,5,5,0
+14,-1231,21377,4,4,0
+16,-1300,21361,5,4,0
+1,-1234,21410,2,2,0
+17,-1283,21345,3,3,0
+0,-1311,21345,4,3,0
+17,-1281,21356,1,1,0
+5,-1260,21414,2,2,0
+8,-1268,21378,3,3,0
+15,-1316,21364,4,4,0
+1,-1247,21401,6,6,0
+16,-1297,21364,5,5,0
+0,-1315,21350,11,11,0
+15,-1317,21359,4,2,0
+15,-1316,21367,1,1,0
+16,-1301,21369,1,1,0
+0,-1308,21357,10,10,0
+0,-1308,21360,7,4,0
+16,-1294,21366,2,1,0
+8,-1269,21373,2,1,0
+18,-1277,21382,4,4,1
+16,-1294,21370,2,1,0
+17,-1284,21341,1,1,0
+5,-1262,21404,6,6,0
+0,-1304,21355,1,1,0
+15,-1321,21364,1,1,0
+5,-1264,21411,2,2,0
+16,-1304,21363,4,2,0
+1,-1246,21400,13,13,0
+5,-1247,21411,1,1,0
+5,-1250,21410,2,2,0
+16,-1295,21369,4,4,0
+1,-1239,21404,2,2,0
+17,-1276,21341,3,3,0
+17,-1274,21349,4,3,0
+17,-1275,21336,1,1,0
+9,-1244,21380,7,7,0
+15,-1317,21360,6,5,0
+5,-1253,21412,3,3,0
+17,-1277,21341,6,6,0
+17,-1278,21339,3,3,0
+7,-1260,21385,10,10,0
+1,-1234,21407,2,2,0
+6,-1267,21382,2,2,0
+16,-1301,21360,4,3,0
+6,-1270,21385,3,3,0
+6,-1269,21385,12,12,1
+2,-1255,21386,6,6,1
+5,-1253,21397,4,4,0
+6,-1268,21385,10,10,0
+17,-1274,21337,3,2,0
+18,-1279,21393,1,1,0
+16,-1300,21365,3,3,0
+9,-1243,21377,5,5,0
+18,-1285,21377,4,3,0
+7,-1260,21382,7,7,0
+13,-1242,21392,9,9,0
+13,-1230,21401,1,1,0
+4,-1247,21392,5,5,0
+17,-1286,21357,7,6,0
+17,-1287,21351,2,2,0
+5,-1256,21419,3,3,0
+18,-1278,21391,3,3,0
+18,-1282,21382,1,1,0
+5,-1264,21412,2,2,0
+0,-1306,21359,2,1,0
+16,-1296,21363,3,2,0
+18,-1274,21386,2,2,0
+17,-1281,21340,7,4,0
+16,-1299,21371,1,0,0
+1,-1245,21413,1,1,1
+1,-1244,21410,3,3,0
+1,-1235,21404,20,20,0
+16,-1305,21367,3,3,0
+9,-1249,21377,3,3,0
+15,-1315,21358,5,4,0
+15,-1327,21366,2,1,0
+12,-1284,21361,5,5,0
+15,-1319,21364,1,1,0
+18,-1285,21382,5,5,0
+18,-1282,21393,4,4,0
+13,-1239,21389,7,7,0
+3,-1272,21372,2,2,0
+12,-1282,21360,4,4,0
+15,-1318,21359,5,5,0
+0,-1321,21351,6,6,0
+3,-1282,21373,2,1,0
+5,-1255,21410,7,7,0
+6,-1263,21392,5,5,0
+6,-1271,21391,3,3,0
+8,-1269,21372,3,3,0
+5,-1267,21406,5,5,0
+18,-1276,21381,3,3,0
+1,-1236,21408,1,1,0
+17,-1285,21351,3,1,0
+14,-1238,21385,3,3,0
+8,-1264,21371,15,15,0
+16,-1303,21368,4,3,0
+1,-1238,21401,3,3,0
+15,-1319,21359,6,4,0
+18,-1274,21389,10,10,1
+8,-1264,21376,10,10,1
+17,-1284,21346,1,1,0
+5,-1249,21413,3,3,0
+0,-1304,21353,1,1,0
+1,-1248,21408,6,6,0
+7,-1264,21397,5,5,0
+5,-1267,21402,3,3,0
+6,-1269,21386,5,5,0
+1,-1249,21407,6,6,0
+8,-1254,21374,5,5,0
+1,-1242,21411,4,4,0
+16,-1296,21366,3,3,0
+16,-1302,21360,4,3,0
+17,-1277,21351,1,0,0
+8,-1264,21378,7,6,0
+16,-1298,21369,1,1,0
+12,-1280,21371,8,8,0
+10,-1277,21361,1,1,0
+0,-1315,21354,7,7,0
+14,-1238,21383,4,4,0
+16,-1301,21366,5,5,0
+1,-1248,21401,3,3,0
+13,-1230,21395,1,1,0
+5,-1251,21411,5,5,1
+5,-1266,21402,8,8,0
+1,-1250,21400,4,4,0
+13,-1232,21398,2,2,0
+5,-1254,21398,12,12,0
+5,-1266,21408,1,1,0
+0,-1310,21357,2,2,0
+1,-1230,21407,2,2,1
+5,-1258,21397,2,2,0
+5,-1255,21399,4,3,0
+3,-1283,21374,8,8,1
+16,-1299,21364,2,2,0
+14,-1234,21376,5,5,1
+10,-1276,21350,4,4,0
+16,-1303,21369,9,3,0
+14,-1240,21384,6,6,2
+0,-1323,21351,2,2,0
+17,-1284,21354,3,3,0
+18,-1278,21381,2,2,0
+15,-1314,21362,4,4,0
+17,-1288,21349,3,2,0
+16,-1303,21372,2,2,0
+16,-1297,21361,2,2,0
+1,-1238,21410,4,4,0
+16,-1312,21360,1,1,0
+8,-1268,21367,6,5,1
+0,-1305,21356,4,3,0
+12,-1282,21366,1,1,0
+0,-1310,21351,2,1,0
+3,-1280,21378,5,3,0
+5,-1267,21404,2,2,0
+12,-1285,21370,2,2,0
+1,-1233,21411,1,1,0
+10,-1286,21359,3,3,0
+5,-1256,21400,8,8,0
+16,-1309,21365,4,4,0
+16,-1310,21364,3,3,0
+7,-1267,21396,2,2,0
+4,-1244,21395,1,1,0
+0,-1308,21355,3,2,0
+15,-1326,21362,5,5,0
+3,-1285,21372,1,0,0
+5,-1250,21416,1,1,0
+18,-1276,21387,5,5,0
+5,-1264,21403,2,2,0
+16,-1302,21370,2,2,0
+15,-1318,21365,2,2,0
+5,-1253,21410,2,2,0
+1,-1239,21403,2,2,0
+17,-1278,21337,2,1,0
+4,-1250,21391,5,4,0
+17,-1282,21340,5,4,0
+16,-1312,21365,5,4,0
+15,-1329,21366,1,0,0
+15,-1317,21361,10,9,0
+8,-1262,21380,10,10,0
+14,-1236,21375,7,7,1
+8,-1269,21378,3,2,0
+15,-1313,21359,1,1,0
+7,-1257,21386,4,4,0
+5,-1261,21414,3,3,0
+12,-1285,21369,2,2,0
+7,-1258,21382,5,5,0
+16,-1308,21367,4,3,0
+5,-1254,21419,1,1,0
+5,-1265,21411,3,3,0
+10,-1276,21352,6,6,0
+7,-1256,21394,4,4,0
+3,-1277,21373,1,1,0
+3,-1278,21373,2,2,0
+8,-1267,21369,6,6,0
+5,-1253,21409,5,5,0
+6,-1265,21390,6,6,0
+16,-1294,21367,2,2,0
+17,-1276,21347,3,3,0
+0,-1315,21348,3,2,0
+8,-1265,21373,2,2,0
+5,-1264,21410,2,2,0
+16,-1301,21363,3,1,0
+10,-1281,21356,3,3,0
+16,-1299,21359,2,1,0
+18,-1271,21383,6,6,0
+17,-1281,21344,2,2,0
+1,-1243,21412,3,3,0
+16,-1303,21365,5,4,0
+15,-1327,21367,2,0,0
+15,-1326,21365,6,5,0
+16,-1297,21369,1,1,0
+0,-1306,21357,1,1,0
+4,-1246,21383,4,4,0
+7,-1265,21396,3,3,0
+3,-1275,21377,11,10,0
+14,-1241,21378,1,1,0
+5,-1264,21402,2,2,0
+18,-1282,21381,3,3,0
+6,-1268,21391,2,2,0
+0,-1310,21360,2,2,0
+7,-1256,21382,4,4,0
+5,-1266,21400,2,2,0
+14,-1238,21387,3,3,0
+18,-1274,21387,6,5,0
+17,-1287,21347,2,2,0
+15,-1316,21359,6,5,0
+17,-1276,21338,1,1,0
+16,-1304,21360,1,1,0
+18,-1272,21395,3,2,0
+3,-1281,21372,3,3,0
+13,-1226,21393,1,1,0
+0,-1318,21354,3,2,0
+17,-1288,21347,2,1,0
+9,-1246,21379,7,5,0
+15,-1320,21359,5,4,0
+3,-1270,21376,7,6,0
+16,-1298,21367,3,3,0
+18,-1271,21395,1,1,0
+1,-1246,21407,3,2,0
+5,-1249,21412,1,1,1
+13,-1233,21394,1,1,0
+12,-1273,21366,12,12,0
+15,-1321,21366,2,2,0
+0,-1318,21352,9,9,0
+16,-1303,21360,1,1,0
+8,-1254,21371,1,1,0
+16,-1299,21370,3,1,0
+3,-1270,21373,6,5,1
+0,-1317,21353,6,6,0
+7,-1263,21397,2,2,0
+2,-1255,21387,1,1,0
+1,-1243,21399,4,4,0
+16,-1305,21365,1,1,0
+16,-1293,21364,1,1,0
+8,-1258,21370,3,2,0
+8,-1264,21373,6,5,0
+6,-1271,21388,3,3,0
+5,-1264,21405,2,2,0
+13,-1243,21398,3,1,0
+10,-1276,21349,4,3,1
+0,-1316,21350,1,1,0
+10,-1283,21357,2,2,0
+6,-1268,21383,5,5,0
+13,-1237,21395,5,5,0
+0,-1306,21354,1,1,0
+0,-1320,21353,1,1,0
+5,-1258,21404,1,1,0
+3,-1279,21366,1,1,0
+7,-1261,21394,3,3,0
+12,-1282,21371,3,3,0
+15,-1324,21366,2,2,0
+5,-1266,21399,2,2,0
+16,-1300,21362,4,2,0
+13,-1231,21403,3,3,0
+3,-1280,21374,3,2,0
+0,-1311,21348,4,3,0
+5,-1249,21416,1,1,1
+17,-1281,21345,2,2,0
+4,-1244,21394,1,1,0
+15,-1327,21356,2,2,0
+15,-1322,21366,3,3,0
+15,-1315,21359,5,5,0
+10,-1273,21361,7,7,0
+16,-1309,21360,1,1,0
+5,-1250,21417,1,1,0
+8,-1261,21378,3,2,0
+13,-1239,21395,2,2,0
+10,-1279,21354,3,3,0
+5,-1263,21403,1,1,0
+17,-1281,21342,1,1,0
+13,-1234,21401,1,1,0
+15,-1322,21365,10,9,0
+15,-1323,21366,6,6,0
+12,-1285,21367,1,1,0
+5,-1252,21411,3,2,0
+8,-1262,21381,2,2,0
+1,-1249,21408,7,7,1
+6,-1267,21386,4,4,0
+5,-1263,21404,1,1,0
+9,-1250,21379,2,2,0
+14,-1238,21382,9,9,0
+13,-1232,21401,10,10,0
+13,-1239,21396,3,1,0
+1,-1239,21409,2,2,0
+15,-1321,21360,4,1,0
+17,-1277,21344,2,1,0
+4,-1243,21386,2,2,0
+3,-1282,21374,4,3,0
+12,-1281,21370,3,2,0
+16,-1295,21370,1,1,0
+6,-1267,21389,4,4,0
+17,-1286,21353,3,3,0
+6,-1271,21379,2,2,0
+16,-1306,21365,3,3,0
+17,-1283,21343,5,3,0
+18,-1280,21385,2,1,0
+0,-1308,21349,1,1,0
+16,-1308,21372,4,2,0
+16,-1309,21370,4,2,0
+17,-1279,21337,3,3,0
+17,-1281,21349,5,5,0
+17,-1272,21337,3,2,0
+15,-1327,21358,1,0,0
+16,-1304,21366,1,1,0
+16,-1311,21364,2,2,0
+14,-1241,21376,2,2,0
+16,-1295,21364,3,3,0
+6,-1270,21384,5,4,0
+5,-1264,21401,3,3,0
+17,-1283,21340,4,3,0
+1,-1239,21410,2,2,0
+7,-1262,21393,6,6,0
+18,-1281,21383,1,1,0
+5,-1262,21399,1,1,0
+14,-1237,21384,1,1,0
+14,-1237,21386,3,3,0
+14,-1241,21375,1,1,0
+1,-1234,21408,2,2,0
+17,-1280,21340,1,1,0
+5,-1262,21403,5,5,0
+3,-1271,21376,5,4,0
+15,-1320,21353,2,1,0
+13,-1228,21399,4,4,0
+16,-1303,21371,5,2,0
+16,-1297,21371,6,2,0
+6,-1263,21379,4,4,0
+0,-1318,21351,5,3,0
+1,-1239,21405,1,1,0
+18,-1275,21393,4,4,0
+6,-1272,21381,1,1,0
+15,-1327,21365,1,1,0
+8,-1264,21369,1,1,0
+17,-1282,21342,4,2,0
+1,-1238,21404,1,1,0
+17,-1278,21341,1,0,0
+4,-1247,21393,6,5,0
+13,-1243,21391,3,3,0
+9,-1241,21382,5,3,0
+10,-1283,21359,2,2,0
+15,-1329,21355,3,2,0
+3,-1274,21378,8,6,0
+2,-1256,21395,4,4,0
+14,-1231,21379,2,2,0
+4,-1250,21384,1,1,0
+1,-1250,21405,1,1,0
+10,-1279,21357,3,3,0
+13,-1240,21398,3,1,0
+16,-1298,21370,2,2,0
+5,-1253,21415,2,2,0
+1,-1239,21401,8,8,0
+10,-1273,21349,1,1,0
+8,-1268,21373,4,4,0
+1,-1235,21406,3,3,0
+5,-1265,21404,5,5,0
+0,-1310,21359,5,5,0
+17,-1278,21346,5,5,0
+4,-1249,21394,1,1,0
+10,-1272,21361,2,2,0
+18,-1278,21393,1,1,0
+15,-1325,21362,6,4,0
+1,-1234,21406,2,2,0
+18,-1275,21390,1,1,0
+4,-1248,21382,4,4,0
+13,-1231,21402,2,2,0
+15,-1326,21361,4,4,0
+16,-1295,21365,4,3,0
+12,-1279,21367,2,2,0
+15,-1322,21355,1,1,0
+13,-1228,21400,1,1,0
+0,-1305,21360,5,5,0
+5,-1266,21398,1,1,0
+7,-1265,21393,2,2,0
+3,-1275,21376,2,2,0
+13,-1238,21393,3,3,0
+6,-1267,21388,2,2,0
+1,-1237,21407,3,3,0
+16,-1304,21364,3,1,0
+13,-1231,21395,3,3,0
+16,-1310,21365,4,4,0
+16,-1308,21370,2,2,0
+5,-1266,21409,5,5,0
+13,-1229,21404,1,1,0
+6,-1266,21384,2,2,0
+17,-1282,21346,2,2,0
+0,-1309,21351,2,1,0
+5,-1254,21408,1,1,0
+10,-1285,21358,1,1,0
+14,-1237,21382,2,2,0
+6,-1269,21392,1,1,0
+13,-1244,21393,2,1,0
+0,-1310,21352,1,1,0
+8,-1259,21370,4,1,0
+14,-1235,21375,4,4,0
+15,-1314,21358,1,1,0
+14,-1234,21378,5,5,0
+16,-1311,21370,1,1,0
+10,-1274,21350,4,3,0
+1,-1234,21403,2,2,0
+4,-1244,21391,4,4,0
+17,-1276,21335,2,0,0
+15,-1318,21367,1,1,0
+7,-1260,21390,1,1,0
+3,-1269,21376,1,0,0
+17,-1274,21336,2,2,0
+9,-1242,21382,2,2,0
+16,-1299,21363,2,2,0
+18,-1280,21392,2,2,0
+9,-1241,21384,2,2,0
+15,-1316,21357,2,1,0
+14,-1236,21378,3,3,0
+16,-1305,21362,4,3,0
+14,-1240,21383,11,11,1
+13,-1243,21396,1,0,0
+3,-1275,21366,2,2,0
+15,-1324,21354,1,0,0
+16,-1310,21360,3,1,0
+0,-1314,21358,3,3,0
+17,-1286,21344,1,1,0
+1,-1239,21408,2,2,0
+0,-1319,21349,1,1,0
+6,-1269,21393,4,4,0
+16,-1307,21373,1,0,0
+3,-1282,21376,3,1,0
+0,-1309,21352,1,1,0
+0,-1316,21348,2,2,0
+15,-1327,21357,2,1,0
+9,-1242,21383,6,5,0
+13,-1237,21389,5,5,0
+15,-1320,21366,1,1,0
+5,-1266,21410,1,1,0
+18,-1281,21379,2,2,1
+13,-1225,21394,1,1,0
+3,-1271,21372,4,3,0
+16,-1298,21362,1,1,0
+15,-1318,21357,3,1,0
+16,-1306,21362,2,1,0
+15,-1325,21355,2,1,0
+17,-1287,21356,2,2,0
+7,-1260,21381,3,3,0
+10,-1282,21360,2,2,0
+16,-1309,21364,4,3,0
+18,-1280,21395,2,1,1
+13,-1241,21393,2,2,1
+5,-1254,21418,2,2,0
+18,-1286,21380,2,1,0
+9,-1243,21387,2,2,0
+18,-1282,21376,1,0,0
+6,-1271,21380,2,2,0
+10,-1270,21352,3,3,1
+11,-1245,21369,5,5,1
+8,-1261,21380,3,2,0
+8,-1263,21371,3,1,0
+6,-1273,21391,3,3,0
+17,-1287,21355,2,2,0
+5,-1251,21419,1,1,0
+0,-1315,21346,2,2,0
+5,-1257,21415,1,1,0
+14,-1239,21383,6,6,1
+16,-1306,21361,2,1,0
+8,-1255,21378,1,1,0
+6,-1270,21392,3,3,0
+16,-1294,21364,1,1,0
+5,-1248,21414,1,1,0
+12,-1273,21365,2,2,0
+9,-1247,21376,1,1,0
+5,-1259,21400,2,2,0
+0,-1309,21348,2,2,0
+5,-1257,21419,1,1,0
+13,-1244,21397,1,0,0
+7,-1256,21396,3,3,0
+17,-1282,21339,1,0,0
+13,-1228,21405,1,1,0
+6,-1264,21384,1,1,0
+5,-1248,21410,1,1,0
+15,-1328,21362,1,1,0
+9,-1244,21390,2,2,0
+0,-1314,21348,3,3,0
+0,-1313,21349,2,2,0
+6,-1262,21384,1,1,0
+5,-1251,21413,1,1,0
+12,-1284,21363,4,3,0
+13,-1229,21405,1,1,0
+14,-1241,21379,1,1,0
+17,-1286,21348,2,1,0
+5,-1263,21399,1,1,0
+1,-1237,21403,1,1,0
+16,-1299,21365,1,1,0
+16,-1299,21361,2,1,0
+0,-1315,21356,2,2,0
+4,-1250,21386,2,1,0
+15,-1326,21354,1,1,0
+1,-1247,21409,2,2,0
+2,-1249,21391,1,1,0
+16,-1302,21364,3,2,0
+5,-1265,21401,1,1,0
+1,-1233,21409,1,1,0
+14,-1237,21387,2,2,0
+8,-1261,21377,4,3,0
+16,-1303,21364,1,1,0
+17,-1286,21351,2,2,0
+17,-1287,21350,3,3,0
+5,-1260,21400,2,2,0
+5,-1258,21401,2,2,0
+17,-1284,21343,1,1,0
+18,-1286,21381,1,1,0
+18,-1282,21378,1,1,0
+1,-1229,21407,3,3,2
+9,-1250,21378,2,2,0
+1,-1234,21409,2,2,0
+3,-1280,21368,1,1,0
+0,-1304,21358,1,1,0
+5,-1251,21408,2,2,0
+0,-1307,21354,1,1,0
+16,-1297,21363,2,1,0
+12,-1282,21361,2,2,1
+5,-1248,21412,2,2,0
+16,-1298,21363,1,1,0
+5,-1246,21414,3,3,0
+15,-1326,21364,2,1,0
+14,-1236,21382,3,3,1
+18,-1273,21391,1,1,0
+6,-1271,21387,1,1,0
+5,-1256,21418,2,2,0
+7,-1261,21397,1,1,1
+5,-1247,21415,5,5,0
+9,-1242,21384,3,3,0
+4,-1245,21383,1,0,0
+8,-1264,21370,3,3,0
+5,-1254,21406,3,3,0
+5,-1256,21398,3,3,0
+5,-1253,21407,2,2,0
+16,-1315,21367,1,1,0
+13,-1233,21402,1,1,0
+3,-1279,21373,5,5,0
+6,-1262,21386,1,1,0
+16,-1312,21366,1,0,0
+5,-1246,21413,1,1,0
+0,-1322,21351,1,1,0
+13,-1227,21399,2,2,0
+5,-1252,21408,1,1,0
+6,-1272,21386,2,2,0
+9,-1245,21384,2,2,0
+0,-1309,21349,1,1,0
+15,-1321,21356,1,1,0
+17,-1281,21346,1,1,0
+0,-1317,21346,1,1,0
+7,-1257,21381,1,1,0
+5,-1248,21413,4,4,0
+17,-1286,21358,1,0,0
+5,-1263,21409,1,1,0
+16,-1304,21365,1,1,0
+12,-1285,21366,1,1,0
+5,-1268,21405,2,2,0
+18,-1268,21397,1,1,0
+16,-1305,21371,2,1,0
+16,-1294,21368,2,2,0
+18,-1277,21392,2,2,0
+5,-1262,21406,2,2,0
+1,-1237,21408,1,1,0
+15,-1324,21355,2,1,0
+1,-1232,21407,1,1,0
+14,-1237,21385,4,4,1
+1,-1233,21406,2,2,0
+17,-1279,21342,2,2,0
+8,-1261,21371,1,1,0
+12,-1274,21365,3,3,0
+16,-1298,21368,2,2,0
+5,-1265,21403,1,1,0
+8,-1257,21379,1,1,0
+17,-1276,21345,1,1,0
+17,-1282,21356,4,2,1
+3,-1282,21372,1,1,0
+1,-1232,21406,3,3,0
+13,-1241,21394,1,1,0
+7,-1263,21396,1,1,0
+2,-1255,21397,1,1,0
+16,-1300,21364,2,1,0
+16,-1302,21372,1,0,0
+5,-1260,21410,1,1,0
+5,-1263,21406,1,1,0
+1,-1245,21412,2,2,0
+18,-1277,21388,2,2,0
+1,-1242,21409,1,1,0
+12,-1277,21368,1,1,0
+13,-1226,21399,2,2,0
+17,-1278,21344,1,1,0
+17,-1286,21345,2,2,0
+10,-1269,21351,1,1,0
+17,-1279,21338,2,2,0
+17,-1287,21344,2,2,0
+6,-1270,21376,3,3,0
+16,-1310,21370,1,1,0
+5,-1263,21411,1,1,0
+17,-1287,21342,2,2,0
+0,-1318,21348,1,0,0
+0,-1305,21352,1,1,0
+10,-1274,21361,2,2,0
+4,-1244,21393,1,1,0
+13,-1231,21392,1,1,0
+0,-1307,21352,1,1,0
+13,-1239,21398,1,1,0
+5,-1261,21411,1,1,0
+16,-1314,21362,1,1,0
+16,-1292,21364,1,1,0
+16,-1301,21371,1,0,0
+5,-1262,21409,2,2,0
+0,-1310,21358,1,1,0
+7,-1265,21397,1,1,0
+12,-1281,21371,2,1,0
+1,-1251,21399,3,3,0
+17,-1278,21351,1,0,0
+5,-1267,21405,1,1,0
+5,-1253,21418,2,2,0
+5,-1265,21398,2,2,0
+1,-1235,21407,1,1,0
+5,-1266,21403,2,2,0
+1,-1243,21411,1,1,0
+16,-1296,21364,1,1,0
+5,-1261,21403,4,4,0
+16,-1294,21371,2,0,0
+15,-1323,21362,2,1,0
+13,-1230,21403,1,1,0
+2,-1248,21397,1,1,0
+0,-1314,21345,1,0,0
+13,-1243,21394,1,1,0
+14,-1238,21388,1,1,0
+5,-1253,21408,1,1,0
+17,-1285,21342,2,1,0
+13,-1237,21390,2,2,0
+5,-1255,21419,1,1,0
+15,-1325,21353,1,1,0
+17,-1273,21336,2,2,0
+16,-1308,21360,3,2,0
+16,-1296,21365,1,1,0
+15,-1320,21365,2,2,0
+13,-1239,21394,1,0,0
+13,-1240,21399,1,1,0
+17,-1273,21333,1,1,0
+10,-1275,21361,5,3,0
+15,-1321,21352,1,0,0
+4,-1247,21395,1,1,0
+7,-1267,21397,1,1,0
+18,-1281,21392,1,1,0
+16,-1313,21365,1,1,0
+1,-1240,21399,1,1,0
+0,-1313,21360,1,1,0
+8,-1255,21377,2,2,0
+1,-1233,21408,2,2,0
+0,-1322,21350,1,0,0
+7,-1268,21397,1,1,0
+0,-1322,21352,1,1,0
+16,-1311,21368,1,0,0
+9,-1240,21383,1,1,1
+16,-1305,21364,1,1,0
+15,-1327,21354,1,1,0
+16,-1308,21365,1,0,0
+14,-1238,21384,2,2,0
+6,-1271,21390,2,2,0
+17,-1283,21355,1,1,0
+10,-1274,21349,1,1,0
+18,-1277,21389,1,1,0
+18,-1284,21381,1,1,0
+13,-1230,21392,1,1,0
+7,-1253,21389,1,1,0
+0,-1316,21355,1,1,0
+15,-1313,21360,1,1,0
+16,-1313,21362,1,1,0
+5,-1250,21407,1,1,0
+0,-1313,21351,2,1,0
+5,-1267,21400,1,1,0
+5,-1249,21411,2,1,0
+15,-1317,21355,2,0,0
+13,-1228,21398,1,1,0
+10,-1281,21361,1,1,0
+6,-1274,21380,2,2,0
+17,-1280,21344,1,1,0
+6,-1265,21389,1,1,0
+5,-1248,21409,2,2,0
+17,-1285,21343,2,2,0
+5,-1262,21414,1,1,0
+8,-1255,21379,1,1,1
+5,-1251,21409,1,1,1
+17,-1286,21342,2,2,0
+5,-1249,21415,1,1,0
+5,-1263,21400,1,1,0
+5,-1250,21405,1,1,0
+1,-1245,21396,1,1,0
+17,-1276,21340,1,1,0
+17,-1273,21334,1,1,0
+3,-1274,21379,1,1,1
+16,-1301,21365,1,1,0
+5,-1252,21409,1,1,0
+18,-1277,21393,1,0,0
+5,-1251,21399,1,1,1
+17,-1277,21339,1,1,0
+16,-1296,21361,1,1,0
+18,-1284,21379,1,1,0
+8,-1261,21379,1,1,0
+17,-1275,21342,3,3,0
+18,-1270,21395,1,0,0
+7,-1261,21390,1,1,0
+18,-1280,21386,1,1,0
+5,-1248,21415,1,1,0
+12,-1283,21371,1,1,0
+6,-1272,21385,1,1,0
+16,-1293,21369,1,1,0
+17,-1275,21338,1,1,0
+15,-1328,21355,1,0,0
+0,-1320,21352,1,0,0
+0,-1316,21344,1,0,0
+1,-1238,21402,1,1,0
+5,-1262,21400,1,0,0
+5,-1263,21410,1,0,0
+5,-1253,21417,1,0,0
+10,-1276,21357,1,1,0
+15,-1324,21356,1,1,0
+5,-1254,21409,1,1,0
+16,-1303,21370,1,0,0
+5,-1255,21417,1,1,0
+9,-1248,21383,1,1,0
+1,-1239,21400,1,1,0
+10,-1286,21358,1,1,0
+14,-1240,21389,1,1,0
+0,-1303,21351,1,0,0
+#END
