@@ -15,28 +15,31 @@ const DM=[{id:'wp',label:'Waiting picking'},{id:'pk',label:'Picking'},{id:'wd',l
 const TDEF={miss:5,pool:70,p2f:25,opd:60,acc:99.9,canc:3};
 let T=Object.assign({},TDEF); try{ Object.assign(T, JSON.parse(localStorage.getItem('astro_targets')||'{}')); }catch(e){}
 const D={dh:[],hh:[],psz:[],kec:[],dur:[],pk:[],geo:[],pf:[],dates:[],hubs:[],rowsByDay:{},updated:null};
-const F={hubs:new Set(),start:null,end:null};
+const F={hubs:new Set(),start:null,end:null,k:'all'};
 let tab=(location.hash||'#summary').slice(1);
 const $=id=>document.getElementById(id);
 
 // ---------- loading ----------
 function parseDay(txt){
-  const L=txt.split('\n'); let sec=null, date=null, hubs=[], pickers=[];
+  const L=txt.split('\n'); let sec=null, cols=[], date=null, hubs=[], pickers=[];
   for(const line of L){
     if(!line) continue;
-    if(line[0]==='#'){ const sp=line.indexOf(' '); sec=(sp<0?line:line.slice(0,sp)).slice(1);
+    if(line[0]==='#'){ const sp=line.indexOf(' '); sec=(sp<0?line:line.slice(0,sp)).slice(1); cols=sp<0?[]:line.slice(sp+1).split(',');
       if(sec==='DATE') date=line.slice(6).trim(); if(sec==='ROWS') D.rowsByDay[date]=+line.slice(6); continue; }
+    if(sec==='HUBS'){ hubs.push(line); continue; }
     const a=line.split(',');
+    if(sec==='PICKERS'){ pickers.push({hub:hubs[+a[0]],name:a.slice(1).join(',').trim()}); continue; }
+    if(!['DH','HH','POOLSZ','KEC','DUR','PK','GEO'].includes(sec)) continue;
+    const o={date}; cols.forEach((c,i)=>{ o[c]=(c==='key'||c==='m'||c==='bins')?a[i]:+a[i]; });
+    if('h' in o) o.hub=hubs[o.h];
     switch(sec){
-      case 'HUBS': hubs.push(line); break;
-      case 'DH': { const n=a.map(Number); D.dh.push({date,hub:hubs[n[0]],all:n[1],paid:n[2],canc:n[3],comp:n[4],pool:n[5],npools:n[6],p2f:n[7],np2f:n[8],p2fP:n[9],np2fP:n[10],p2fN:n[11],np2fN:n[12],miss:n[13],ext:n[14],sku:n[15],qty:n[16],gmv:n[17],pick:n[18],npick:n[19],wpick:n[20],nwpick:n[21],dist:n[22],ndist:n[23]}); break; }
-      case 'HH': D.hh.push({date,hub:hubs[+a[0]],hour:+a[1],paid:+a[2],comp:+a[3],pool:+a[4]}); break;
-      case 'POOLSZ': D.psz.push({date,hub:hubs[+a[0]],s1:+a[1],s2:+a[2],s3:+a[3],s4:+a[4]}); break;
-      case 'KEC': D.kec.push({date,hub:hubs[+a[0]],key:a[1],comp:+a[2],pool:+a[3],miss:+a[4],p2f:+a[5],np2f:+a[6]}); break;
-      case 'DUR': D.dur.push({date,hub:hubs[+a[0]],k:+a[1],m:a[2],n:+a[3],s:+a[4],b:a[5].split(' ').map(Number)}); break;
-      case 'PICKERS': pickers.push({hub:hubs[+a[0]],name:a.slice(1).join(',').trim()}); break;
-      case 'PK': { const p=pickers[+a[0]]; let h=+a[6], c=0; while(h){ c+=h&1; h>>>=1; } D.pk.push({date,hub:p.hub,picker:p.name,n:+a[1],sku:+a[2],qty:+a[3],pick:+a[4],npick:+a[5],hrs:c,miss:+a[7]}); break; }
-      case 'GEO': D.geo.push({date,hub:hubs[+a[0]],lat:+a[1],lon:+a[2],n:+a[3],pool:+a[4],miss:+a[5]}); break;
+      case 'DH': D.dh.push(o); break;
+      case 'HH': D.hh.push(o); break;
+      case 'POOLSZ': o.s4=o.s4p; D.psz.push(o); break;
+      case 'KEC': D.kec.push(o); break;
+      case 'DUR': o.b=String(o.bins).split(' ').map(Number); D.dur.push(o); break;
+      case 'PK': { const p=pickers[o.p]; o.hub=p.hub; o.picker=p.name; let h=o.hrs, c=0; while(h){ c+=h&1; h>>>=1; } o.hrs=c; D.pk.push(o); break; }
+      case 'GEO': D.geo.push(o); break;
     }
   }
   return date;
@@ -47,7 +50,7 @@ function parsePartial(txt){
   D.pf.forEach(r=>{ map[r.date+'|'+r.order+'|'+r.pid]=r; });
   txt.split('\n').forEach(line=>{ const a=line.split('\t'); if(a.length<13) return;
     const q=+a[10]||0, f=+a[11]||0, gv=+a[12]||0; const note=(a[13]||'').trim();
-    map[a[0]+'|'+a[1]+'|'+a[5]]={date:a[0],order:a[1],type:a[2],kitchen:+a[3]||0,hub:byCode[a[4]]||a[4],pid:a[5],product:a[6],cat:a[7],pickerId:a[8],picker:(a[9]||'').trim(),qty:q,ful:f,short:Math.max(q-f,0),gv,vshort:q?Math.round(gv*Math.max(q-f,0)/q):0,note:(note&&note!=='0')?note:''}; });
+    map[a[0]+'|'+a[1]+'|'+a[5]]={date:a[0],order:a[1],type:a[2],kitchen:+a[3]||0,k:+a[3]||0,hub:byCode[a[4]]||a[4],pid:a[5],product:a[6],cat:a[7],pickerId:a[8],picker:(a[9]||'').trim(),qty:q,ful:f,short:Math.max(q-f,0),gv,vshort:q?Math.round(gv*Math.max(q-f,0)/q):0,note:(note&&note!=='0')?note:''}; });
   D.pf=Object.values(map);
 }
 async function load(){
@@ -66,7 +69,9 @@ async function load(){
 // ---------- filters ----------
 const okH=h=>!F.hubs.size||F.hubs.has(h);
 const inR=(d,s=F.start,e=F.end)=>d>=s&&d<=e;
-const sel=(arr,s,e)=>arr.filter(r=>okH(r.hub)&&inR(r.date,s,e));
+const okK=r=>F.k==='all'||r.k===(F.k==='k1'?1:0);
+const sel=(arr,s,e)=>arr.filter(r=>okH(r.hub)&&okK(r)&&inR(r.date,s,e));
+const selAll=(arr,s,e)=>arr.filter(r=>okH(r.hub)&&inR(r.date,s,e));
 function prevRange(){ const L=dayDiff(F.start,F.end)+1; return [addDays(F.start,-L), addDays(F.start,-1), L]; }
 function initFilters(){
   const last=D.dates[D.dates.length-1], first=D.dates[0];
@@ -75,6 +80,7 @@ function initFilters(){
   F.start=saved.start&&saved.start>=first&&saved.start<=last?saved.start:addDays(last,-6)<first?first:addDays(last,-6);
   F.end=saved.end&&saved.end>=first&&saved.end<=last?saved.end:last;
   (saved.hubs||[]).filter(h=>D.hubs.includes(h)).forEach(h=>F.hubs.add(h));
+  if(['all','k1','k0'].includes(saved.k)) F.k=saved.k; $('f-k').value=F.k; $('f-k').onchange=e=>{ F.k=e.target.value; changed(); };
   $('f-start').value=F.start; $('f-end').value=F.end;
   $('f-start').onchange=e=>{ if(!e.target.value) return; F.start=e.target.value; if(F.start>F.end) F.end=F.start; changed(); };
   $('f-end').onchange=e=>{ if(!e.target.value) return; F.end=e.target.value; if(F.end<F.start) F.start=F.end; changed(); };
@@ -103,7 +109,7 @@ function drawHubList(){
       if(cb.checked) cur.add(h); else cur.delete(h); F.hubs=cur.size===D.hubs.length?new Set():(cur.size?cur:new Set(['__none__'])); changed(); };
     lab.append(cb,document.createTextNode(h)); el.appendChild(lab); });
 }
-function changed(){ $('f-start').value=F.start; $('f-end').value=F.end; try{ sessionStorage.setItem('astro_f',JSON.stringify({start:F.start,end:F.end,hubs:[...F.hubs]})); }catch(e){} render(); }
+function changed(){ $('f-start').value=F.start; $('f-end').value=F.end; try{ sessionStorage.setItem('astro_f',JSON.stringify({start:F.start,end:F.end,hubs:[...F.hubs],k:F.k})); }catch(e){} render(); }
 
 // ---------- metrics ----------
 function hubAgg(s,e){
@@ -126,9 +132,9 @@ function total(rows){
   const m=metrics(t); m.actPerDay=t.pkd/(t.dates.size||1); return m;
 }
 function daily(arrDates){
-  const by={}; D.dh.filter(r=>okH(r.hub)).forEach(r=>{ const e=by[r.date]=by[r.date]||{date:r.date,comp:0,pool:0,npools:0,miss:0,p2f:0,np2f:0,gmv:0,qty:0,paid:0,canc:0,pfo:new Set(),pfs:0,pfv:0};
+  const by={}; D.dh.filter(r=>okH(r.hub)&&okK(r)).forEach(r=>{ const e=by[r.date]=by[r.date]||{date:r.date,comp:0,pool:0,npools:0,miss:0,p2f:0,np2f:0,gmv:0,qty:0,paid:0,canc:0,pfo:new Set(),pfs:0,pfv:0};
     ['comp','pool','npools','miss','p2f','np2f','gmv','qty','paid','canc'].forEach(k=>e[k]+=r[k]); });
-  D.pf.filter(r=>okH(r.hub)&&by[r.date]).forEach(r=>{ const e=by[r.date]; e.pfo.add(r.order); e.pfs+=r.short; e.pfv+=r.vshort; });
+  D.pf.filter(r=>okH(r.hub)&&okK(r)&&by[r.date]).forEach(r=>{ const e=by[r.date]; e.pfo.add(r.order); e.pfs+=r.short; e.pfv+=r.vshort; });
   return Object.values(by).sort((a,b)=>a.date<b.date?-1:1).map(e=>Object.assign(e,{poolPct:pct(e.pool,e.comp),missPct:pct(e.miss,e.comp),p2fAvg:div(e.p2f,e.np2f),aov:div(e.gmv,e.comp),pf:e.pfo.size,acc:e.comp?100*(1-e.pfo.size/e.comp):null}));
 }
 const passes=m=>({miss:m.missPct!=null&&m.missPct<=T.miss,pool:m.poolPct!=null&&m.poolPct>=T.pool,p2f:m.p2fAvg!=null&&m.p2fAvg<=T.p2f,opd:m.opd!=null&&m.opd>=T.opd,acc:m.acc!=null&&m.acc>=T.acc,canc:m.cancPct!=null&&m.cancPct<=T.canc});
@@ -286,17 +292,17 @@ function renderPicker(onlyTable){
   table(el,[{k:'picker',label:'Picker',l:1},{k:'hub',label:'Hub',l:1},...ds.map(d=>({k:d,label:dl(d),f:v=>v?fi(v):'·',heat:true,heatLo:0})),{k:'tot',label:'Total',f:fi},{k:'days',label:'Hari aktif',f:fi},{k:'opd',label:'Order/hari',f:f1},{k:'pickAvg',label:'Pick/order',f:f2},{k:'oph',label:'Order/jam',f:f1},{k:'missPct',label:'Missed %',f:f1}],pr,{limit:1500});
 }
 function durAgg(rows){ const a={}; DM.forEach(m=>a[m.id]={i:{n:0,s:0,b:new Array(23).fill(0)},e:{n:0,s:0,b:new Array(23).fill(0)}});
-  rows.forEach(r=>{ const x=a[r.m]; if(!x) return; const tg=[x.i]; if(r.k===0) tg.push(x.e); tg.forEach(t=>{ t.n+=r.n; t.s+=r.s; r.b.forEach((v,j)=>t.b[j]+=v); }); }); return a; }
+  rows.forEach(r=>{ const x=a[r.m]; if(!x) return; const tg=[r.k===1?x.i:x.e]; tg.forEach(t=>{ t.n+=r.n; t.s+=r.s; r.b.forEach((v,j)=>t.b[j]+=v); }); }); return a; }
 function q(b,p){ const n=b.reduce((a,x)=>a+x,0); if(!n) return null; const tg=p*n; let c=0; for(let i=0;i<b.length;i++){ if(c+b[i]>=tg){ const lo=EDG[i], hi=i+1<EDG.length?EDG[i+1]:EDG[i]; return lo+(hi-lo)*(b[i]?(tg-c)/b[i]:0); } c+=b[i]; } return EDG[EDG.length-1]; }
 function renderDur(){
-  const a=durAgg(sel(D.dur,F.start,F.end));
+  const a=durAgg(selAll(D.dur,F.start,F.end));
   const kr=DM.map(m=>{ const x=a[m.id]; const ia=div(x.i.s,x.i.n), ea=div(x.e.s,x.e.n); return {metric:m.label,ia,im:q(x.i.b,.5),i9:q(x.i.b,.9),ea,em:q(x.e.b,.5),e9:q(x.e.b,.9),diff:ia!=null&&ea!=null?ia-ea:null}; });
   table($('dur-kpi'),[{k:'metric',label:'Tahap',l:1},{k:'ia',label:'Include · rata-rata',f:f2},{k:'im',label:'Include · median',f:f2},{k:'i9',label:'Include · TP90',f:f2},{k:'ea',label:'Exclude · rata-rata',f:f2},{k:'em',label:'Exclude · median',f:f2},{k:'e9',label:'Exclude · TP90',f:f2},
     {k:'diff',label:'Selisih rata-rata',html:r=>r.diff==null?'—':`<span class="${r.diff>0?'down':'up'}">${r.diff>0?'+':''}${f2(r.diff)}</span>`}],kr);
-  const mid=$('dur-m').value||'wp'; const by={}; D.dur.filter(r=>okH(r.hub)&&r.m===mid).forEach(r=>{ const e=by[r.date]=by[r.date]||{date:r.date,in:0,is:0,en:0,es:0}; e.in+=r.n; e.is+=r.s; if(r.k===0){ e.en+=r.n; e.es+=r.s; } });
+  const mid=$('dur-m').value||'wp'; const by={}; D.dur.filter(r=>okH(r.hub)&&r.m===mid).forEach(r=>{ const e=by[r.date]=by[r.date]||{date:r.date,in:0,is:0,en:0,es:0}; if(r.k===1){ e.in+=r.n; e.is+=r.s; } else { e.en+=r.n; e.es+=r.s; } });
   lines($('dur-daily'),Object.values(by).sort((x,y)=>x.date<y.date?-1:1).map(e=>({date:e.date,incl:div(e.is,e.in),excl:div(e.es,e.en)})),[{k:'incl',label:'Include kitchen',c:C[0]},{k:'excl',label:'Exclude kitchen',c:C[1]}],v=>NF1.format(v));
-  const hb={}; sel(D.dur,F.start,F.end).forEach(r=>{ (hb[r.hub]=hb[r.hub]||[]).push(r); });
-  const hr=Object.entries(hb).map(([h,rs])=>{ const x=durAgg(rs); const o={hub:h,orders:x.wp.i.n}; DM.forEach(m=>{ o[m.id+'_i']=div(x[m.id].i.s,x[m.id].i.n); o[m.id+'_e']=div(x[m.id].e.s,x[m.id].e.n); }); return o; });
+  const hb={}; selAll(D.dur,F.start,F.end).forEach(r=>{ (hb[r.hub]=hb[r.hub]||[]).push(r); });
+  const hr=Object.entries(hb).map(([h,rs])=>{ const x=durAgg(rs); const o={hub:h,orders:x.wp.i.n+x.wp.e.n}; DM.forEach(m=>{ o[m.id+'_i']=div(x[m.id].i.s,x[m.id].i.n); o[m.id+'_e']=div(x[m.id].e.s,x[m.id].e.n); }); return o; });
   table($('dur-hub'),[{k:'hub',label:'Hub',l:1},{k:'orders',label:'Order',f:fi},...DM.flatMap(m=>[{k:m.id+'_i',label:m.label+' In',f:f2,heat:'bad'},{k:m.id+'_e',label:m.label+' Ex',f:f2,heat:'bad'}])],hr,{sort:{k:'orders',dir:-1}});
 }
 function renderAov(){

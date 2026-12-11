@@ -39,6 +39,7 @@
   <div class="quick" id="quick">
     <button type="button" data-q="1">Kemarin</button><button type="button" data-q="7">7 hari</button><button type="button" data-q="all">Semua</button>
   </div>
+  <label>Order <select id="f-k" aria-label="Filter order kitchen"><option value="all">Semua order</option><option value="k1">Include kitchen</option><option value="k0">Exclude kitchen</option></select></label>
   <button type="button" id="btn-target" class="ghost">⚙ Target</button>
   <div class="auto" id="auto">
     <label class="tog" title="Muat ulang otomatis saat ada data baru"><input type="checkbox" id="auto-on"><span class="sl"></span>Auto refresh</label>
@@ -116,7 +117,7 @@
 </section>
 
 <section id="t-dur" class="tab">
-  <div class="card"><h2>Ringkasan durasi per tahap (menit)</h2><p class="muted">Include = semua order selesai; exclude = tanpa Astro Kitchen. Median dan TP90 diperkirakan dari sebaran menit.</p><div class="tbl" id="dur-kpi"></div></div>
+  <div class="card"><h2>Ringkasan durasi per tahap (menit)</h2><p class="muted">Include kitchen = order Astro Kitchen (Is Astro Kitchen = true); exclude kitchen = order non-kitchen (false). Tab ini selalu membandingkan keduanya, jadi filter Order di atas tidak berlaku di sini. Median dan TP90 diperkirakan dari sebaran menit.</p><div class="tbl" id="dur-kpi"></div></div>
   <div class="card"><h2>Tren per hari</h2><div class="ctl">Tahap <select id="dur-m"></select></div><div class="chart" id="dur-daily"></div></div>
   <div class="card"><h2>Durasi per hub (rata-rata, menit)</h2><div class="tbl" id="dur-hub"></div></div>
 </section>
@@ -146,7 +147,7 @@
 </section>
 </main>
 
-<footer class="foot"><span id="foot"></span> · Definisi: order selesai = status Completed; pooled = Pool Status POOL; bayar → selesai = payment_to_fulfill; partial = produk dengan Fulfill Quantity &lt; Quantity (halaman Partially Fulfilled); akurasi order = 1 − order partial ÷ order selesai; akurasi qty = qty terpenuhi ÷ (qty terpenuhi + qty kurang); AOV = GMV ÷ order selesai.</footer>
+<footer class="foot"><span id="foot"></span> · Definisi: order selesai = status Completed; pooled = Pool Status POOL; bayar → selesai = payment_to_fulfill; partial = produk dengan Fulfill Quantity &lt; Quantity (halaman Partially Fulfilled); akurasi order = 1 − order partial ÷ order selesai; akurasi qty = qty terpenuhi ÷ (qty terpenuhi + qty kurang); AOV = GMV ÷ order selesai; filter Order: include kitchen = Is Astro Kitchen true, exclude kitchen = false.</footer>
 <div class="tip" id="tip" hidden></div>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
